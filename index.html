@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="description" content="ALL TOOLS — 66+ real browser-powered tools for Images, Audio, Video, PDFs and everyday Utilities.">
-<meta name="theme-color" content="#070d1a">
+<meta name="theme-color" content="#050816">
 <meta name="color-scheme" content="light dark">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232563eb'/%3E%3Cstop offset='1' stop-color='%2338bdf8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M32 14L14 23l18 9 18-9-18-9zm-18 18l18 9 18-9m-18 9l18 9 18-9' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2306b6d4'/%3E%3Cstop offset='0.5' stop-color='%233b82f6'/%3E%3Cstop offset='1' stop-color='%23a855f7'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Cpath d='M32 14L14 23l18 9 18-9-18-9zm-18 18l18 9 18-9m-18 9l18 9 18-9' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <script>
 try{var cs=localStorage.getItem('color-scheme');if(cs)document.querySelector('meta[name="color-scheme"]').content=cs;var st=JSON.parse(localStorage.getItem('alltools_settings_v1')||'{}');var th=st.theme||'dark';var r=th==='system'?(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'):th;document.documentElement.setAttribute('data-theme',r);}catch(e){}
 </script>
@@ -2124,6 +2124,459 @@ dialog.app-dialog p {
   }
 }
 
+
+/* =====================================================================
+   PREMIUM NEON BUBBLE THEME UPGRADE — GLASSMORPHISM, 3D ORBS & MOBILE
+   ===================================================================== */
+:root {
+  --bg: #050816;
+  --bg-elev: rgba(11, 16, 40, 0.82);
+  --surface: rgba(16, 22, 54, 0.62);
+  --surface-2: rgba(24, 33, 74, 0.68);
+  --surface-hover: rgba(34, 46, 98, 0.76);
+  --border: rgba(139, 92, 246, 0.22);
+  --border-strong: rgba(34, 211, 238, 0.5);
+  --text: #f8fafc;
+  --text-2: #cbd5e1;
+  --text-muted: #8fa3c8;
+  --primary: #3b82f6;
+  --primary-2: #38bdf8;
+  --primary-dark: #7c3aed;
+  --primary-soft: rgba(56, 189, 248, 0.16);
+  --accent: #c084fc;
+  --glass: rgba(8, 12, 32, 0.78);
+  --shadow-sm: 0 6px 20px rgba(3, 5, 18, 0.42);
+  --shadow-md: 0 12px 34px rgba(3, 5, 18, 0.55), 0 0 0 1px rgba(56, 189, 248, 0.08);
+  --shadow-lg: 0 22px 58px rgba(2, 4, 15, 0.7), 0 0 32px rgba(124, 58, 237, 0.18);
+  --radius-md: 20px;
+  --radius-lg: 26px;
+}
+
+:root[data-theme="light"] {
+  --bg: #eef2ff;
+  --bg-elev: rgba(255, 255, 255, 0.88);
+  --surface: rgba(255, 255, 255, 0.82);
+  --surface-2: rgba(235, 241, 255, 0.85);
+  --surface-hover: rgba(224, 234, 255, 0.94);
+  --border: rgba(99, 102, 241, 0.2);
+  --border-strong: rgba(14, 165, 233, 0.5);
+  --text: #0f172a;
+  --text-2: #334155;
+  --text-muted: #64748b;
+  --primary: #2563eb;
+  --primary-2: #0284c7;
+  --primary-dark: #7c3aed;
+  --glass: rgba(255, 255, 255, 0.84);
+  --shadow-sm: 0 6px 18px rgba(30, 41, 90, 0.08);
+  --shadow-md: 0 12px 28px rgba(30, 41, 90, 0.1);
+}
+
+body {
+  background:
+    radial-gradient(ellipse 820px 520px at 10% -8%, rgba(34, 211, 238, 0.18), transparent 62%),
+    radial-gradient(ellipse 760px 520px at 92% 4%, rgba(168, 85, 247, 0.22), transparent 60%),
+    radial-gradient(ellipse 680px 440px at 50% 98%, rgba(236, 72, 153, 0.14), transparent 60%),
+    linear-gradient(160deg, #050816 0%, #090e26 42%, #130b2d 100%);
+  background-attachment: fixed;
+}
+
+:root[data-theme="light"] body {
+  background:
+    radial-gradient(ellipse 820px 520px at 8% -6%, rgba(14, 165, 233, 0.14), transparent 60%),
+    radial-gradient(ellipse 740px 480px at 92% 8%, rgba(168, 85, 247, 0.13), transparent 58%),
+    radial-gradient(ellipse 640px 400px at 50% 98%, rgba(236, 72, 153, 0.09), transparent 58%),
+    linear-gradient(160deg, #eef2ff 0%, #f5f3ff 52%, #e0f2fe 100%);
+}
+
+/* Header & Brand 3D Bubble */
+.app-header {
+  border-bottom: 1px solid rgba(56, 189, 248, 0.18);
+  box-shadow: 0 6px 26px rgba(2, 6, 23, 0.36);
+}
+
+.brand-mark {
+  border-radius: 14px;
+  background:
+    radial-gradient(circle at 28% 24%, rgba(255, 255, 255, 0.65) 0%, transparent 45%),
+    linear-gradient(135deg, #06b6d4 0%, #3b82f6 52%, #9333ea 100%);
+  box-shadow: 0 8px 20px rgba(56, 189, 248, 0.38), inset 0 2px 3px rgba(255, 255, 255, 0.48);
+}
+
+/* Sidebar glass */
+.sidebar {
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-right: 1px solid rgba(139, 92, 246, 0.18);
+}
+
+.nav-item.active {
+  background: linear-gradient(135deg, rgba(34, 211, 238, 0.22), rgba(168, 85, 247, 0.2));
+  border: 1px solid rgba(34, 211, 238, 0.35);
+  box-shadow: 0 4px 16px rgba(56, 189, 248, 0.16);
+}
+
+/* Hero Neon Bubble */
+.hero.bubble-hero {
+  background:
+    radial-gradient(circle at 86% 18%, rgba(236, 72, 153, 0.36), transparent 40%),
+    radial-gradient(circle at 18% 82%, rgba(34, 211, 238, 0.3), transparent 44%),
+    linear-gradient(135deg, #0b1640 0%, #1c1147 52%, #0c2c52 100%);
+  border: 1px solid rgba(56, 189, 248, 0.34);
+  border-radius: 28px;
+  box-shadow:
+    0 20px 54px rgba(2, 6, 23, 0.55),
+    0 0 36px rgba(124, 58, 237, 0.22),
+    inset 0 1px 1px rgba(255, 255, 255, 0.28);
+}
+
+:root[data-theme="light"] .hero.bubble-hero {
+  background:
+    radial-gradient(circle at 88% 15%, rgba(236, 72, 153, 0.4), transparent 42%),
+    linear-gradient(135deg, #2563eb 0%, #7c3aed 55%, #0284c7 100%);
+}
+
+.hero-chip {
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  backdrop-filter: blur(10px);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28);
+}
+
+.hero-chip:hover {
+  background: linear-gradient(135deg, rgba(34, 211, 238, 0.38), rgba(168, 85, 247, 0.38));
+  border-color: rgba(125, 211, 252, 0.65);
+  box-shadow: 0 6px 18px rgba(34, 211, 238, 0.28);
+}
+
+/* =====================================================================
+   CATEGORY BUBBLE CARDS — BIG BOLD NAME, SMALL DYNAMIC TOOL COUNT BELOW
+   ===================================================================== */
+.cat-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 15px;
+}
+
+@media (max-width: 1120px) {
+  .cat-grid {
+    grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  }
+}
+
+.cat-bubble-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 12px;
+  padding: 26px 16px 22px;
+  border-radius: 26px;
+  background:
+    linear-gradient(160deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.02) 48%, rgba(16, 22, 54, 0.62) 100%);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(139, 92, 246, 0.3);
+  box-shadow:
+    0 14px 34px rgba(3, 5, 18, 0.45),
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.24),
+    inset 0 -8px 18px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.22s var(--ease), border-color 0.22s, box-shadow 0.22s;
+  min-width: 0;
+}
+
+:root[data-theme="light"] .cat-bubble-card {
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.96) 0%, rgba(241, 245, 255, 0.85) 100%);
+  box-shadow: 0 12px 26px rgba(37, 99, 235, 0.12), inset 0 1px 0 #fff;
+}
+
+.cat-bubble-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% -15%, rgba(255, 255, 255, 0.2), transparent 58%);
+  pointer-events: none;
+}
+
+.cat-bubble-card:hover {
+  transform: translateY(-6px) scale(1.015);
+  border-color: rgba(56, 189, 248, 0.72);
+  box-shadow:
+    0 20px 44px rgba(3, 5, 18, 0.58),
+    0 0 28px rgba(56, 189, 248, 0.28),
+    inset 0 1.5px 2px rgba(255, 255, 255, 0.36);
+}
+
+.cat-bubble-card:active {
+  transform: scale(0.97);
+}
+
+.cat-theme-image:hover   { border-color: rgba(0, 210, 255, 0.75); box-shadow: 0 18px 40px rgba(0, 210, 255, 0.25); }
+.cat-theme-audio:hover   { border-color: rgba(168, 85, 247, 0.75); box-shadow: 0 18px 40px rgba(168, 85, 247, 0.25); }
+.cat-theme-video:hover   { border-color: rgba(251, 113, 133, 0.75); box-shadow: 0 18px 40px rgba(244, 63, 94, 0.25); }
+.cat-theme-pdf:hover     { border-color: rgba(251, 191, 36, 0.75); box-shadow: 0 18px 40px rgba(251, 146, 60, 0.25); }
+.cat-theme-utility:hover { border-color: rgba(45, 212, 191, 0.75); box-shadow: 0 18px 40px rgba(45, 212, 191, 0.25); }
+
+.cat-orb-3d {
+  position: relative;
+  width: 68px;
+  height: 68px;
+  border-radius: 24px;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font-size: 1.75rem;
+  flex-shrink: 0;
+  transition: transform 0.25s var(--ease);
+}
+
+.cat-bubble-card:hover .cat-orb-3d {
+  transform: translateY(-3px) rotate(-4deg) scale(1.06);
+}
+
+.cat-orb-3d .orb-shine {
+  position: absolute;
+  top: 7px;
+  left: 11px;
+  width: 26px;
+  height: 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.42);
+  transform: rotate(-22deg);
+  filter: blur(1px);
+  pointer-events: none;
+}
+
+.cat-card-title {
+  font-size: clamp(1rem, 1.55vw, 1.18rem);
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  line-height: 1.2;
+  color: var(--text);
+  word-break: break-word;
+  white-space: normal;
+  margin-top: 2px;
+}
+
+.cat-card-count {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  letter-spacing: 0.01em;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  white-space: nowrap;
+}
+
+:root[data-theme="light"] .cat-card-count {
+  background: rgba(37, 99, 235, 0.07);
+  border-color: rgba(37, 99, 235, 0.16);
+}
+
+/* Tool Bubble Cards & 3D Glossy Icons */
+.tool-card.bubble-card {
+  position: relative;
+  background:
+    linear-gradient(155deg, rgba(255, 255, 255, 0.08) 0%, rgba(16, 22, 54, 0.56) 58%, rgba(14, 18, 44, 0.78) 100%);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(139, 92, 246, 0.24);
+  border-radius: 22px;
+  padding: 18px;
+  gap: 11px;
+  box-shadow:
+    0 12px 28px rgba(3, 5, 18, 0.4),
+    inset 0 1px 1px rgba(255, 255, 255, 0.22);
+  overflow: hidden;
+  transition: transform 0.2s var(--ease), border-color 0.2s, box-shadow 0.2s;
+}
+
+:root[data-theme="light"] .tool-card.bubble-card {
+  background: linear-gradient(155deg, rgba(255, 255, 255, 0.96) 0%, rgba(238, 242, 255, 0.85) 100%);
+  border-color: rgba(99, 102, 241, 0.2);
+  box-shadow: 0 10px 24px rgba(30, 41, 90, 0.08), inset 0 1px 0 #fff;
+}
+
+.tool-card.bubble-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(56, 189, 248, 0.65);
+  box-shadow:
+    0 18px 38px rgba(3, 5, 18, 0.54),
+    0 0 24px rgba(56, 189, 248, 0.22),
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.34);
+}
+
+.tc-icon.orb-3d {
+  width: 50px;
+  height: 50px;
+  border-radius: 17px;
+  font-size: 1.25rem;
+  position: relative;
+  flex-shrink: 0;
+  transition: transform 0.22s var(--ease);
+}
+
+.tool-card.bubble-card:hover .tc-icon.orb-3d {
+  transform: scale(1.08) rotate(-3deg);
+}
+
+.tc-name {
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.28;
+  color: var(--text);
+}
+
+.tc-desc {
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: var(--text-2);
+}
+
+.tc-open {
+  font-weight: 600;
+  color: var(--primary-2);
+  font-size: 0.78rem;
+}
+
+.pill-image   { background: rgba(0, 210, 255, 0.14);   color: #38bdf8; }
+.pill-audio   { background: rgba(168, 85, 247, 0.16);  color: #c084fc; }
+.pill-video   { background: rgba(244, 63, 94, 0.16);   color: #fb7185; }
+.pill-pdf     { background: rgba(251, 146, 60, 0.16);  color: #fbbf24; }
+.pill-utility { background: rgba(45, 212, 191, 0.16);  color: #2dd4bf; }
+
+/* Panels & Workspaces Glass Bubble */
+.panel {
+  background:
+    linear-gradient(160deg, rgba(255, 255, 255, 0.06) 0%, rgba(16, 22, 54, 0.62) 100%);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(139, 92, 246, 0.24);
+  border-radius: 22px;
+  box-shadow: 0 12px 32px rgba(2, 6, 23, 0.36), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+
+:root[data-theme="light"] .panel {
+  background: rgba(255, 255, 255, 0.88);
+  border-color: rgba(99, 102, 241, 0.18);
+}
+
+/* Neon Bubble Primary Action Button (COMPRESS IMAGE) */
+.btn-neon {
+  background:
+    radial-gradient(circle at 22% 18%, rgba(255, 255, 255, 0.38) 0%, transparent 45%),
+    linear-gradient(135deg, #06b6d4 0%, #3b82f6 48%, #a855f7 100%);
+  color: #fff;
+  border: 1px solid rgba(125, 211, 252, 0.55);
+  border-radius: 16px;
+  min-height: 50px;
+  font-size: 0.96rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  box-shadow:
+    0 10px 26px rgba(59, 130, 246, 0.42),
+    0 0 22px rgba(168, 85, 247, 0.32),
+    inset 0 2px 2px rgba(255, 255, 255, 0.42);
+  transition: transform 0.18s var(--ease), box-shadow 0.2s, filter 0.2s;
+}
+
+.btn-neon:hover:not(:disabled) {
+  transform: translateY(-2px);
+  filter: brightness(1.1);
+  box-shadow:
+    0 14px 34px rgba(34, 211, 238, 0.48),
+    0 0 32px rgba(168, 85, 247, 0.42),
+    inset 0 2px 3px rgba(255, 255, 255, 0.52);
+}
+
+.btn-neon:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.btn-neon:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.est-hint {
+  font-size: 0.8rem;
+  color: var(--text-2);
+  background: rgba(56, 189, 248, 0.08);
+  border: 1px solid rgba(56, 189, 248, 0.22);
+  border-radius: 12px;
+  padding: 9px 12px;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+.dropzone {
+  border-radius: 22px;
+  border-color: rgba(56, 189, 248, 0.42);
+  background:
+    radial-gradient(circle at 50% 0%, rgba(56, 189, 248, 0.12), transparent 60%),
+    var(--surface-2);
+}
+
+.dropzone:hover, .dropzone.dragover {
+  border-color: #22d3ee;
+  box-shadow: 0 0 28px rgba(34, 211, 238, 0.2);
+}
+
+/* Mobile Polish — Zero Horizontal Overflow & Crisp Category Cards */
+@media (max-width: 640px) {
+  .cat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 11px;
+  }
+  .cat-bubble-card {
+    padding: 20px 10px 18px;
+    border-radius: 22px;
+    gap: 9px;
+  }
+  .cat-orb-3d {
+    width: 56px;
+    height: 56px;
+    border-radius: 19px;
+    font-size: 1.4rem;
+  }
+  .cat-card-title {
+    font-size: 0.96rem;
+    letter-spacing: 0.02em;
+  }
+  .cat-card-count {
+    font-size: 0.7rem;
+    padding: 3px 9px;
+  }
+  .tc-icon.orb-3d {
+    width: 44px;
+    height: 44px;
+    border-radius: 15px;
+    font-size: 1.1rem;
+  }
+  .tool-card.bubble-card {
+    border-radius: 19px;
+    padding: 14px;
+  }
+  .tc-name {
+    font-size: 0.92rem;
+  }
+  .hero.bubble-hero {
+    border-radius: 22px;
+    padding: 22px 16px;
+  }
+}
+
+@media (max-width: 360px) {
+  .cat-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 </style>
 </head>
 <body>
@@ -3800,13 +4253,15 @@ function buildImgSimpleWorkspace(tool, { accept = 'image/jpeg,image/png,image/we
   return root;
 }
 
-/* 1. Image Compressor (Single & Multi Batch + Before/After + ZIP) */
+/* 1. Image Compressor (STRICT Manual Workflow: Upload → Settings → COMPRESS IMAGE → Download) */
 ToolModules['img-compress'] = tool => {
   const s = Storage.getSettings();
   const root = Utils.el('div');
-  let files = [], results = [], previewUrls = [];
+  let files = [], fileMeta = [], results = [], previewUrls = [], origPreviewUrls = [], isCompressing = false;
   const listEl = Utils.el('div', { class: 'item-list', style: { marginTop: '12px' } });
   const compareEl = Utils.el('div', { class: 'compare-grid', style: { display: 'none', marginBottom: '12px' } });
+  const origStageEl = Utils.el('div', { style: { marginBottom: '12px' } });
+  const statusEl = Utils.el('div');
   const prog = FileManager.progressBar();
   const metrics = Utils.el('div', { class: 'metrics-grid' });
   const ws = Utils.el('div', { class: 'ws-grid', style: { display: 'none' } });
@@ -3817,73 +4272,187 @@ ToolModules['img-compress'] = tool => {
     { v: 'image/webp', l: 'WEBP (Best modern compression)' },
     { v: 'image/png',  l: 'PNG (Lossless transparency)' }
   ], s.imageFormat || 'image/jpeg');
+  const estHint = Utils.el('div', { class: 'est-hint', text: 'Adjust quality & format, then click COMPRESS IMAGE below.' });
 
   const clearUrls = () => { previewUrls.forEach(u => Utils.revokeUrl(u)); previewUrls = []; };
+  const clearOrigUrls = () => { origPreviewUrls.forEach(u => Utils.revokeUrl(u)); origPreviewUrls = []; };
+
+  const updateSettingsHint = () => {
+    if (!files.length) return;
+    const total = files.reduce((a, f) => a + f.size, 0);
+    const fmtName = ImageEngine.extForMime(fmt.select.value).toUpperCase();
+    estHint.textContent = fmt.select.value === 'image/png'
+      ? `Selected: PNG (Lossless) • Original: ${Utils.formatBytes(total)} • Click COMPRESS IMAGE to process.`
+      : `Selected: ${fmtName} at ${qual.input.value}% quality • Original: ${Utils.formatBytes(total)} • Click COMPRESS IMAGE to process.`;
+  };
+  qual.input.addEventListener('input', updateSettingsHint);
+  fmt.select.addEventListener('change', updateSettingsHint);
+
+  const renderOriginalPreview = async () => {
+    clearOrigUrls(); clearUrls();
+    results = []; fileMeta = [];
+    listEl.innerHTML = ''; compareEl.innerHTML = ''; compareEl.style.display = 'none';
+    origStageEl.innerHTML = ''; statusEl.innerHTML = ''; prog.hide();
+    zipBtn.style.display = 'none';
+    dlPrimaryBtn.disabled = true;
+
+    let totalIn = 0;
+    for (let i = 0; i < files.length; i++) {
+      const f = files[i];
+      totalIn += f.size;
+      const u = Utils.trackUrl(f);
+      origPreviewUrls.push(u);
+      try {
+        const img = await ImageEngine.loadImage(f);
+        fileMeta.push({ file: f, img, w: img.naturalWidth, h: img.naturalHeight, url: u });
+      } catch (e) {
+        Notify.show('error', `Invalid Image: ${f.name}`, e.message);
+      }
+    }
+    if (!fileMeta.length) { resetAll(); return; }
+
+    const first = fileMeta[0];
+    origStageEl.append(Utils.el('div', { class: 'compare-card', style: { maxWidth: '100%' } }, [
+      Utils.el('span', { text: `Original Preview — ${first.file.name} (${first.w}×${first.h} • ${Utils.formatBytes(first.file.size)})` }),
+      Utils.el('img', { src: first.url, alt: 'Original preview', style: { maxHeight: '300px' } })
+    ]));
+
+    if (fileMeta.length > 1) {
+      fileMeta.forEach(m => {
+        listEl.append(Utils.el('div', { class: 'list-row' }, [
+          Utils.el('img', { class: 'lr-thumb', src: m.url, alt: m.file.name }),
+          Utils.el('div', { class: 'lr-info' }, [
+            Utils.el('strong', { text: m.file.name }),
+            Utils.el('span', { text: `${m.w}×${m.h} px • ${Utils.formatBytes(m.file.size)} • Pending compression` })
+          ]),
+          Utils.el('span', { class: 'tc-pill', text: 'Ready' })
+        ]));
+      });
+    }
+
+    metrics.innerHTML = '';
+    metrics.append(
+      metricBox('Files Ready', String(fileMeta.length)),
+      metricBox('Dimensions', `${first.w}×${first.h}`),
+      metricBox('Original Size', Utils.formatBytes(totalIn)),
+      metricBox('Status', 'Not Compressed', 'warn')
+    );
+    statusEl.append(Utils.el('div', { class: 'callout callout-info' }, [
+      Utils.el('i', { class: 'fa-solid fa-hand-pointer' }),
+      Utils.el('div', { html: '<strong>Manual Mode Active:</strong> Image uploaded safely. Adjust your settings and click <strong>COMPRESS IMAGE</strong> to start processing.' })
+    ]));
+    updateSettingsHint();
+  };
 
   const runCompress = async () => {
-    if (!files.length) return;
-    results = []; clearUrls(); listEl.innerHTML = ''; compareEl.style.display = 'none'; compareEl.innerHTML = '';
+    if (isCompressing || !fileMeta.length) return;
+    isCompressing = true;
+    compressBtn.disabled = true;
+    dlPrimaryBtn.disabled = true;
+    zipBtn.style.display = 'none';
+    compressBtn.innerHTML = '<span class="spinner"></span> COMPRESSING...';
+
+    results = []; clearUrls(); listEl.innerHTML = ''; compareEl.style.display = 'none'; compareEl.innerHTML = ''; statusEl.innerHTML = '';
     const q = Number(qual.input.value) / 100;
     const mime = fmt.select.value;
     let totalIn = 0, totalOut = 0;
 
-    for (let i = 0; i < files.length; i++) {
-      const f = files[i];
-      totalIn += f.size;
-      prog.set(((i + 0.3) / files.length) * 100, `Compressing ${i + 1} / ${files.length}: ${f.name}`);
-      try {
-        const img = await ImageEngine.loadImage(f);
-        const canvas = await ImageEngine.render(img, { fillBg: mime === 'image/jpeg' ? '#ffffff' : null });
-        const blob = await ImageEngine.canvasToBlob(canvas, mime, q);
-        totalOut += blob.size;
-        const outName = Utils.outFileName(f.name, 'compressed', ImageEngine.extForMime(mime));
-        const u = Utils.trackUrl(blob);
-        previewUrls.push(u);
-        results.push({ file: f, blob, outName, url: u, w: img.naturalWidth, h: img.naturalHeight });
+    try {
+      for (let i = 0; i < fileMeta.length; i++) {
+        const { file: f, img, w, h, url: origU } = fileMeta[i];
+        totalIn += f.size;
+        prog.set(((i + 0.35) / fileMeta.length) * 100, `Compressing ${i + 1} / ${fileMeta.length}: ${f.name}`);
+        try {
+          const canvas = await ImageEngine.render(img, { fillBg: mime === 'image/jpeg' ? '#ffffff' : null });
+          const blob = await ImageEngine.canvasToBlob(canvas, mime, q);
+          totalOut += blob.size;
+          const outName = Utils.outFileName(f.name, 'compressed', ImageEngine.extForMime(mime));
+          const u = Utils.trackUrl(blob);
+          previewUrls.push(u);
+          results.push({ file: f, blob, outName, url: u, w, h });
 
-        if (i === 0) {
-          const origU = Utils.trackUrl(f); previewUrls.push(origU);
-          compareEl.style.display = 'grid';
-          compareEl.append(
-            Utils.el('div', { class: 'compare-card' }, [Utils.el('span', { text: `Original (${Utils.formatBytes(f.size)})` }), Utils.el('img', { src: origU, alt: 'Original' })]),
-            Utils.el('div', { class: 'compare-card' }, [Utils.el('span', { text: `Compressed (${Utils.formatBytes(blob.size)})` }), Utils.el('img', { src: u, alt: 'Compressed' })])
-          );
+          if (i === 0) {
+            origStageEl.style.display = 'none';
+            compareEl.style.display = 'grid';
+            compareEl.append(
+              Utils.el('div', { class: 'compare-card' }, [Utils.el('span', { text: `Original (${Utils.formatBytes(f.size)})` }), Utils.el('img', { src: origU, alt: 'Original' })]),
+              Utils.el('div', { class: 'compare-card' }, [Utils.el('span', { text: `Compressed (${Utils.formatBytes(blob.size)})` }), Utils.el('img', { src: u, alt: 'Compressed' })])
+            );
+          }
+
+          const pct = ((f.size - blob.size) / f.size) * 100;
+          listEl.append(Utils.el('div', { class: 'list-row' }, [
+            Utils.el('img', { class: 'lr-thumb', src: u, alt: f.name }),
+            Utils.el('div', { class: 'lr-info' }, [
+              Utils.el('strong', { text: outName }),
+              Utils.el('span', { text: `${Utils.formatBytes(f.size)} → ${Utils.formatBytes(blob.size)} (${pct >= 0 ? '-' : '+'}${Math.abs(pct).toFixed(1)}%)` })
+            ]),
+            Utils.el('button', {
+              class: 'btn btn-success btn-sm', type: 'button', html: '<i class="fa-solid fa-download"></i> Download',
+              onclick: () => Utils.downloadBlob(blob, outName)
+            })
+          ]));
+        } catch (e) {
+          Notify.show('error', `Failed: ${f.name}`, e.message);
         }
-
-        const pct = ((f.size - blob.size) / f.size) * 100;
-        listEl.append(Utils.el('div', { class: 'list-row' }, [
-          Utils.el('img', { class: 'lr-thumb', src: u, alt: f.name }),
-          Utils.el('div', { class: 'lr-info' }, [
-            Utils.el('strong', { text: outName }),
-            Utils.el('span', { text: `${Utils.formatBytes(f.size)} → ${Utils.formatBytes(blob.size)} (${pct >= 0 ? '-' : '+'}${Math.abs(pct).toFixed(1)}%)` })
-          ]),
-          Utils.el('button', {
-            class: 'btn btn-success btn-sm', type: 'button', html: '<i class="fa-solid fa-download"></i> Download',
-            onclick: () => Utils.downloadBlob(blob, outName)
-          })
-        ]));
-      } catch (e) {
-        Notify.show('error', `Failed: ${f.name}`, e.message);
       }
-    }
-    prog.set(100, `Compressed ${results.length} image(s)`);
-    const totalPct = totalIn ? ((totalIn - totalOut) / totalIn) * 100 : 0;
-    metrics.innerHTML = '';
-    metrics.append(
-      metricBox('Files', String(results.length)),
-      metricBox('Original Total', Utils.formatBytes(totalIn)),
-      metricBox('Compressed', Utils.formatBytes(totalOut), totalOut <= totalIn ? 'good' : 'warn'),
-      metricBox(totalPct >= 0 ? 'Saved' : 'Increased', `${Math.abs(totalPct).toFixed(1)}%`, totalPct >= 0 ? 'good' : 'warn')
-    );
-    zipBtn.style.display = results.length > 1 ? 'inline-flex' : 'none';
-    if (results.length) {
-      Storage.addHistory({ toolId: tool.id, toolName: tool.name, operation: `Compressed ${results.length} image(s)`, inputName: files[0].name + (files.length > 1 ? ` +${files.length - 1}` : ''), outputName: results[0].outName, status: 'Completed' });
-      Notify.show('success', 'Compression Complete', `${results.length} image(s) processed.`);
+      prog.set(100, `Compressed ${results.length} image(s)`);
+      const totalPct = totalIn ? ((totalIn - totalOut) / totalIn) * 100 : 0;
+      metrics.innerHTML = '';
+      metrics.append(
+        metricBox('Files', String(results.length)),
+        metricBox('Original Total', Utils.formatBytes(totalIn)),
+        metricBox('Compressed', Utils.formatBytes(totalOut), totalOut <= totalIn ? 'good' : 'warn'),
+        metricBox(totalPct >= 0 ? 'Saved' : 'Change', `${totalPct >= 0 ? '-' : '+'}${Math.abs(totalPct).toFixed(1)}%`, totalPct >= 0 ? 'good' : 'warn')
+      );
+      if (results.length) {
+        dlPrimaryBtn.disabled = false;
+        zipBtn.style.display = results.length > 1 ? 'inline-flex' : 'none';
+        statusEl.append(Utils.el('div', { class: 'callout callout-success' }, [
+          Utils.el('i', { class: 'fa-solid fa-circle-check' }),
+          Utils.el('div', { text: `Compression complete! Click Download below to save your ${results.length === 1 ? 'compressed image' : 'compressed images'}.` })
+        ]));
+        Storage.addHistory({ toolId: tool.id, toolName: tool.name, operation: `Compressed ${results.length} image(s)`, inputName: fileMeta[0].file.name + (fileMeta.length > 1 ? ` +${fileMeta.length - 1}` : ''), outputName: results[0].outName, status: 'Completed' });
+        Notify.show('success', 'Compression Complete', `${results.length} image(s) ready to download.`);
+      } else {
+        statusEl.append(Utils.el('div', { class: 'callout callout-danger' }, [
+          Utils.el('i', { class: 'fa-solid fa-circle-xmark' }),
+          Utils.el('div', { text: 'Compression failed for all selected files. Please check the images and try again.' })
+        ]));
+      }
+    } catch (e) {
+      prog.hide();
+      statusEl.append(Utils.el('div', { class: 'callout callout-danger', text: `Compression Error: ${e.message}` }));
+      Notify.show('error', 'Compression Failed', e.message);
+    } finally {
+      isCompressing = false;
+      compressBtn.disabled = false;
+      compressBtn.innerHTML = '<i class="fa-solid fa-bolt"></i> COMPRESS IMAGE';
     }
   };
 
+  const compressBtn = Utils.el('button', {
+    class: 'btn btn-neon btn-block', type: 'button',
+    html: '<i class="fa-solid fa-bolt"></i> COMPRESS IMAGE',
+    onclick: runCompress
+  });
+
+  const dlPrimaryBtn = Utils.el('button', {
+    class: 'btn btn-success btn-block', type: 'button', disabled: true, style: { marginTop: '8px' },
+    html: '<i class="fa-solid fa-download"></i> Download Compressed Image',
+    onclick: () => {
+      if (!results.length) return;
+      if (results.length === 1) {
+        Utils.downloadBlob(results[0].blob, results[0].outName);
+        Notify.show('success', 'Downloaded', `${results[0].outName} (${Utils.formatBytes(results[0].blob.size)})`);
+      } else {
+        zipBtn.click();
+      }
+    }
+  });
+
   const zipBtn = Utils.el('button', {
-    class: 'btn btn-success btn-block', type: 'button', style: { display: 'none', marginTop: '8px' },
+    class: 'btn btn-secondary btn-block', type: 'button', style: { display: 'none', marginTop: '8px' },
     html: '<i class="fa-solid fa-file-zipper"></i> Download All as ZIP',
     onclick: async () => {
       try {
@@ -3897,51 +4466,80 @@ ToolModules['img-compress'] = tool => {
     }
   });
 
+  const addMoreIn = Utils.el('input', { type: 'file', accept: 'image/jpeg,image/png,image/webp', multiple: true, class: 'sr-only' });
+  addMoreIn.addEventListener('change', () => {
+    const nf = Array.from(addMoreIn.files || []).filter(f => f.size > 0);
+    if (nf.length) {
+      files = nf;
+      origStageEl.style.display = 'block';
+      renderOriginalPreview();
+    }
+    addMoreIn.value = '';
+  });
+
   const resetAll = () => {
-    clearUrls(); files = []; results = []; listEl.innerHTML = ''; compareEl.innerHTML = ''; compareEl.style.display = 'none';
+    if (isCompressing) return;
+    clearUrls(); clearOrigUrls();
+    files = []; fileMeta = []; results = [];
+    listEl.innerHTML = ''; compareEl.innerHTML = ''; compareEl.style.display = 'none';
+    origStageEl.innerHTML = ''; origStageEl.style.display = 'block'; statusEl.innerHTML = '';
     metrics.innerHTML = ''; prog.hide(); zipBtn.style.display = 'none';
+    dlPrimaryBtn.disabled = true;
     ws.style.display = 'none'; uploadPanel.style.display = 'block';
   };
 
   const uploadPanel = Utils.el('div', { class: 'panel' }, [
     FileManager.createDropzone({
       accept: 'image/jpeg,image/png,image/webp', multiple: true,
-      title: 'Drop one or multiple images to compress',
-      hint: 'Supports JPG, PNG, WEBP • Batch ZIP download supported',
+      title: 'Upload image(s) to compress',
+      hint: 'Supports JPG, PNG, WEBP • Manual workflow: upload first, choose settings, then click COMPRESS IMAGE',
       onFiles: fl => {
-        files = fl; uploadPanel.style.display = 'none'; ws.style.display = 'grid';
-        runCompress();
+        files = fl;
+        uploadPanel.style.display = 'none';
+        ws.style.display = 'grid';
+        origStageEl.style.display = 'block';
+        renderOriginalPreview();
       }
     })
   ]);
 
   ws.append(
-    Utils.el('div', { class: 'panel' }, [Utils.el('div', { class: 'panel-title', html: '<i class="fa-solid fa-images"></i> Results & Preview' }), compareEl, metrics, prog.el, listEl]),
+    Utils.el('div', { class: 'panel' }, [
+      Utils.el('div', { class: 'panel-title', html: '<i class="fa-solid fa-images"></i> Preview & Results' }),
+      statusEl, origStageEl, compareEl, metrics, prog.el, listEl
+    ]),
     Utils.el('div', { class: 'panel' }, [
       Utils.el('div', { class: 'panel-title', html: '<i class="fa-solid fa-sliders"></i> Compression Settings' }),
-      qual.el, fmt.el,
-      Utils.el('button', { class: 'btn btn-primary btn-block', type: 'button', html: '<i class="fa-solid fa-bolt"></i> Compress Images', onclick: runCompress }),
+      qual.el, fmt.el, estHint,
+      compressBtn,
+      dlPrimaryBtn,
       zipBtn,
-      Utils.el('button', { class: 'btn btn-secondary btn-block', type: 'button', style: { marginTop: '8px' }, html: '<i class="fa-solid fa-rotate-left"></i> Reset / New Batch', onclick: resetAll })
+      Utils.el('div', { class: 'btn-row', style: { marginTop: '10px' } }, [
+        Utils.el('button', { class: 'btn btn-secondary btn-sm', type: 'button', style: { flex: '1' }, html: '<i class="fa-solid fa-upload"></i> Replace Image', onclick: () => addMoreIn.click() }),
+        Utils.el('button', { class: 'btn btn-secondary btn-sm', type: 'button', style: { flex: '1' }, html: '<i class="fa-solid fa-rotate-left"></i> Reset', onclick: resetAll })
+      ]),
+      addMoreIn
     ])
   );
   root.append(uploadPanel, ws);
-  root._cleanup = clearUrls;
+  root._cleanup = () => { clearUrls(); clearOrigUrls(); };
   return root;
 };
 
-/* 2. Target KB Image Compressor (Real Binary Search + Resize Fallback) */
+/* 2. Target KB Image Compressor (STRICT Manual Workflow: Upload → Settings → COMPRESS IMAGE → Download) */
 ToolModules['img-target-kb'] = tool => {
   const root = Utils.el('div');
-  let file = null, img = null, lastBlob = null, lastMime = 'image/jpeg', urls = [];
+  let file = null, img = null, origUrl = null, lastBlob = null, lastMime = 'image/jpeg', urls = [], isCompressing = false;
   const clearUrls = () => { urls.forEach(u => Utils.revokeUrl(u)); urls = []; };
+  const clearOrigUrl = () => { if (origUrl) { Utils.revokeUrl(origUrl); origUrl = null; } };
 
   const ws = Utils.el('div', { class: 'ws-grid', style: { display: 'none' } });
-  const compare = Utils.el('div', { class: 'compare-grid' });
+  const origStage = Utils.el('div', { style: { marginBottom: '12px' } });
+  const compare = Utils.el('div', { class: 'compare-grid', style: { display: 'none' } });
   const statusBox = Utils.el('div');
   const metrics = Utils.el('div', { class: 'metrics-grid' });
   const prog = FileManager.progressBar();
-  const dlBtn = Utils.el('button', { class: 'btn btn-success btn-block', type: 'button', disabled: true, html: '<i class="fa-solid fa-download"></i> Download Result' });
+  const dlBtn = Utils.el('button', { class: 'btn btn-success btn-block', type: 'button', disabled: true, style: { marginTop: '8px' }, html: '<i class="fa-solid fa-download"></i> Download Result' });
 
   const targetInput = Utils.el('input', { class: 'input', type: 'number', min: 2, max: 10000, value: 50 });
   const presetBtns = [20, 50, 100, 200, 500].map(kb => Utils.el('button', {
@@ -3950,6 +4548,7 @@ ToolModules['img-target-kb'] = tool => {
       targetInput.value = kb;
       presetBtns.forEach(b => b.classList.remove('active'));
       e.currentTarget.classList.add('active');
+      updateHint();
     }
   }));
   const fmtSel = makeSelectField('Preferred Format', [
@@ -3958,14 +4557,51 @@ ToolModules['img-target-kb'] = tool => {
   ], 'image/jpeg');
   const allowResize = Utils.el('input', { type: 'checkbox', checked: true });
   const allowFmtSwitch = Utils.el('input', { type: 'checkbox', checked: true });
+  const estHint = Utils.el('div', { class: 'est-hint', text: 'Choose a target KB and click COMPRESS IMAGE.' });
+
+  const updateHint = () => {
+    if (!file || !img) return;
+    estHint.textContent = `Target: ${targetInput.value || 50} KB • Format: ${ImageEngine.extForMime(fmtSel.select.value).toUpperCase()} • Original: ${Utils.formatBytes(file.size)} (${img.naturalWidth}×${img.naturalHeight})`;
+  };
+  targetInput.addEventListener('input', updateHint);
+  fmtSel.select.addEventListener('change', updateHint);
+
+  const showOriginal = () => {
+    clearUrls(); lastBlob = null; dlBtn.disabled = true;
+    compare.innerHTML = ''; compare.style.display = 'none';
+    origStage.innerHTML = ''; origStage.style.display = 'block';
+    statusBox.innerHTML = ''; prog.hide();
+
+    origStage.append(Utils.el('div', { class: 'compare-card', style: { maxWidth: '100%' } }, [
+      Utils.el('span', { text: `Original Preview — ${file.name} (${img.naturalWidth}×${img.naturalHeight} • ${Utils.formatBytes(file.size)})` }),
+      Utils.el('img', { src: origUrl, alt: 'Original preview', style: { maxHeight: '300px' } })
+    ]));
+    metrics.innerHTML = '';
+    metrics.append(
+      metricBox('Original Size', Utils.formatBytes(file.size)),
+      metricBox('Dimensions', `${img.naturalWidth}×${img.naturalHeight}`),
+      metricBox('Target Size', `${targetInput.value || 50} KB`),
+      metricBox('Status', 'Not Compressed', 'warn')
+    );
+    statusBox.append(Utils.el('div', { class: 'callout callout-info' }, [
+      Utils.el('i', { class: 'fa-solid fa-hand-pointer' }),
+      Utils.el('div', { html: '<strong>Manual Mode Active:</strong> Image uploaded safely. Select your target KB and click <strong>COMPRESS IMAGE</strong> to start.' })
+    ]));
+    updateHint();
+  };
 
   const run = async () => {
-    if (!img || !file) return;
+    if (isCompressing || !img || !file) return;
     const targetKB = Number(targetInput.value);
     if (!Number.isFinite(targetKB) || targetKB < 2) {
       Notify.show('warning', 'Invalid Target', 'Enter a target size of at least 2 KB.'); return;
     }
-    dlBtn.disabled = true; statusBox.innerHTML = '';
+    isCompressing = true;
+    compressBtn.disabled = true;
+    dlBtn.disabled = true;
+    compressBtn.innerHTML = '<span class="spinner"></span> COMPRESSING...';
+    statusBox.innerHTML = '';
+
     try {
       const res = await ImageEngine.compressToTargetKB(img, file.size, targetKB, {
         mime: fmtSel.select.value,
@@ -3976,11 +4612,13 @@ ToolModules['img-target-kb'] = tool => {
       if (!res.blob) throw new Error('Could not generate compressed image.');
       lastBlob = res.blob; lastMime = res.mime;
       clearUrls();
-      const origU = Utils.trackUrl(file), outU = Utils.trackUrl(res.blob);
-      urls.push(origU, outU);
+      const outU = Utils.trackUrl(res.blob);
+      urls.push(outU);
+      origStage.style.display = 'none';
+      compare.style.display = 'grid';
       compare.innerHTML = '';
       compare.append(
-        Utils.el('div', { class: 'compare-card' }, [Utils.el('span', { text: `Original (${Utils.formatBytes(file.size)})` }), Utils.el('img', { src: origU, alt: 'Original' })]),
+        Utils.el('div', { class: 'compare-card' }, [Utils.el('span', { text: `Original (${Utils.formatBytes(file.size)})` }), Utils.el('img', { src: origUrl, alt: 'Original' })]),
         Utils.el('div', { class: 'compare-card' }, [Utils.el('span', { text: `Result (${Utils.formatBytes(res.blob.size)})` }), Utils.el('img', { src: outU, alt: 'Compressed' })])
       );
       const savedPct = ((file.size - res.blob.size) / file.size) * 100;
@@ -4003,10 +4641,23 @@ ToolModules['img-target-kb'] = tool => {
       ]));
       dlBtn.disabled = false;
       Storage.addHistory({ toolId: tool.id, toolName: tool.name, operation: `Target ${targetKB} KB → ${Utils.formatBytes(res.blob.size)}`, inputName: file.name, outputName: Utils.outFileName(file.name, `${targetKB}kb`, ImageEngine.extForMime(res.mime)), status: res.achieved ? 'Achieved' : 'Best effort' });
+      Notify.show('success', res.achieved ? 'Target Achieved' : 'Best Effort Ready', `${Utils.formatBytes(res.blob.size)}`);
     } catch (e) {
+      prog.hide();
+      statusBox.append(Utils.el('div', { class: 'callout callout-danger', text: `Compression Failed: ${e.message}` }));
       Notify.show('error', 'Compression Failed', e.message);
+    } finally {
+      isCompressing = false;
+      compressBtn.disabled = false;
+      compressBtn.innerHTML = '<i class="fa-solid fa-wand-magic-sparkles"></i> COMPRESS IMAGE';
     }
   };
+
+  const compressBtn = Utils.el('button', {
+    class: 'btn btn-neon btn-block', type: 'button',
+    html: '<i class="fa-solid fa-wand-magic-sparkles"></i> COMPRESS IMAGE',
+    onclick: run
+  });
 
   dlBtn.onclick = () => {
     if (!lastBlob) return;
@@ -4015,9 +4666,23 @@ ToolModules['img-target-kb'] = tool => {
     Notify.show('success', 'Downloaded', `${outName} (${Utils.formatBytes(lastBlob.size)})`);
   };
 
+  const replaceIn = Utils.el('input', { type: 'file', accept: 'image/jpeg,image/png,image/webp', class: 'sr-only' });
+  const loadNewFile = async f => {
+    try {
+      const loaded = await ImageEngine.loadImage(f);
+      clearOrigUrl();
+      file = f; img = loaded; origUrl = Utils.trackUrl(f);
+      uploadPanel.style.display = 'none'; ws.style.display = 'grid';
+      showOriginal();
+    } catch (e) { Notify.show('error', 'Invalid Image', e.message); }
+  };
+  replaceIn.addEventListener('change', () => { if (replaceIn.files?.[0]) loadNewFile(replaceIn.files[0]); replaceIn.value = ''; });
+
   const reset = () => {
-    clearUrls(); file = null; img = null; lastBlob = null; dlBtn.disabled = true;
-    compare.innerHTML = ''; metrics.innerHTML = ''; statusBox.innerHTML = ''; prog.hide();
+    if (isCompressing) return;
+    clearUrls(); clearOrigUrl(); file = null; img = null; lastBlob = null; dlBtn.disabled = true;
+    compare.innerHTML = ''; compare.style.display = 'none'; origStage.innerHTML = ''; origStage.style.display = 'block';
+    metrics.innerHTML = ''; statusBox.innerHTML = ''; prog.hide();
     ws.style.display = 'none'; uploadPanel.style.display = 'block';
   };
 
@@ -4025,21 +4690,15 @@ ToolModules['img-target-kb'] = tool => {
     FileManager.createDropzone({
       accept: 'image/jpeg,image/png,image/webp',
       title: 'Upload image to hit exact Target KB',
-      hint: 'Perfect for passport photos, signatures & exam forms (20 KB, 50 KB, 100 KB, custom KB)',
-      onFiles: async f => {
-        try {
-          file = f; img = await ImageEngine.loadImage(f);
-          uploadPanel.style.display = 'none'; ws.style.display = 'grid';
-          run();
-        } catch (e) { Notify.show('error', 'Load Error', e.message); }
-      }
+      hint: 'Manual workflow: upload first, choose 20 / 50 / 100 / 200 / 500 KB or custom KB, then click COMPRESS IMAGE',
+      onFiles: loadNewFile
     })
   ]);
 
   ws.append(
     Utils.el('div', { class: 'panel' }, [
-      Utils.el('div', { class: 'panel-title', html: '<i class="fa-solid fa-bullseye"></i> Before & After' }),
-      statusBox, compare, metrics, prog.el
+      Utils.el('div', { class: 'panel-title', html: '<i class="fa-solid fa-bullseye"></i> Preview & Results' }),
+      statusBox, origStage, compare, metrics, prog.el
     ]),
     Utils.el('div', { class: 'panel' }, [
       Utils.el('div', { class: 'panel-title', html: '<i class="fa-solid fa-sliders"></i> Target Size Controls' }),
@@ -4048,14 +4707,18 @@ ToolModules['img-target-kb'] = tool => {
       fmtSel.el,
       Utils.el('label', { class: 'check-row' }, [allowResize, Utils.el('span', { text: 'Gradually downscale dimensions if quality alone is not enough' })]),
       Utils.el('label', { class: 'check-row' }, [allowFmtSwitch, Utils.el('span', { text: 'Try WEBP automatically when JPG cannot meet target' })]),
-      Utils.el('button', { class: 'btn btn-primary btn-block', type: 'button', html: '<i class="fa-solid fa-wand-magic-sparkles"></i> Compress to Target KB', onclick: run }),
-      Utils.el('div', { style: { height: '8px' } }),
+      estHint,
+      compressBtn,
       dlBtn,
-      Utils.el('button', { class: 'btn btn-secondary btn-block', type: 'button', style: { marginTop: '8px' }, html: '<i class="fa-solid fa-rotate-left"></i> Reset / New Image', onclick: reset })
+      Utils.el('div', { class: 'btn-row', style: { marginTop: '10px' } }, [
+        Utils.el('button', { class: 'btn btn-secondary btn-sm', type: 'button', style: { flex: '1' }, html: '<i class="fa-solid fa-upload"></i> Replace Image', onclick: () => replaceIn.click() }),
+        Utils.el('button', { class: 'btn btn-secondary btn-sm', type: 'button', style: { flex: '1' }, html: '<i class="fa-solid fa-rotate-left"></i> Reset', onclick: reset })
+      ]),
+      replaceIn
     ])
   );
   root.append(uploadPanel, ws);
-  root._cleanup = clearUrls;
+  root._cleanup = () => { clearUrls(); clearOrigUrl(); };
   return root;
 };
 
@@ -7352,6 +8015,41 @@ ToolModules['util-timer'] = () => {
 
 const Pages = {};
 
+const CAT_3D_META = {
+  image:   { label: 'IMAGE TOOLS',   c1: '#00d2ff', c2: '#3b82f6', c3: '#7c3aed', glow: 'rgba(0,210,255,0.45)',   ico: 'fa-image' },
+  audio:   { label: 'AUDIO TOOLS',   c1: '#a855f7', c2: '#7c3aed', c3: '#ec4899', glow: 'rgba(168,85,247,0.45)',  ico: 'fa-headphones' },
+  video:   { label: 'VIDEO TOOLS',   c1: '#fb7185', c2: '#e11d48', c3: '#a855f7', glow: 'rgba(244,63,94,0.45)',   ico: 'fa-clapperboard' },
+  pdf:     { label: 'PDF TOOLS',     c1: '#fbbf24', c2: '#f97316', c3: '#ec4899', glow: 'rgba(251,146,60,0.45)',  ico: 'fa-file-pdf' },
+  utility: { label: 'UTILITY TOOLS', c1: '#2dd4bf', c2: '#06b6d4', c3: '#3b82f6', glow: 'rgba(45,212,191,0.45)',  ico: 'fa-toolbox' }
+};
+
+// Deterministic unique 3D neon gradient palette for every tool
+const TOOL_ORB_PALETTES = [
+  ['#38bdf8', '#2563eb', '#6366f1'], ['#22d3ee', '#0284c7', '#7c3aed'],
+  ['#a78bfa', '#7c3aed', '#ec4899'], ['#c084fc', '#9333ea', '#3b82f6'],
+  ['#f472b6', '#db2777', '#7c3aed'], ['#fb7185', '#e11d48', '#f97316'],
+  ['#fbbf24', '#f59e0b', '#ef4444'], ['#34d399', '#059669', '#06b6d4'],
+  ['#2dd4bf', '#0d9488', '#2563eb'], ['#60a5fa', '#3b82f6', '#a855f7'],
+  ['#818cf8', '#4f46e5', '#ec4899'], ['#38bdf8', '#06b6d4', '#10b981']
+];
+
+function toolOrbStyle(tool) {
+  let h = 0;
+  for (let i = 0; i < tool.id.length; i++) h = (h * 31 + tool.id.charCodeAt(i)) >>> 0;
+  const [a, b, c] = TOOL_ORB_PALETTES[h % TOOL_ORB_PALETTES.length];
+  return `background: radial-gradient(circle at 28% 24%, rgba(255,255,255,0.58) 0%, rgba(255,255,255,0.08) 26%, transparent 48%), linear-gradient(135deg, ${a} 0%, ${b} 52%, ${c} 100%); box-shadow: 0 10px 22px -6px ${b}99, inset 0 2px 3px rgba(255,255,255,0.45), inset 0 -4px 8px rgba(0,0,0,0.32); color: #fff;`;
+}
+
+function catOrbSvg(catId) {
+  const m = CAT_3D_META[catId] || CAT_3D_META.utility;
+  const bg = `radial-gradient(circle at 30% 24%, rgba(255,255,255,0.68) 0%, rgba(255,255,255,0.12) 26%, transparent 50%), linear-gradient(135deg, ${m.c1} 0%, ${m.c2} 54%, ${m.c3} 100%)`;
+  return Utils.el('div', {
+    class: 'cat-orb-3d',
+    style: `background: ${bg}; box-shadow: 0 14px 30px -8px ${m.glow}, inset 0 3px 5px rgba(255,255,255,0.55), inset 0 -6px 12px rgba(0,0,0,0.32);`,
+    html: `<span class="orb-shine" aria-hidden="true"></span><i class="fa-solid ${m.ico}" aria-hidden="true"></i>`
+  });
+}
+
 function renderToolCard(tool) {
   const isFav = Storage.isFavorite(tool.id);
   const favBtn = Utils.el('button', {
@@ -7368,19 +8066,19 @@ function renderToolCard(tool) {
     }
   });
   return Utils.el('article', {
-    class: 'tool-card', role: 'button', tabindex: '0',
+    class: 'tool-card bubble-card', role: 'button', tabindex: '0',
     onclick: () => App.go(`/tool/${tool.id}`),
     onkeydown: e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); App.go(`/tool/${tool.id}`); } }
   }, [
     Utils.el('div', { class: 'tc-top' }, [
-      Utils.el('div', { class: `tc-icon cat-${tool.cat}`, html: `<i class="fa-solid ${tool.icon}"></i>` }),
+      Utils.el('div', { class: 'tc-icon orb-3d', style: toolOrbStyle(tool), html: `<i class="fa-solid ${tool.icon}" aria-hidden="true"></i>` }),
       favBtn
     ]),
     Utils.el('div', { class: 'tc-name', text: tool.name }),
     Utils.el('div', { class: 'tc-desc', text: tool.desc }),
     Utils.el('div', { class: 'tc-foot' }, [
-      Utils.el('span', { class: 'tc-pill', text: tool.cat }),
-      Utils.el('span', { html: 'Open <i class="fa-solid fa-arrow-right"></i>' })
+      Utils.el('span', { class: `tc-pill pill-${tool.cat}`, text: tool.cat }),
+      Utils.el('span', { class: 'tc-open', html: 'Open <i class="fa-solid fa-arrow-right"></i>' })
     ])
   ]);
 }
@@ -7416,9 +8114,22 @@ Pages.home = () => {
   const recentIds = [...new Set(Storage.getHistory().map(h => h.toolId))];
   const recentTools = recentIds.map(id => ToolMap.get(id)).filter(Boolean).slice(0, 8);
 
+  const catCards = Object.values(CATEGORIES).map(c => {
+    const cnt = TOOLS.filter(x => x.cat === c.id).length;
+    const m = CAT_3D_META[c.id] || CAT_3D_META.utility;
+    return Utils.el('button', {
+      class: `cat-bubble-card cat-theme-${c.id}`, type: 'button',
+      onclick: () => App.go(`/cat/${c.id}`)
+    }, [
+      catOrbSvg(c.id),
+      Utils.el('span', { class: 'cat-card-title', text: m.label }),
+      Utils.el('span', { class: 'cat-card-count', text: `${cnt} ${cnt === 1 ? 'Tool' : 'Tools'} Available` })
+    ]);
+  });
+
   const homeParts = [
-    Utils.el('section', { class: 'hero' }, [
-      Utils.el('div', { class: 'hero-badge', html: '<i class="fa-solid fa-shield-halved"></i> 100% Browser-Side • No Sign-up Required' }),
+    Utils.el('section', { class: 'hero bubble-hero' }, [
+      Utils.el('div', { class: 'hero-badge', html: '<i class="fa-solid fa-sparkles"></i> Neon Pro Suite • 100% Browser-Side' }),
       Utils.el('h1', { text: t('hero_title') }),
       Utils.el('p', { text: t('hero_desc') }),
       Utils.el('div', { class: 'hero-search' }, [
@@ -7433,13 +8144,16 @@ Pages.home = () => {
         ['QR Generator', '/tool/util-qr-gen', 'fa-qrcode']
       ].map(([l, r, ico]) => Utils.el('button', { class: 'hero-chip', type: 'button', html: `<i class="fa-solid ${ico}"></i> ${l}`, onclick: () => App.go(r) })))
     ]),
-    Utils.el('div', { class: 'stats-strip' }, Object.values(CATEGORIES).map(c => {
-      const cnt = TOOLS.filter(x => x.cat === c.id).length;
-      return Utils.el('div', { class: 'stat-card', onclick: () => App.go(`/cat/${c.id}`) }, [
-        Utils.el('div', { class: `stat-ico cat-${c.id}`, html: `<i class="fa-solid ${c.icon}"></i>` }),
-        Utils.el('div', {}, [Utils.el('strong', { text: `${cnt} Tools` }), Utils.el('span', { text: c.name })])
-      ]);
-    })),
+    Utils.el('section', { class: 'section-block' }, [
+      Utils.el('div', { class: 'section-head' }, [
+        Utils.el('h2', { class: 'section-title' }, [
+          Utils.el('span', { class: 'st-dot cat-image', html: '<i class="fa-solid fa-shapes"></i>' }),
+          'Tool Categories'
+        ]),
+        Utils.el('button', { class: 'link-btn', type: 'button', html: `All ${TOOLS.length} Tools <i class="fa-solid fa-chevron-right"></i>`, onclick: () => App.go('/all') })
+      ]),
+      Utils.el('div', { class: 'cat-grid' }, catCards)
+    ]),
     toolSection('Popular Tools', 'fa-fire', 'cat-video', popular, '/all'),
     recentTools.length ? toolSection('Recently Used Tools', 'fa-clock-rotate-left', 'cat-image', recentTools, '/history') : null,
     favTools.length ? toolSection('Favourite Tools', 'fa-star', 'cat-pdf', favTools, '/favorites') : null,
