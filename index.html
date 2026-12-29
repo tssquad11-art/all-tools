@@ -2917,12 +2917,28 @@ input[type="range"]::-moz-range-thumb {
   box-shadow: 0 4px 12px rgba(37, 99, 235, 0.08), inset 0 1px 0 #ffffff;
 }
 
-.filter-chip.active,
-.preset-btn.active {
+.filter-chip.active {
   background: var(--chart-grad);
   border-color: rgba(186, 230, 253, 0.72);
   color: #ffffff;
   box-shadow: var(--chart-glow), var(--chart-rim);
+}
+
+.preset-btn {
+  transition: background 0.18s var(--ease), color 0.18s var(--ease), border-color 0.18s var(--ease), box-shadow 0.18s var(--ease);
+}
+
+.preset-btn.active,
+.preset-btn.active:hover,
+:root[data-theme="light"] .preset-btn.active,
+:root[data-theme="light"] .preset-btn.active:hover,
+:root[data-theme="dark"] .preset-btn.active,
+:root[data-theme="dark"] .preset-btn.active:hover {
+  background: var(--chart-grad) !important;
+  border-color: rgba(186, 230, 253, 0.72) !important;
+  color: #ffffff !important;
+  font-weight: 700 !important;
+  box-shadow: var(--chart-glow), var(--chart-rim) !important;
 }
 
 /* Mobile Bottom Nav Tab Pill */
@@ -5959,15 +5975,25 @@ ToolModules['img-compress'] = tool => {
   btnModeQuality.onclick = () => setMode('quality');
 
   const targetInput = Utils.el('input', { class: 'input', type: 'number', min: 2, max: 10000, value: 50 });
-  const presetBtns = [20, 50, 100, 200, 500].map(kb => Utils.el('button', {
+  const presetValues = [20, 50, 100, 200, 500];
+  const presetBtns = presetValues.map(kb => Utils.el('button', {
     class: `preset-btn ${kb === 50 ? 'active' : ''}`, type: 'button', text: `${kb} KB`,
-    onclick: e => {
+    'aria-pressed': kb === 50 ? 'true' : 'false',
+    onclick: () => {
       targetInput.value = kb;
-      presetBtns.forEach(b => b.classList.remove('active'));
-      e.currentTarget.classList.add('active');
+      syncPresetBtns();
       updateHint();
     }
   }));
+  const syncPresetBtns = () => {
+    const raw = String(targetInput.value ?? '').trim();
+    const num = raw === '' ? NaN : Number(raw);
+    presetBtns.forEach((btn, idx) => {
+      const active = Number.isFinite(num) && num === presetValues[idx];
+      btn.classList.toggle('active', active);
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+  };
   const allowResize = Utils.el('input', { type: 'checkbox', checked: true });
   const allowFmtSwitch = Utils.el('input', { type: 'checkbox', checked: true });
   targetSection.append(
@@ -5995,7 +6021,8 @@ ToolModules['img-compress'] = tool => {
       ? `${items.length} image(s) (${Utils.formatBytes(total)}) • Common Target: ~${targetInput.value || 50} KB each • Format: ${fmtName}. Click COMPRESS ALL IMAGES.`
       : `${items.length} image(s) (${Utils.formatBytes(total)}) • Quality: ${qual.input.value}% • Format: ${fmtName}. Click COMPRESS ALL IMAGES.`;
   };
-  targetInput.addEventListener('input', updateHint);
+  syncPresetBtns();
+  targetInput.addEventListener('input', () => { syncPresetBtns(); updateHint(); });
   qual.input.addEventListener('input', updateHint);
   fmt.select.addEventListener('change', updateHint);
 
@@ -6321,15 +6348,25 @@ ToolModules['img-target-kb'] = tool => {
   const dlBtn = Utils.el('button', { class: 'btn btn-success btn-block', type: 'button', disabled: true, style: { marginTop: '8px' }, html: '<i class="fa-solid fa-download"></i> Download Result' });
 
   const targetInput = Utils.el('input', { class: 'input', type: 'number', min: 2, max: 10000, value: 50 });
-  const presetBtns = [20, 50, 100, 200, 500].map(kb => Utils.el('button', {
+  const presetValues = [20, 50, 100, 200, 500];
+  const presetBtns = presetValues.map(kb => Utils.el('button', {
     class: `preset-btn ${kb === 50 ? 'active' : ''}`, type: 'button', text: `${kb} KB`,
-    onclick: e => {
+    'aria-pressed': kb === 50 ? 'true' : 'false',
+    onclick: () => {
       targetInput.value = kb;
-      presetBtns.forEach(b => b.classList.remove('active'));
-      e.currentTarget.classList.add('active');
+      syncPresetBtns();
       updateHint();
     }
   }));
+  const syncPresetBtns = () => {
+    const raw = String(targetInput.value ?? '').trim();
+    const num = raw === '' ? NaN : Number(raw);
+    presetBtns.forEach((btn, idx) => {
+      const active = Number.isFinite(num) && num === presetValues[idx];
+      btn.classList.toggle('active', active);
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+  };
   const fmtSel = makeSelectField('Preferred Format', [
     { v: 'image/jpeg', l: 'JPG (Best compatibility)' },
     { v: 'image/webp', l: 'WEBP (Smaller at same quality)' }
@@ -6342,7 +6379,8 @@ ToolModules['img-target-kb'] = tool => {
     if (!file || !img) return;
     estHint.textContent = `Target: ${targetInput.value || 50} KB • Format: ${ImageEngine.extForMime(fmtSel.select.value).toUpperCase()} • Original: ${Utils.formatBytes(file.size)} (${img.naturalWidth}×${img.naturalHeight})`;
   };
-  targetInput.addEventListener('input', updateHint);
+  syncPresetBtns();
+  targetInput.addEventListener('input', () => { syncPresetBtns(); updateHint(); });
   fmtSel.select.addEventListener('change', updateHint);
 
   const showOriginal = () => {
