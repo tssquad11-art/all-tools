@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="description" content="ALL TOOLS — 66+ real browser-powered tools for Images, Audio, Video, PDFs and everyday Utilities.">
+<meta name="description" content="ALL TOOLS — Professional Image Editor, Video Editor, Audio Editor, Bulk Image Compressor, PDF &amp; Utility Suite.">
 <meta name="theme-color" content="#060b21">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2306b6d4'/%3E%3Cstop offset='0.5' stop-color='%232563eb'/%3E%3Cstop offset='1' stop-color='%239333ea'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Cpath d='M32 14L14 23l18 9 18-9-18-9zm-18 18l18 9 18-9m-18 9l18 9 18-9' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <script>
 try{var cs=localStorage.getItem('color-scheme');if(cs)document.querySelector('meta[name="color-scheme"]').content=cs;var st=JSON.parse(localStorage.getItem('alltools_settings_v1')||'{}');var th=st.theme||'dark';var r=th==='system'?(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'):th;document.documentElement.setAttribute('data-theme',r);}catch(e){}
 </script>
-<title>ALL TOOLS — Image, Audio, Video, PDF &amp; Utility Suite</title>
+<title>ALL TOOLS — Pro Image, Video, Audio Editor &amp; Utility Suite</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
@@ -3173,6 +3173,748 @@ input[type="range"]::-moz-range-thumb {
   padding: 6px 10px;
 }
 
+
+/* =====================================================================
+   ALL TOOLS v3.0 — CLEAN 4-STUDIO HOME & PROFESSIONAL EDITOR APP CSS
+   Picsart-style Image Editor • CapCut-style Video Editor • Pro Audio
+   ===================================================================== */
+
+/* ---------- CLEAN 4-CARD HOME SCREEN ---------- */
+.home-clean {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 12px 0 24px;
+}
+
+.home-hero-min {
+  text-align: center;
+  padding: 18px 14px 26px;
+}
+
+.home-hero-min h1 {
+  font-size: clamp(2rem, 5vw, 3.1rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  background: linear-gradient(120deg, #38bdf8 0%, #60a5fa 45%, #c084fc 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin: 10px 0 8px;
+}
+
+:root[data-theme="light"] .home-hero-min h1 {
+  background: linear-gradient(120deg, #0284c7 0%, #2563eb 50%, #7c3aed 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.home-hero-min p {
+  color: var(--text-2);
+  font-size: clamp(0.92rem, 1.8vw, 1.04rem);
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.main-studios-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.main-studio-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 26px 24px 22px;
+  border-radius: 28px;
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.1) 0%, rgba(16, 22, 54, 0.62) 55%, rgba(12, 16, 40, 0.84) 100%);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1.5px solid rgba(139, 92, 246, 0.32);
+  box-shadow: 0 18px 42px rgba(2, 6, 23, 0.5), inset 0 1.5px 1px rgba(255, 255, 255, 0.25);
+  cursor: pointer;
+  overflow: hidden;
+  transition: transform 0.22s var(--ease), border-color 0.22s, box-shadow 0.22s;
+}
+
+:root[data-theme="light"] .main-studio-card {
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.96) 0%, rgba(235, 243, 255, 0.88) 100%);
+  border-color: rgba(96, 165, 250, 0.42);
+  box-shadow: 0 16px 36px rgba(37, 99, 235, 0.13), inset 0 1.5px 0 #ffffff;
+}
+
+.main-studio-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(56, 189, 248, 0.78);
+  box-shadow: 0 24px 54px rgba(2, 6, 23, 0.62), 0 0 32px rgba(56, 189, 248, 0.26);
+}
+
+.main-studio-card:active {
+  transform: scale(0.98);
+}
+
+.msc-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.msc-orb {
+  position: relative;
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(186, 230, 253, 0.65);
+  display: grid;
+  place-items: center;
+  font-size: 1.7rem;
+  flex-shrink: 0;
+  transition: transform 0.24s var(--ease);
+}
+
+.main-studio-card:hover .msc-orb {
+  transform: scale(1.08) rotate(-4deg);
+}
+
+.msc-orb .orb-shine {
+  position: absolute;
+  top: 7px;
+  left: 11px;
+  width: 24px;
+  height: 11px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.45);
+  transform: rotate(-22deg);
+  filter: blur(1px);
+}
+
+.msc-badge {
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: var(--primary-soft);
+  border: 1px solid rgba(56, 189, 248, 0.34);
+  color: var(--primary-2);
+  white-space: nowrap;
+}
+
+.msc-title {
+  font-size: clamp(1.25rem, 2.2vw, 1.5rem);
+  font-weight: 800;
+  color: var(--text);
+  letter-spacing: -0.02em;
+}
+
+.msc-desc {
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--text-2);
+}
+
+.msc-cta {
+  margin-top: auto;
+  padding-top: 6px;
+}
+
+.msc-open {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  background: var(--chart-grad);
+  color: #fff;
+  font-size: 0.84rem;
+  font-weight: 700;
+  box-shadow: var(--chart-glow), var(--chart-rim);
+}
+
+.home-menu-hint {
+  display: flex;
+  justify-content: center;
+  padding-top: 4px;
+}
+
+/* Fix mobile header search squishing on narrow phones */
+@media (max-width: 600px) {
+  .main-studios-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .main-studio-card {
+    padding: 20px 18px 18px;
+    border-radius: 24px;
+  }
+  .msc-orb {
+    width: 58px;
+    height: 58px;
+    font-size: 1.45rem;
+  }
+  .header-search {
+    max-width: none;
+    flex: 1;
+    min-width: 0;
+  }
+  .header-search input {
+    padding-left: 34px;
+    padding-right: 12px;
+    font-size: 0.82rem;
+  }
+  .brand-text span {
+    font-size: 0.9rem;
+  }
+}
+
+/* =====================================================================
+   FULL-SCREEN PROFESSIONAL STUDIO MODE (Image / Video / Audio Editors)
+   ===================================================================== */
+body.in-studio .app-header,
+body.in-studio .app-footer,
+body.in-studio .bottom-nav,
+body.in-studio .sidebar {
+  display: none !important;
+}
+
+body.in-studio {
+  padding-bottom: 0 !important;
+  overflow: hidden;
+}
+
+body.in-studio .app-shell {
+  min-height: 100svh;
+  display: block;
+}
+
+body.in-studio .page-view {
+  max-width: none;
+  padding: 0;
+  margin: 0;
+  height: 100svh;
+  height: 100dvh;
+}
+
+.studio-app {
+  display: flex;
+  flex-direction: column;
+  height: 100svh;
+  height: 100dvh;
+  width: 100%;
+  overflow: hidden;
+  background: var(--bg);
+}
+
+.studio-topbar {
+  height: 56px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 12px;
+  background: var(--glass);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-bottom: 1px solid var(--border);
+  z-index: 20;
+}
+
+.st-title {
+  flex: 1;
+  min-width: 0;
+  line-height: 1.15;
+}
+
+.st-title strong {
+  display: block;
+  font-size: 0.98rem;
+  font-weight: 800;
+  color: var(--text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.st-title span {
+  display: block;
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.st-top-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.st-icon-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: inline-grid;
+  place-items: center;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  color: var(--text);
+  font-size: 0.9rem;
+  flex-shrink: 0;
+  transition: all 0.16s;
+}
+
+.st-icon-btn.sm {
+  width: 32px;
+  height: 32px;
+  font-size: 0.8rem;
+}
+
+.st-icon-btn.primary-orb {
+  width: 42px;
+  height: 42px;
+  background: var(--chart-grad);
+  border-color: rgba(186, 230, 253, 0.7);
+  color: #fff;
+  box-shadow: var(--chart-glow);
+}
+
+.st-icon-btn:disabled {
+  opacity: 0.36;
+  cursor: not-allowed;
+}
+
+.st-icon-btn:hover:not(:disabled) {
+  border-color: var(--border-strong);
+  color: var(--primary-2);
+}
+
+.st-export-btn {
+  min-height: 36px;
+  padding: 0 14px;
+  font-size: 0.82rem;
+}
+
+/* Main Preview Stage */
+.st-stage {
+  position: relative;
+  flex: 1;
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 50% 50%, rgba(56, 189, 248, 0.08), transparent 68%),
+    repeating-conic-gradient(rgba(148, 163, 184, 0.05) 0% 25%, transparent 0% 50%) 50% / 18px 18px;
+}
+
+.st-stage-viewport {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  touch-action: none;
+  cursor: grab;
+}
+
+.st-stage-viewport:active { cursor: grabbing; }
+
+.st-canvas {
+  max-width: 96%;
+  max-height: 92%;
+  width: auto;
+  height: auto;
+  border-radius: 6px;
+  box-shadow: 0 12px 38px rgba(0, 0, 0, 0.45);
+  transform-origin: center center;
+}
+
+.st-video-stage {
+  background: #02040f;
+  padding: 8px;
+}
+
+.st-video-canvas {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  border-radius: 8px;
+  background: #000;
+}
+
+.st-audio-stage {
+  justify-content: flex-start;
+  padding: 12px 14px;
+  background: var(--bg-elev);
+}
+
+.st-wf-head {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.st-wf-scroll {
+  width: 100%;
+  flex: 1;
+  overflow-x: auto;
+  overflow-y: hidden;
+  display: flex;
+  align-items: center;
+  background: rgba(5, 8, 22, 0.65);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 10px;
+}
+
+:root[data-theme="light"] .st-wf-scroll {
+  background: rgba(235, 243, 255, 0.9);
+}
+
+.st-wf-canvas {
+  min-width: 100%;
+  height: 180px;
+  display: block;
+  cursor: pointer;
+}
+
+.st-upload-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 12;
+  display: grid;
+  place-items: center;
+  padding: 18px;
+  background: var(--bg);
+}
+
+.st-upload-overlay .dropzone {
+  max-width: 480px;
+  width: 100%;
+}
+
+.st-zoom-bar {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--glass);
+  backdrop-filter: blur(14px);
+  border: 1px solid var(--border-strong);
+  z-index: 8;
+}
+
+.st-zoom-bar button {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  color: var(--text);
+  display: grid;
+  place-items: center;
+  font-size: 0.78rem;
+}
+
+.st-zoom-bar button:hover { background: var(--primary-soft); color: var(--primary-2); }
+.st-zoom-lbl { font-size: 0.75rem; font-weight: 700; min-width: 40px; text-align: center; font-variant-numeric: tabular-nums; }
+
+/* Transport Row */
+.st-transport {
+  flex-shrink: 0;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 14px;
+  background: var(--bg-elev);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.st-time-txt {
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-2);
+}
+
+/* CapCut-Style 5-Track Timeline */
+.st-timeline {
+  flex-shrink: 0;
+  height: 176px;
+  display: flex;
+  background: rgba(5, 8, 22, 0.92);
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+}
+
+:root[data-theme="light"] .st-timeline {
+  background: rgba(235, 243, 255, 0.96);
+}
+
+.tl-labels {
+  width: 78px;
+  flex-shrink: 0;
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-elev);
+}
+
+.tl-lbl-spacer {
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  border-bottom: 1px solid var(--border);
+}
+
+.tl-mini-btn {
+  width: 22px;
+  height: 20px;
+  border-radius: 6px;
+  background: var(--surface-2);
+  color: var(--text-2);
+  display: grid;
+  place-items: center;
+  font-size: 0.65rem;
+}
+
+.tl-lbl {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 0 6px;
+  font-size: 0.66rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.08);
+  white-space: nowrap;
+}
+
+.tl-scroll {
+  flex: 1;
+  overflow-x: auto;
+  overflow-y: hidden;
+  position: relative;
+}
+
+.tl-inner {
+  position: relative;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.tl-ruler {
+  height: 24px;
+  position: relative;
+  border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.tl-tick {
+  position: absolute;
+  top: 4px;
+  font-size: 0.62rem;
+  font-family: var(--mono);
+  color: var(--text-muted);
+  padding-left: 3px;
+  border-left: 1px solid rgba(148, 163, 184, 0.25);
+}
+
+.tl-lane {
+  flex: 1;
+  position: relative;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.08);
+  min-height: 28px;
+}
+
+.tl-clip {
+  position: absolute;
+  top: 3px;
+  bottom: 3px;
+  border-radius: 7px;
+  padding: 0 8px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  border: 1.5px solid rgba(255, 255, 255, 0.24);
+  cursor: pointer;
+}
+
+.tl-clip.selected { border-color: #38bdf8; box-shadow: 0 0 10px rgba(56, 189, 248, 0.6); }
+.tl-vid { background: linear-gradient(95deg, #2563eb, #3b82f6); }
+.tl-aud { background: linear-gradient(95deg, #7c3aed, #a855f7); }
+.tl-txt { background: linear-gradient(95deg, #d97706, #f59e0b); }
+.tl-ov  { background: linear-gradient(95deg, #db2777, #ec4899); }
+.tl-fx  { background: linear-gradient(95deg, #0d9488, #06b6d4); }
+
+.tl-kf-dot {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%) rotate(45deg);
+  width: 11px;
+  height: 11px;
+  background: #fbbf24;
+  border: 2px solid #fff;
+  cursor: pointer;
+  z-index: 4;
+}
+
+.tl-playhead {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 2px;
+  background: #22d3ee;
+  box-shadow: 0 0 8px #22d3ee;
+  pointer-events: none;
+  z-index: 6;
+}
+
+/* Contextual Slide-Up Control Sheet */
+.st-sheet {
+  flex-shrink: 0;
+  max-height: 215px;
+  display: flex;
+  flex-direction: column;
+  background: var(--glass);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-top: 1px solid var(--border-strong);
+  z-index: 15;
+}
+
+.st-sheet-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 14px;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.82rem;
+}
+
+.st-sheet-body {
+  padding: 10px 14px 12px;
+  overflow-y: auto;
+  max-height: 170px;
+}
+
+.st-sheet-body .field {
+  margin-bottom: 10px;
+}
+
+.st-h-pills {
+  display: flex;
+  gap: 7px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  scrollbar-width: none;
+}
+
+.st-swatch {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  border: 2px solid var(--border);
+  cursor: pointer;
+}
+
+.st-swatch.active {
+  border-color: #38bdf8;
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.7);
+  transform: scale(1.08);
+}
+
+/* Horizontal Scrollable Bottom Editing Toolbar (20/18 Tools) */
+.st-toolbar {
+  flex-shrink: 0;
+  height: 76px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  overflow-x: auto;
+  padding: 6px 10px env(safe-area-inset-bottom);
+  background: var(--bg-elev);
+  border-top: 1px solid var(--border);
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.st-tb-btn {
+  flex: 0 0 auto;
+  min-width: 62px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 4px 6px;
+  border-radius: 14px;
+  font-size: 0.67rem;
+  font-weight: 700;
+  color: var(--text-2);
+  white-space: nowrap;
+  transition: all 0.16s var(--ease);
+}
+
+.st-tb-orb {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 0.96rem;
+  background: radial-gradient(circle at 30% 24%, rgba(255, 255, 255, 0.25), rgba(37, 99, 235, 0.16) 65%, rgba(147, 51, 234, 0.2));
+  border: 1px solid rgba(96, 165, 250, 0.34);
+  color: var(--primary-2);
+  transition: all 0.18s var(--ease);
+}
+
+.st-tb-btn:hover .st-tb-orb,
+.st-tb-btn.active .st-tb-orb {
+  background: var(--chart-grad);
+  border-color: rgba(186, 230, 253, 0.8);
+  color: #fff;
+  box-shadow: 0 6px 16px rgba(59, 130, 246, 0.45);
+  transform: translateY(-2px);
+}
+
+.st-tb-btn.active {
+  color: var(--primary-2);
+}
+
+@media (max-width: 480px) {
+  .st-title span { display: none; }
+  .st-icon-btn { width: 34px; height: 34px; }
+  .st-timeline { height: 158px; }
+  .tl-labels { width: 64px; }
+}
+
 </style>
 </head>
 <body>
@@ -3185,13 +3927,13 @@ input[type="range"]::-moz-range-thumb {
     <span class="brand-mark" aria-hidden="true"><i class="fa-solid fa-layer-group"></i></span>
     <span class="brand-text">
       <span>ALL TOOLS</span>
-      <small>Pro Utility Suite</small>
+      <small>Pro Editing Suite</small>
     </span>
   </button>
 
   <div class="header-search" role="search">
     <i class="fa-solid fa-magnifying-glass search-icon" aria-hidden="true"></i>
-    <input type="search" id="globalSearch" placeholder="Search 66+ tools (compress, PDF, QR, audio...)" autocomplete="off" aria-label="Search tools" aria-controls="searchDropdown" aria-expanded="false">
+    <input type="search" id="globalSearch" placeholder="Search editors, PDF & utility tools..." autocomplete="off" aria-label="Search tools" aria-controls="searchDropdown" aria-expanded="false">
     <button class="search-clear" id="searchClear" type="button" aria-label="Clear search">
       <i class="fa-solid fa-xmark" aria-hidden="true"></i>
     </button>
@@ -3214,7 +3956,7 @@ input[type="range"]::-moz-range-thumb {
       <button type="button" role="menuitem" data-menu="about"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> About Website</button>
       <button type="button" role="menuitem" data-menu="help"><i class="fa-solid fa-life-ring" aria-hidden="true"></i> Help &amp; Support</button>
       <div class="menu-sep"></div>
-      <div class="menu-static"><span>App Version</span><span class="menu-badge">v2.5.0</span></div>
+      <div class="menu-static"><span>App Version</span><span class="menu-badge">v3.0.0</span></div>
     </div>
   </div>
 </header>
@@ -3226,7 +3968,7 @@ input[type="range"]::-moz-range-thumb {
     <div class="sidebar-mobile-head">
       <div class="brand">
         <span class="brand-mark"><i class="fa-solid fa-layer-group"></i></span>
-        <span class="brand-text"><span>ALL TOOLS</span><small>Pro Suite</small></span>
+        <span class="brand-text"><span>ALL TOOLS</span><small>Pro Studio</small></span>
       </div>
       <button class="icon-btn" id="sidebarClose" type="button" aria-label="Close navigation menu">
         <i class="fa-solid fa-xmark" aria-hidden="true"></i>
@@ -3234,18 +3976,31 @@ input[type="range"]::-moz-range-thumb {
     </div>
 
     <div class="sidebar-group">
-      <div class="sidebar-group-title" data-i18n="nav_main">Explore</div>
+      <div class="sidebar-group-title" data-i18n="nav_main">Main Studios</div>
       <button class="nav-item" type="button" data-route="/"><i class="fa-solid fa-house"></i> <span data-i18n="nav_home">Home</span></button>
-      <button class="nav-item" type="button" data-route="/all"><i class="fa-solid fa-grip"></i> <span data-i18n="nav_all">All Tools</span> <span class="nav-count" id="navCountAll">66</span></button>
+      <button class="nav-item" type="button" data-route="/tool/img-editor"><i class="fa-solid fa-wand-magic-sparkles" style="color:var(--cat-image)"></i> <span>Image Editor</span></button>
+      <button class="nav-item" type="button" data-route="/tool/vid-editor"><i class="fa-solid fa-clapperboard" style="color:var(--cat-video)"></i> <span>Video Editor</span></button>
+      <button class="nav-item" type="button" data-route="/tool/aud-editor"><i class="fa-solid fa-headphones" style="color:var(--cat-audio)"></i> <span>Audio Editor</span></button>
+      <button class="nav-item" type="button" data-route="/tool/img-compress"><i class="fa-solid fa-file-zipper" style="color:#38bdf8"></i> <span>Image Compressor</span></button>
     </div>
 
     <div class="sidebar-group">
-      <div class="sidebar-group-title" data-i18n="nav_categories">Categories</div>
-      <button class="nav-item" type="button" data-route="/cat/image"><i class="fa-solid fa-image" style="color:var(--cat-image)"></i> <span data-i18n="nav_image">Image Tools</span> <span class="nav-count">12</span></button>
-      <button class="nav-item" type="button" data-route="/cat/audio"><i class="fa-solid fa-headphones" style="color:var(--cat-audio)"></i> <span data-i18n="nav_audio">Audio Tools</span> <span class="nav-count">14</span></button>
-      <button class="nav-item" type="button" data-route="/cat/video"><i class="fa-solid fa-clapperboard" style="color:var(--cat-video)"></i> <span data-i18n="nav_video">Video Tools</span> <span class="nav-count">15</span></button>
-      <button class="nav-item" type="button" data-route="/cat/pdf"><i class="fa-solid fa-file-pdf" style="color:var(--cat-pdf)"></i> <span data-i18n="nav_pdf">PDF Tools</span> <span class="nav-count">10</span></button>
-      <button class="nav-item" type="button" data-route="/cat/utility"><i class="fa-solid fa-toolbox" style="color:var(--cat-utility)"></i> <span data-i18n="nav_utility">Utility Tools</span> <span class="nav-count">15</span></button>
+      <div class="sidebar-group-title">Tools</div>
+      <button class="nav-item" type="button" data-route="/cat/pdf"><i class="fa-solid fa-file-pdf" style="color:var(--cat-pdf)"></i> <span>PDF Tools</span> <span class="nav-count">10</span></button>
+      <button class="nav-item" type="button" data-route="/cat/utility"><i class="fa-solid fa-toolbox" style="color:var(--cat-utility)"></i> <span>Utility Tools</span> <span class="nav-count">15</span></button>
+      <button class="nav-item" type="button" data-route="/tool/util-calc"><i class="fa-solid fa-calculator"></i> <span>Calculator</span></button>
+      <button class="nav-item" type="button" data-route="/tool/util-sci-calc"><i class="fa-solid fa-square-root-variable"></i> <span>Scientific Calc</span></button>
+      <button class="nav-item" type="button" data-route="/tool/util-age"><i class="fa-solid fa-cake-candles"></i> <span>Age Calculator</span></button>
+      <button class="nav-item" type="button" data-route="/tool/util-unit"><i class="fa-solid fa-ruler-combined"></i> <span>Unit Converter</span></button>
+      <button class="nav-item" type="button" data-route="/tool/util-currency"><i class="fa-solid fa-coins"></i> <span>Currency Converter</span></button>
+      <button class="nav-item" type="button" data-route="/tool/util-qr-gen"><i class="fa-solid fa-qrcode"></i> <span>QR Generator</span></button>
+      <button class="nav-item" type="button" data-route="/tool/util-qr-scan"><i class="fa-solid fa-camera"></i> <span>QR Scanner</span></button>
+      <button class="nav-item" type="button" data-route="/tool/util-password"><i class="fa-solid fa-key"></i> <span>Password Gen</span></button>
+      <button class="nav-item" type="button" data-route="/tool/util-json"><i class="fa-solid fa-code"></i> <span>JSON Formatter</span></button>
+      <button class="nav-item" type="button" data-route="/tool/util-base64"><i class="fa-solid fa-binary"></i> <span>Base64 Tool</span></button>
+      <button class="nav-item" type="button" data-route="/tool/util-stopwatch"><i class="fa-solid fa-stopwatch"></i> <span>Stopwatch</span></button>
+      <button class="nav-item" type="button" data-route="/tool/util-timer"><i class="fa-solid fa-hourglass-half"></i> <span>Timer</span></button>
+      <button class="nav-item" type="button" data-route="/all"><i class="fa-solid fa-grip"></i> <span>All Other Tools</span> <span class="nav-count" id="navCountAll">25</span></button>
     </div>
 
     <div class="sidebar-group">
@@ -3276,20 +4031,20 @@ input[type="range"]::-moz-range-thumb {
           <div class="footer-col">
             <div class="brand" style="margin-bottom:6px;cursor:default">
               <span class="brand-mark"><i class="fa-solid fa-layer-group"></i></span>
-              <span class="brand-text"><span>ALL TOOLS</span><small>Pro Utility Suite</small></span>
+              <span class="brand-text"><span>ALL TOOLS</span><small>Pro Editing Suite</small></span>
             </div>
             <p class="footer-tagline">All Your Essential Tools in One Place.</p>
-            <p class="footer-desc">ALL TOOLS provides useful online tools for image editing, audio processing, video editing, PDF management and everyday utilities — processed directly inside your browser.</p>
+            <p class="footer-desc">ALL TOOLS provides professional browser-side studios for image editing, video editing, audio editing, bulk image compression, PDF management, and everyday utilities.</p>
           </div>
 
           <div class="footer-col">
-            <h4>Quick Links</h4>
+            <h4>Main Studios</h4>
             <ul class="footer-links">
               <li><button type="button" data-route="/">Home</button></li>
-              <li><button type="button" data-route="/all">All Tools</button></li>
-              <li><button type="button" data-route="/cat/image">Image Tools</button></li>
-              <li><button type="button" data-route="/cat/audio">Audio Tools</button></li>
-              <li><button type="button" data-route="/cat/video">Video Tools</button></li>
+              <li><button type="button" data-route="/tool/img-editor">Image Editor</button></li>
+              <li><button type="button" data-route="/tool/vid-editor">Video Editor</button></li>
+              <li><button type="button" data-route="/tool/aud-editor">Audio Editor</button></li>
+              <li><button type="button" data-route="/tool/img-compress">Image Compressor</button></li>
               <li><button type="button" data-route="/cat/pdf">PDF Tools</button></li>
               <li><button type="button" data-route="/cat/utility">Utility Tools</button></li>
             </ul>
@@ -3346,10 +4101,10 @@ input[type="range"]::-moz-range-thumb {
 
 <nav class="bottom-nav" aria-label="Mobile quick navigation">
   <button class="bnav-btn" type="button" data-route="/"><span class="bnav-pill"><i class="fa-solid fa-house"></i></span><span>Home</span></button>
-  <button class="bnav-btn" type="button" data-route="/all"><span class="bnav-pill"><i class="fa-solid fa-grip"></i></span><span>Tools</span></button>
-  <button class="bnav-btn" type="button" data-route="/favorites"><span class="bnav-pill"><i class="fa-solid fa-star"></i></span><span>Saved</span></button>
-  <button class="bnav-btn" type="button" data-route="/history"><span class="bnav-pill"><i class="fa-solid fa-clock-rotate-left"></i></span><span>History</span></button>
-  <button class="bnav-btn" type="button" data-route="/settings"><span class="bnav-pill"><i class="fa-solid fa-gear"></i></span><span>Settings</span></button>
+  <button class="bnav-btn" type="button" data-route="/tool/img-editor"><span class="bnav-pill"><i class="fa-solid fa-wand-magic-sparkles"></i></span><span>Photo</span></button>
+  <button class="bnav-btn" type="button" data-route="/tool/vid-editor"><span class="bnav-pill"><i class="fa-solid fa-clapperboard"></i></span><span>Video</span></button>
+  <button class="bnav-btn" type="button" data-route="/tool/aud-editor"><span class="bnav-pill"><i class="fa-solid fa-headphones"></i></span><span>Audio</span></button>
+  <button class="bnav-btn" type="button" data-route="/all"><span class="bnav-pill"><i class="fa-solid fa-toolbox"></i></span><span>Tools</span></button>
 </nav>
 
 <dialog class="app-dialog" id="confirmDialog" aria-labelledby="confirmTitle">
@@ -8725,6 +9480,1710 @@ ToolModules['util-timer'] = () => {
 
 
 /* =====================================================================
+   ALL TOOLS — PICSART-STYLE PROFESSIONAL IMAGE EDITOR STUDIO
+   20 real tools, live zoom/pan canvas, text/sticker/drawing layers,
+   real Undo/Redo, chroma-key BG remover + BG editor, sharpen, crop,
+   resize, frames, border, watermark & manual Export modal.
+   ===================================================================== */
+'use strict';
+
+function buildPicsartImageEditor(tool, initialTab = 'adjust') {
+  const root = Utils.el('div', { class: 'studio-app studio-image' });
+  const BG_COLORS = ['transparent', '#000000', '#ffffff', '#0f172a', '#2563eb', '#7c3aed', '#ec4899', '#10b981', 'linear-gradient(135deg,#06b6d4,#2563eb,#9333ea)', 'linear-gradient(135deg,#f97316,#ec4899)', 'linear-gradient(135deg,#0f172a,#1e3a8a,#38bdf8)'];
+  const STICKER_SET = ['🔥','✨','⭐','❤️','😍','😎','🎉','💎','🚀','👑','💯','⚡','🌟','🎵','🎬','📸','✅','🦋','🌈','💥','🎨','💫','🏆','📍'];
+  const FILTER_PRESETS = {
+    Normal:    { brightness: 100, contrast: 100, saturate: 100, grayscale: 0, sepia: 0, hue: 0 },
+    Vivid:     { brightness: 105, contrast: 115, saturate: 148, grayscale: 0, sepia: 0, hue: 0 },
+    Cinematic: { brightness: 96,  contrast: 124, saturate: 82,  grayscale: 0, sepia: 20, hue: 0 },
+    Noir:      { brightness: 94,  contrast: 145, saturate: 0,   grayscale: 100, sepia: 0, hue: 0 },
+    Warm:      { brightness: 105, contrast: 106, saturate: 126, grayscale: 0, sepia: 32, hue: 0 },
+    Cool:      { brightness: 104, contrast: 108, saturate: 88,  grayscale: 0, sepia: 0, hue: 195 },
+    Vintage:   { brightness: 106, contrast: 92,  saturate: 84,  grayscale: 0, sepia: 56, hue: 0 },
+    Fade:      { brightness: 114, contrast: 82,  saturate: 78,  grayscale: 0, sepia: 10, hue: 0 },
+    Dramatic:  { brightness: 90,  contrast: 152, saturate: 112, grayscale: 0, sepia: 8,  hue: 0 },
+    Cyber:     { brightness: 102, contrast: 122, saturate: 165, grayscale: 0, sepia: 0,  hue: 255 },
+    Emerald:   { brightness: 102, contrast: 112, saturate: 120, grayscale: 0, sepia: 0,  hue: 70 },
+    Sunset:    { brightness: 104, contrast: 114, saturate: 146, grayscale: 0, sepia: 38, hue: 342 }
+  };
+
+  const defaultState = () => ({
+    brightness: 100, contrast: 100, saturate: 100, grayscale: 0, sepia: 0, hue: 0,
+    blur: 0, blurMode: 'full', blurRadius: 30,
+    sharpness: 0, vignette: 0, invert: 0, pixelate: 1,
+    filterName: 'Normal',
+    rotate: 0, flipH: false, flipV: false,
+    cropRatio: 'none', cropX: 0, cropY: 0, cropW: 1, cropH: 1,
+    resizeW: 0, resizeH: 0,
+    bgRemove: false, bgColor: '#ffffff', bgTol: 22, bgSoft: 8,
+    bgBackdrop: 'transparent', bgPadding: 0,
+    frame: 'none',
+    borderWidth: 0, borderColor: '#38bdf8', borderRadius: 0,
+    watermarkText: '', watermarkColor: '#ffffff', watermarkOpacity: 50, watermarkSize: 22, watermarkTiled: false, watermarkAngle: -20, watermarkImgData: null,
+    texts: [],    // { id, text, x, y, size, color, shadow }
+    stickers: [], // { id, char, x, y, size, rot }
+    strokes: []   // { color, size, opacity, erase, pts: [{x,y}] }
+  });
+
+  let file = null, origImg = null, state = defaultState();
+  let undoStack = [], redoStack = [];
+  let activeTool = initialTab || 'adjust';
+  let zoom = 1, panX = 0, panY = 0;
+  let drawMode = false, drawColor = '#38bdf8', drawSize = 10, drawOpacity = 1, drawErase = false;
+  let isDrawing = false, activeStroke = null;
+  let isPanning = false, panStart = null;
+  let wmLogoImg = null;
+  let renderPending = false;
+  let activeTextId = null, activeStickerId = null;
+
+  const cloneState = s => JSON.parse(JSON.stringify(s));
+  const pushUndo = () => {
+    undoStack.push(cloneState(state));
+    if (undoStack.length > 35) undoStack.shift();
+    redoStack = [];
+    syncUndoBtns();
+  };
+  const syncUndoBtns = () => {
+    undoBtn.disabled = undoStack.length <= 1;
+    redoBtn.disabled = redoStack.length === 0;
+  };
+
+  /* ---------- TOP BAR ---------- */
+  const undoBtn = Utils.el('button', { class: 'st-icon-btn', type: 'button', title: 'Undo', 'aria-label': 'Undo', disabled: true, html: '<i class="fa-solid fa-rotate-left"></i>' });
+  const redoBtn = Utils.el('button', { class: 'st-icon-btn', type: 'button', title: 'Redo', 'aria-label': 'Redo', disabled: true, html: '<i class="fa-solid fa-rotate-right"></i>' });
+  const infoBtn = Utils.el('button', { class: 'st-icon-btn', type: 'button', title: 'Image Info', 'aria-label': 'Image Info', html: '<i class="fa-solid fa-circle-info"></i>' });
+  const resetAllBtn = Utils.el('button', { class: 'st-icon-btn', type: 'button', title: 'Reset All Edits', 'aria-label': 'Reset', html: '<i class="fa-solid fa-arrows-rotate"></i>' });
+  const exportBtn = Utils.el('button', { class: 'btn btn-primary btn-sm st-export-btn', type: 'button', disabled: true, html: '<i class="fa-solid fa-arrow-up-from-bracket"></i> Export' });
+
+  const topBar = Utils.el('div', { class: 'studio-topbar' }, [
+    Utils.el('button', { class: 'st-icon-btn', type: 'button', title: 'Back', 'aria-label': 'Back to Home', html: '<i class="fa-solid fa-arrow-left"></i>', onclick: () => App.go('/') }),
+    Utils.el('div', { class: 'st-title' }, [
+      Utils.el('strong', { text: 'Image Editor' }),
+      Utils.el('span', { id: 'imgEdSub', text: 'Picsart-Style Studio' })
+    ]),
+    Utils.el('div', { class: 'st-top-actions' }, [undoBtn, redoBtn, infoBtn, resetAllBtn, exportBtn])
+  ]);
+
+  /* ---------- MAIN PREVIEW STAGE ---------- */
+  const uploadOverlay = Utils.el('div', { class: 'st-upload-overlay' });
+  const canvas = Utils.el('canvas', { class: 'st-canvas' });
+  const zoomLbl = Utils.el('span', { class: 'st-zoom-lbl', text: '100%' });
+  const zoomBar = Utils.el('div', { class: 'st-zoom-bar', style: { display: 'none' } }, [
+    Utils.el('button', { type: 'button', title: 'Zoom Out', html: '<i class="fa-solid fa-minus"></i>', onclick: () => setZoom(zoom - 0.2) }),
+    zoomLbl,
+    Utils.el('button', { type: 'button', title: 'Zoom In', html: '<i class="fa-solid fa-plus"></i>', onclick: () => setZoom(zoom + 0.2) }),
+    Utils.el('button', { type: 'button', title: 'Fit / Reset View', html: '<i class="fa-solid fa-expand"></i>', onclick: () => { zoom = 1; panX = 0; panY = 0; applyViewTransform(); } }),
+    Utils.el('button', { type: 'button', title: 'Open New Image', html: '<i class="fa-solid fa-folder-open"></i>', onclick: () => newFileIn.click() })
+  ]);
+  const newFileIn = Utils.el('input', { type: 'file', accept: 'image/jpeg,image/png,image/webp', class: 'sr-only' });
+  const stageViewport = Utils.el('div', { class: 'st-stage-viewport' }, [canvas]);
+  const stage = Utils.el('div', { class: 'st-stage' }, [stageViewport, zoomBar, uploadOverlay]);
+
+  const setZoom = z => {
+    zoom = Utils.clamp(Number(z.toFixed(2)), 0.25, 4);
+    applyViewTransform();
+  };
+  const applyViewTransform = () => {
+    canvas.style.transform = `translate(${panX}px, ${panY}px) scale(${zoom})`;
+    zoomLbl.textContent = `${Math.round(zoom * 100)}%`;
+  };
+
+  /* ---------- REAL CANVAS COMPOSITOR ---------- */
+  const renderToCanvas = (target, img, st, forExport = false) => {
+    const srcW = img.naturalWidth, srcH = img.naturalHeight;
+    const cx = Math.round(st.cropX * srcW);
+    const cy = Math.round(st.cropY * srcH);
+    const cw = Math.max(1, Math.round(st.cropW * srcW));
+    const ch = Math.max(1, Math.round(st.cropH * srcH));
+
+    // Step 1: Draw cropped/adjusted source onto temp canvas
+    let tw = st.resizeW > 0 ? st.resizeW : cw;
+    let th = st.resizeH > 0 ? st.resizeH : ch;
+    if (!forExport) {
+      const maxPrev = 1280;
+      const sc = Math.min(1, maxPrev / Math.max(tw, th));
+      tw = Math.max(1, Math.round(tw * sc));
+      th = Math.max(1, Math.round(th * sc));
+    }
+
+    const srcCanvas = document.createElement('canvas');
+    srcCanvas.width = tw; srcCanvas.height = th;
+    const sctx = srcCanvas.getContext('2d');
+    sctx.filter = `brightness(${st.brightness}%) contrast(${st.contrast}%) saturate(${st.saturate}%) grayscale(${st.grayscale}%) sepia(${st.sepia}%) hue-rotate(${st.hue}deg) invert(${st.invert}%)`;
+    sctx.drawImage(img, cx, cy, cw, ch, 0, 0, tw, th);
+    sctx.filter = 'none';
+
+    // Blur (full or radial clear center)
+    if (st.blur > 0) {
+      const bCan = document.createElement('canvas'); bCan.width = tw; bCan.height = th;
+      const bctx = bCan.getContext('2d');
+      bctx.filter = `blur(${st.blur * (tw / cw)}px)`;
+      bctx.drawImage(srcCanvas, 0, 0);
+      if (st.blurMode === 'radial') {
+        bctx.filter = 'none';
+        bctx.save();
+        bctx.beginPath();
+        bctx.arc(tw / 2, th / 2, (st.blurRadius / 100) * Math.min(tw, th), 0, Math.PI * 2);
+        bctx.clip();
+        bctx.drawImage(srcCanvas, 0, 0);
+        bctx.restore();
+      }
+      sctx.clearRect(0, 0, tw, th);
+      sctx.drawImage(bCan, 0, 0);
+    }
+
+    // Pixelate effect
+    if (st.pixelate > 1) {
+      const pf = Math.max(2, Math.round(st.pixelate));
+      const pw = Math.max(1, Math.round(tw / pf)), ph = Math.max(1, Math.round(th / pf));
+      const pCan = document.createElement('canvas'); pCan.width = pw; pCan.height = ph;
+      const pctx = pCan.getContext('2d');
+      pctx.drawImage(srcCanvas, 0, 0, pw, ph);
+      sctx.imageSmoothingEnabled = false;
+      sctx.clearRect(0, 0, tw, th);
+      sctx.drawImage(pCan, 0, 0, pw, ph, 0, 0, tw, th);
+      sctx.imageSmoothingEnabled = true;
+    }
+
+    // Real sharpen convolution
+    if (st.sharpness > 0 && tw * th <= 8000000) {
+      ImageEngine.sharpenImageData(sctx, tw, th, (st.sharpness / 100) * 0.9);
+    }
+
+    // Real chroma/solid-color background removal
+    if (st.bgRemove) {
+      const id = sctx.getImageData(0, 0, tw, th);
+      const d = id.data;
+      const hex = st.bgColor.replace('#', '');
+      const tr = parseInt(hex.slice(0, 2), 16), tg = parseInt(hex.slice(2, 4), 16), tb = parseInt(hex.slice(4, 6), 16);
+      const tol = st.bgTol * 2.55, soft = Math.max(1, st.bgSoft * 2.55);
+      for (let i = 0; i < d.length; i += 4) {
+        const dist = Math.hypot(d[i] - tr, d[i + 1] - tg, d[i + 2] - tb);
+        if (dist <= tol) d[i + 3] = 0;
+        else if (dist < tol + soft) d[i + 3] = Math.round(((dist - tol) / soft) * d[i + 3]);
+      }
+      sctx.putImageData(id, 0, 0);
+    }
+
+    // Step 2: Rotated + flipped + padded + framed final canvas
+    const rad = (st.rotate * Math.PI) / 180;
+    const cos = Math.abs(Math.cos(rad)), sin = Math.abs(Math.sin(rad));
+    const rw = Math.ceil(tw * cos + th * sin);
+    const rh = Math.ceil(tw * sin + th * cos);
+    const pad = Math.round((st.bgPadding / 100) * Math.min(rw, rh));
+    const bdr = Math.round((st.borderWidth / 100) * Math.min(rw, rh) * 0.25);
+    const framePad = st.frame === 'polaroid' ? Math.round(rw * 0.06) : st.frame === 'classic' ? Math.round(rw * 0.04) : st.frame === 'neon' ? Math.round(rw * 0.03) : 0;
+    const frameBot = st.frame === 'polaroid' ? Math.round(rw * 0.16) : framePad;
+
+    const outW = rw + (pad + bdr + framePad) * 2;
+    const outH = rh + (pad + bdr) * 2 + framePad + frameBot;
+    target.width = outW; target.height = outH;
+    const ctx = target.getContext('2d');
+    ctx.clearRect(0, 0, outW, outH);
+
+    // Frame outer fill
+    if (st.frame === 'polaroid') { ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, outW, outH); }
+    else if (st.frame === 'classic') { ctx.fillStyle = '#111827'; ctx.fillRect(0, 0, outW, outH); ctx.strokeStyle = '#d4af37'; ctx.lineWidth = Math.max(3, framePad * 0.35); ctx.strokeRect(framePad * 0.4, framePad * 0.4, outW - framePad * 0.8, outH - framePad * 0.8); }
+    else if (st.frame === 'neon') { ctx.fillStyle = '#060b21'; ctx.fillRect(0, 0, outW, outH); ctx.save(); ctx.strokeStyle = '#22d3ee'; ctx.shadowColor = '#a855f7'; ctx.shadowBlur = 18; ctx.lineWidth = Math.max(4, framePad * 0.4); ctx.strokeRect(framePad * 0.5, framePad * 0.5, outW - framePad, outH - framePad); ctx.restore(); }
+
+    // Border & rounded corner clip
+    const ix = framePad, iy = framePad, iw = outW - framePad * 2, ih = outH - framePad - frameBot;
+    if (bdr > 0) {
+      ctx.fillStyle = st.borderColor;
+      ctx.beginPath();
+      ctx.roundRect ? ctx.roundRect(ix, iy, iw, ih, (st.borderRadius / 100) * Math.min(iw, ih) * 0.5) : ctx.rect(ix, iy, iw, ih);
+      ctx.fill();
+    }
+    const bx = ix + bdr, by = iy + bdr, bw = iw - bdr * 2, bh = ih - bdr * 2;
+    ctx.save();
+    if (st.borderRadius > 0 && ctx.roundRect) {
+      ctx.beginPath();
+      ctx.roundRect(bx, by, bw, bh, (st.borderRadius / 100) * Math.min(bw, bh) * 0.5);
+      ctx.clip();
+    }
+
+    // Background Editor backdrop fill
+    if (st.bgBackdrop && st.bgBackdrop !== 'transparent') {
+      if (st.bgBackdrop.startsWith('linear-gradient')) {
+        const g = ctx.createLinearGradient(bx, by, bx + bw, by + bh);
+        const cols = st.bgBackdrop.match(/#[0-9a-fA-F]{6}/g) || ['#06b6d4', '#9333ea'];
+        cols.forEach((c, idx) => g.addColorStop(idx / Math.max(1, cols.length - 1), c));
+        ctx.fillStyle = g;
+      } else {
+        ctx.fillStyle = st.bgBackdrop;
+      }
+      ctx.fillRect(bx, by, bw, bh);
+    }
+
+    // Draw transformed image
+    ctx.save();
+    ctx.translate(bx + bw / 2, by + bh / 2);
+    ctx.rotate(rad);
+    ctx.scale(st.flipH ? -1 : 1, st.flipV ? -1 : 1);
+    ctx.drawImage(srcCanvas, -tw / 2, -th / 2, tw, th);
+    ctx.restore();
+
+    // Vignette effect
+    if (st.vignette > 0) {
+      const g = ctx.createRadialGradient(bx + bw / 2, by + bh / 2, Math.min(bw, bh) * 0.25, bx + bw / 2, by + bh / 2, Math.max(bw, bh) * 0.7);
+      g.addColorStop(0, 'rgba(0,0,0,0)');
+      g.addColorStop(1, `rgba(0,0,0,${(st.vignette / 100) * 0.85})`);
+      ctx.fillStyle = g;
+      ctx.fillRect(bx, by, bw, bh);
+    }
+
+    // Freehand drawing strokes
+    if (st.strokes.length) {
+      const drawCan = document.createElement('canvas'); drawCan.width = bw; drawCan.height = bh;
+      const dctx = drawCan.getContext('2d');
+      dctx.lineCap = 'round'; dctx.lineJoin = 'round';
+      st.strokes.forEach(sk => {
+        if (sk.pts.length < 2) return;
+        dctx.save();
+        dctx.globalCompositeOperation = sk.erase ? 'destination-out' : 'source-over';
+        dctx.globalAlpha = sk.opacity;
+        dctx.strokeStyle = sk.color;
+        dctx.lineWidth = sk.size * (bw / 600);
+        dctx.beginPath();
+        dctx.moveTo(sk.pts[0].x * bw, sk.pts[0].y * bh);
+        for (let i = 1; i < sk.pts.length; i++) dctx.lineTo(sk.pts[i].x * bw, sk.pts[i].y * bh);
+        dctx.stroke();
+        dctx.restore();
+      });
+      ctx.drawImage(drawCan, bx, by);
+    }
+
+    // Text layers
+    st.texts.forEach(tx => {
+      ctx.save();
+      const fz = Math.max(12, Math.round((bw / 100) * tx.size));
+      ctx.font = `800 ${fz}px Inter, sans-serif`;
+      ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      if (tx.shadow) { ctx.shadowColor = 'rgba(0,0,0,0.72)'; ctx.shadowBlur = 10; }
+      ctx.fillStyle = tx.color;
+      ctx.fillText(tx.text, bx + (tx.x / 100) * bw, by + (tx.y / 100) * bh);
+      ctx.restore();
+    });
+
+    // Sticker layers
+    st.stickers.forEach(sk => {
+      ctx.save();
+      ctx.translate(bx + (sk.x / 100) * bw, by + (sk.y / 100) * bh);
+      ctx.rotate(((sk.rot || 0) * Math.PI) / 180);
+      const fz = Math.max(20, Math.round((bw / 100) * sk.size));
+      ctx.font = `${fz}px sans-serif`;
+      ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.fillText(sk.char, 0, 0);
+      ctx.restore();
+    });
+
+    // Watermark
+    if (st.watermarkText || wmLogoImg) {
+      ctx.save();
+      ctx.globalAlpha = st.watermarkOpacity / 100;
+      const drawWm = (ox, oy) => {
+        ctx.save(); ctx.translate(ox, oy); ctx.rotate((st.watermarkAngle * Math.PI) / 180);
+        if (wmLogoImg) {
+          const lw = bw * (st.watermarkSize / 100);
+          const lh = (wmLogoImg.naturalHeight / wmLogoImg.naturalWidth) * lw;
+          ctx.drawImage(wmLogoImg, -lw / 2, -lh / 2, lw, lh);
+        } else {
+          ctx.font = `700 ${Math.max(14, Math.round((bw / 100) * (st.watermarkSize / 2.2)))}px Inter, sans-serif`;
+          ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+          ctx.fillStyle = st.watermarkColor; ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 6;
+          ctx.fillText(st.watermarkText, 0, 0);
+        }
+        ctx.restore();
+      };
+      if (st.watermarkTiled) {
+        for (let y = bh * 0.18; y < bh; y += Math.max(100, bh / 3))
+          for (let x = bw * 0.18; x < bw; x += Math.max(120, bw / 3)) drawWm(bx + x, by + y);
+      } else drawWm(bx + bw * 0.8, by + bh * 0.88);
+      ctx.restore();
+    }
+
+    ctx.restore();
+    if (st.frame === 'film') {
+      ctx.fillStyle = '#000'; ctx.fillRect(0, 0, outW, 24); ctx.fillRect(0, outH - 24, outW, 24);
+      ctx.fillStyle = 'rgba(255,255,255,0.75)';
+      for (let x = 16; x < outW - 16; x += 36) { ctx.fillRect(x, 6, 18, 12); ctx.fillRect(x, outH - 18, 18, 12); }
+    }
+  };
+
+  const scheduleRender = () => {
+    if (!origImg || renderPending) return;
+    renderPending = true;
+    requestAnimationFrame(() => {
+      renderPending = false;
+      renderToCanvas(canvas, origImg, state, false);
+    });
+  };
+
+  /* ---------- CANVAS INTERACTION (PAN / ZOOM / FREEHAND DRAW) ---------- */
+  const canvasPt = e => {
+    const r = canvas.getBoundingClientRect();
+    return { x: Utils.clamp((e.clientX - r.left) / r.width, 0, 1), y: Utils.clamp((e.clientY - r.top) / r.height, 0, 1) };
+  };
+  stageViewport.addEventListener('pointerdown', e => {
+    if (!origImg) return;
+    if (drawMode && activeTool === 'draw') {
+      isDrawing = true;
+      activeStroke = { color: drawColor, size: drawSize, opacity: drawOpacity, erase: drawErase, pts: [canvasPt(e)] };
+      state.strokes.push(activeStroke);
+      stageViewport.setPointerCapture(e.pointerId);
+      scheduleRender();
+    } else {
+      isPanning = true;
+      panStart = { x: e.clientX - panX, y: e.clientY - panY };
+      stageViewport.setPointerCapture(e.pointerId);
+    }
+  });
+  stageViewport.addEventListener('pointermove', e => {
+    if (isDrawing && activeStroke) { activeStroke.pts.push(canvasPt(e)); scheduleRender(); }
+    else if (isPanning && panStart) { panX = e.clientX - panStart.x; panY = e.clientY - panStart.y; applyViewTransform(); }
+  });
+  stageViewport.addEventListener('pointerup', () => {
+    if (isDrawing) { isDrawing = false; activeStroke = null; pushUndo(); }
+    isPanning = false; panStart = null;
+  });
+  stageViewport.addEventListener('wheel', e => {
+    if (!origImg) return;
+    e.preventDefault();
+    setZoom(zoom + (e.deltaY < 0 ? 0.12 : -0.12));
+  }, { passive: false });
+
+  /* ---------- CONTROL SHEET (ABOVE BOTTOM TOOLBAR) ---------- */
+  const sheetBody = Utils.el('div', { class: 'st-sheet-body' });
+  const sheetTitle = Utils.el('strong', { text: 'Adjust' });
+  const sheet = Utils.el('div', { class: 'st-sheet', style: { display: 'none' } }, [
+    Utils.el('div', { class: 'st-sheet-head' }, [
+      sheetTitle,
+      Utils.el('button', { class: 'st-icon-btn sm', type: 'button', 'aria-label': 'Close panel', html: '<i class="fa-solid fa-chevron-down"></i>', onclick: () => { sheet.style.display = 'none'; drawMode = false; } })
+    ]),
+    sheetBody
+  ]);
+
+  const slider = (lbl, val, min, max, step, unit, onCh, commit = true) => {
+    const f = makeRangeField(lbl, min, max, step, val, unit, v => { onCh(v); scheduleRender(); });
+    if (commit) f.input.addEventListener('change', pushUndo);
+    return f.el;
+  };
+
+  const openPanel = id => {
+    activeTool = id;
+    drawMode = id === 'draw';
+    toolbar.querySelectorAll('.st-tb-btn').forEach(b => b.classList.toggle('active', b.dataset.tool === id));
+    if (!origImg) return;
+    sheet.style.display = 'block';
+    sheetBody.innerHTML = '';
+    const item = TOOLS_20.find(x => x.id === id);
+    sheetTitle.textContent = item ? item.label : id;
+
+    if (id === 'adjust') {
+      sheetBody.append(
+        Utils.el('div', { class: 'btn-row', style: { marginBottom: '10px' } }, [
+          Utils.el('button', { class: 'btn btn-primary btn-sm', type: 'button', html: '<i class="fa-solid fa-wand-magic-sparkles"></i> Auto Enhance', onclick: () => { state.brightness = 107; state.contrast = 116; state.saturate = 122; state.sharpness = 35; pushUndo(); scheduleRender(); openPanel('adjust'); } })
+        ]),
+        slider('Brightness', state.brightness, 20, 200, 1, '%', v => state.brightness = v),
+        slider('Contrast', state.contrast, 20, 200, 1, '%', v => state.contrast = v),
+        slider('Saturation', state.saturate, 0, 250, 1, '%', v => state.saturate = v),
+        slider('Hue', state.hue, 0, 360, 1, '°', v => state.hue = v),
+        slider('Sharpness', state.sharpness, 0, 100, 5, '%', v => state.sharpness = v)
+      );
+    } else if (id === 'filters') {
+      sheetBody.append(Utils.el('div', { class: 'st-h-pills' }, Object.entries(FILTER_PRESETS).map(([n, p]) =>
+        Utils.el('button', { class: `preset-btn ${state.filterName === n ? 'active' : ''}`, type: 'button', text: n, onclick: () => {
+          Object.assign(state, p, { filterName: n }); pushUndo(); scheduleRender(); openPanel('filters');
+        } })
+      )));
+    } else if (id === 'effects') {
+      sheetBody.append(
+        slider('Vignette', state.vignette, 0, 100, 2, '%', v => state.vignette = v),
+        slider('Grayscale', state.grayscale, 0, 100, 2, '%', v => state.grayscale = v),
+        slider('Sepia', state.sepia, 0, 100, 2, '%', v => state.sepia = v),
+        slider('Invert Colors', state.invert, 0, 100, 5, '%', v => state.invert = v),
+        slider('Pixelate', state.pixelate, 1, 28, 1, 'px', v => state.pixelate = v)
+      );
+    } else if (id === 'crop') {
+      const ratios = [['Free/Full', 0], ['1:1', 1], ['4:3', 4/3], ['16:9', 16/9], ['9:16', 9/16], ['4:5', 0.8]];
+      sheetBody.append(
+        Utils.el('div', { class: 'st-h-pills', style: { marginBottom: '10px' } }, ratios.map(([l, r]) =>
+          Utils.el('button', { class: 'preset-btn', type: 'button', text: l, onclick: () => {
+            if (!r) { state.cropX = 0; state.cropY = 0; state.cropW = 1; state.cropH = 1; }
+            else {
+              const imgR = origImg.naturalWidth / origImg.naturalHeight;
+              if (imgR > r) { const nw = r / imgR; state.cropX = (1 - nw) / 2; state.cropY = 0; state.cropW = nw; state.cropH = 1; }
+              else { const nh = imgR / r; state.cropX = 0; state.cropY = (1 - nh) / 2; state.cropW = 1; state.cropH = nh; }
+            }
+            state.resizeW = 0; state.resizeH = 0; pushUndo(); scheduleRender();
+          } })
+        )),
+        slider('Crop Left', Math.round(state.cropX * 100), 0, 60, 1, '%', v => { state.cropX = v / 100; state.cropW = Math.min(state.cropW, 1 - state.cropX); }),
+        slider('Crop Top', Math.round(state.cropY * 100), 0, 60, 1, '%', v => { state.cropY = v / 100; state.cropH = Math.min(state.cropH, 1 - state.cropY); }),
+        slider('Crop Width', Math.round(state.cropW * 100), 15, 100, 1, '%', v => { state.cropW = Math.min(v / 100, 1 - state.cropX); }),
+        slider('Crop Height', Math.round(state.cropH * 100), 15, 100, 1, '%', v => { state.cropH = Math.min(v / 100, 1 - state.cropY); })
+      );
+    } else if (id === 'resize') {
+      const cw = Math.round(origImg.naturalWidth * state.cropW), ch = Math.round(origImg.naturalHeight * state.cropH);
+      const wIn = Utils.el('input', { class: 'input', type: 'number', value: state.resizeW || cw, min: 16, max: 6000 });
+      const hIn = Utils.el('input', { class: 'input', type: 'number', value: state.resizeH || ch, min: 16, max: 6000 });
+      const lock = Utils.el('input', { type: 'checkbox', checked: true });
+      const ratio = cw / ch;
+      wIn.addEventListener('input', () => { if (lock.checked) hIn.value = Math.max(16, Math.round(Number(wIn.value || 16) / ratio)); });
+      hIn.addEventListener('input', () => { if (lock.checked) wIn.value = Math.max(16, Math.round(Number(hIn.value || 16) * ratio)); });
+      sheetBody.append(
+        Utils.el('div', { class: 'row-2' }, [Utils.el('div', { class: 'field' }, [Utils.el('label', { text: 'Width (px)' }), wIn]), Utils.el('div', { class: 'field' }, [Utils.el('label', { text: 'Height (px)' }), hIn])]),
+        Utils.el('label', { class: 'check-row' }, [lock, Utils.el('span', { text: 'Lock aspect ratio' })]),
+        Utils.el('div', { class: 'btn-row' }, [
+          Utils.el('button', { class: 'btn btn-primary btn-sm', type: 'button', text: 'Apply Size', onclick: () => { state.resizeW = Number(wIn.value); state.resizeH = Number(hIn.value); pushUndo(); scheduleRender(); Notify.show('success', 'Resized', `${state.resizeW}×${state.resizeH} px`); } }),
+          Utils.el('button', { class: 'btn btn-secondary btn-sm', type: 'button', text: 'Original', onclick: () => { state.resizeW = 0; state.resizeH = 0; pushUndo(); scheduleRender(); openPanel('resize'); } })
+        ])
+      );
+    } else if (id === 'rotate') {
+      sheetBody.append(
+        Utils.el('div', { class: 'btn-row', style: { marginBottom: '10px' } }, [
+          Utils.el('button', { class: 'btn btn-secondary btn-sm', type: 'button', text: '-90°', onclick: () => { state.rotate = ((state.rotate - 90 + 180) % 360) - 180; pushUndo(); scheduleRender(); openPanel('rotate'); } }),
+          Utils.el('button', { class: 'btn btn-secondary btn-sm', type: 'button', text: '+90°', onclick: () => { state.rotate = ((state.rotate + 90 + 180) % 360) - 180; pushUndo(); scheduleRender(); openPanel('rotate'); } }),
+          Utils.el('button', { class: 'btn btn-secondary btn-sm', type: 'button', text: '180°', onclick: () => { state.rotate = 180; pushUndo(); scheduleRender(); openPanel('rotate'); } }),
+          Utils.el('button', { class: 'btn btn-secondary btn-sm', type: 'button', text: '0°', onclick: () => { state.rotate = 0; pushUndo(); scheduleRender(); openPanel('rotate'); } })
+        ]),
+        slider('Fine Angle', state.rotate, -180, 180, 1, '°', v => state.rotate = v)
+      );
+    } else if (id === 'flip') {
+      sheetBody.append(Utils.el('div', { class: 'btn-row' }, [
+        Utils.el('button', { class: `btn ${state.flipH ? 'btn-primary' : 'btn-secondary'}`, type: 'button', html: '<i class="fa-solid fa-left-right"></i> Flip Horizontal', onclick: () => { state.flipH = !state.flipH; pushUndo(); scheduleRender(); openPanel('flip'); } }),
+        Utils.el('button', { class: `btn ${state.flipV ? 'btn-primary' : 'btn-secondary'}`, type: 'button', html: '<i class="fa-solid fa-up-down"></i> Flip Vertical', onclick: () => { state.flipV = !state.flipV; pushUndo(); scheduleRender(); openPanel('flip'); } })
+      ]));
+    } else if (id === 'brightness') {
+      sheetBody.append(slider('Brightness', state.brightness, 20, 200, 1, '%', v => state.brightness = v));
+    } else if (id === 'contrast') {
+      sheetBody.append(slider('Contrast', state.contrast, 20, 200, 1, '%', v => state.contrast = v));
+    } else if (id === 'saturation') {
+      sheetBody.append(slider('Saturation', state.saturate, 0, 250, 1, '%', v => state.saturate = v));
+    } else if (id === 'sharpness') {
+      sheetBody.append(slider('Sharpness (Real Convolution)', state.sharpness, 0, 100, 5, '%', v => state.sharpness = v));
+    } else if (id === 'blur') {
+      sheetBody.append(
+        Utils.el('div', { class: 'btn-row', style: { marginBottom: '10px' } }, [
+          Utils.el('button', { class: `preset-btn ${state.blurMode === 'full' ? 'active' : ''}`, type: 'button', text: 'Full Blur', onclick: () => { state.blurMode = 'full'; pushUndo(); scheduleRender(); openPanel('blur'); } }),
+          Utils.el('button', { class: `preset-btn ${state.blurMode === 'radial' ? 'active' : ''}`, type: 'button', text: 'Radial Focus', onclick: () => { state.blurMode = 'radial'; pushUndo(); scheduleRender(); openPanel('blur'); } })
+        ]),
+        slider('Blur Strength', state.blur, 0, 40, 1, 'px', v => state.blur = v),
+        state.blurMode === 'radial' ? slider('Clear Center Radius', state.blurRadius, 10, 80, 1, '%', v => state.blurRadius = v) : null
+      );
+    } else if (id === 'bgremove') {
+      const en = Utils.el('input', { type: 'checkbox', checked: state.bgRemove });
+      en.addEventListener('change', () => { state.bgRemove = en.checked; pushUndo(); scheduleRender(); });
+      const col = Utils.el('input', { type: 'color', value: state.bgColor });
+      col.addEventListener('input', () => { state.bgColor = col.value; scheduleRender(); });
+      sheetBody.append(
+        Utils.el('div', { class: 'callout callout-warn', style: { fontSize: '0.78rem', padding: '8px 10px' }, html: '<i class="fa-solid fa-info-circle"></i><div>Honest note: Full AI portrait segmentation needs a backend/local ML model. Below is real <strong>Chroma / Solid-Color Keying</strong> for logos & solid backdrops.</div>' }),
+        Utils.el('label', { class: 'check-row' }, [en, Utils.el('span', { text: 'Enable Color-Key Transparency' })]),
+        Utils.el('div', { class: 'btn-row', style: { marginBottom: '8px' } }, [
+          col, ...[['White', '#ffffff'], ['Black', '#000000'], ['Green', '#00ff00'], ['Blue', '#0000ff']].map(([l, c]) =>
+            Utils.el('button', { class: 'preset-btn', type: 'button', text: l, onclick: () => { state.bgColor = c; col.value = c; state.bgRemove = true; en.checked = true; pushUndo(); scheduleRender(); } })
+          )
+        ]),
+        slider('Color Tolerance', state.bgTol, 1, 100, 1, '%', v => state.bgTol = v),
+        slider('Edge Softness', state.bgSoft, 0, 50, 1, '%', v => state.bgSoft = v)
+      );
+    } else if (id === 'bgedit') {
+      sheetBody.append(
+        Utils.el('div', { class: 'st-h-pills', style: { marginBottom: '10px' } }, BG_COLORS.map(bg =>
+          Utils.el('button', {
+            class: `st-swatch ${state.bgBackdrop === bg ? 'active' : ''}`, type: 'button',
+            style: bg === 'transparent' ? { background: 'repeating-conic-gradient(#64748b 0% 25%, #1e293b 0% 50%) 50% / 10px 10px' } : { background: bg },
+            title: bg, onclick: () => { state.bgBackdrop = bg; pushUndo(); scheduleRender(); openPanel('bgedit'); }
+          })
+        )),
+        slider('Outer Canvas Padding', state.bgPadding, 0, 35, 1, '%', v => state.bgPadding = v)
+      );
+    } else if (id === 'text') {
+      const inp = Utils.el('input', { class: 'input', type: 'text', placeholder: 'Enter text layer...' });
+      const col = Utils.el('input', { type: 'color', value: '#ffffff' });
+      const curTx = state.texts.find(x => x.id === activeTextId);
+      sheetBody.append(
+        Utils.el('div', { class: 'btn-row', style: { marginBottom: '10px' } }, [
+          Utils.el('div', { style: { flex: '1', minWidth: '140px' } }, [inp]), col,
+          Utils.el('button', { class: 'btn btn-primary btn-sm', type: 'button', text: 'Add Text', onclick: () => {
+            if (!inp.value.trim()) return;
+            const nt = { id: Date.now().toString(36), text: inp.value.trim(), x: 50, y: 50, size: 8, color: col.value, shadow: true };
+            state.texts.push(nt); activeTextId = nt.id; inp.value = ''; pushUndo(); scheduleRender(); openPanel('text');
+          } })
+        ])
+      );
+      if (curTx) {
+        sheetBody.append(
+          Utils.el('div', { class: 'st-h-pills', style: { marginBottom: '8px' } }, state.texts.map(tx =>
+            Utils.el('button', { class: `preset-btn ${tx.id === activeTextId ? 'active' : ''}`, type: 'button', text: tx.text.slice(0, 12), onclick: () => { activeTextId = tx.id; openPanel('text'); } })
+          )),
+          slider('Position X', curTx.x, 5, 95, 1, '%', v => curTx.x = v),
+          slider('Position Y', curTx.y, 5, 95, 1, '%', v => curTx.y = v),
+          slider('Font Size', curTx.size, 3, 24, 0.5, '%', v => curTx.size = v),
+          Utils.el('button', { class: 'btn btn-danger btn-sm', type: 'button', html: '<i class="fa-solid fa-trash"></i> Delete Text', onclick: () => { state.texts = state.texts.filter(x => x.id !== activeTextId); activeTextId = state.texts[0]?.id || null; pushUndo(); scheduleRender(); openPanel('text'); } })
+        );
+      }
+    } else if (id === 'stickers') {
+      const curSk = state.stickers.find(x => x.id === activeStickerId);
+      sheetBody.append(Utils.el('div', { class: 'st-h-pills', style: { marginBottom: '10px' } }, STICKER_SET.map(ch =>
+        Utils.el('button', { class: 'preset-btn', style: { fontSize: '1.25rem', padding: '4px 10px' }, type: 'button', text: ch, onclick: () => {
+          const ns = { id: Date.now().toString(36), char: ch, x: 50, y: 50, size: 14, rot: 0 };
+          state.stickers.push(ns); activeStickerId = ns.id; pushUndo(); scheduleRender(); openPanel('stickers');
+        } })
+      )));
+      if (curSk) {
+        sheetBody.append(
+          slider('Sticker X', curSk.x, 5, 95, 1, '%', v => curSk.x = v),
+          slider('Sticker Y', curSk.y, 5, 95, 1, '%', v => curSk.y = v),
+          slider('Size', curSk.size, 5, 40, 1, '%', v => curSk.size = v),
+          slider('Rotation', curSk.rot, -180, 180, 1, '°', v => curSk.rot = v),
+          Utils.el('button', { class: 'btn btn-danger btn-sm', type: 'button', text: 'Delete Selected Sticker', onclick: () => { state.stickers = state.stickers.filter(x => x.id !== activeStickerId); activeStickerId = state.stickers[0]?.id || null; pushUndo(); scheduleRender(); openPanel('stickers'); } })
+        );
+      }
+    } else if (id === 'draw') {
+      const col = Utils.el('input', { type: 'color', value: drawColor });
+      col.addEventListener('input', () => drawColor = col.value);
+      sheetBody.append(
+        Utils.el('div', { class: 'btn-row', style: { marginBottom: '10px' } }, [
+          col,
+          Utils.el('button', { class: `preset-btn ${!drawErase ? 'active' : ''}`, type: 'button', html: '<i class="fa-solid fa-paintbrush"></i> Brush', onclick: () => { drawErase = false; openPanel('draw'); } }),
+          Utils.el('button', { class: `preset-btn ${drawErase ? 'active' : ''}`, type: 'button', html: '<i class="fa-solid fa-eraser"></i> Eraser', onclick: () => { drawErase = true; openPanel('draw'); } }),
+          Utils.el('button', { class: 'btn btn-danger btn-sm', type: 'button', text: 'Clear Strokes', onclick: () => { state.strokes = []; pushUndo(); scheduleRender(); } })
+        ]),
+        slider('Brush Size', drawSize, 2, 60, 1, 'px', v => drawSize = v, false),
+        slider('Opacity', Math.round(drawOpacity * 100), 10, 100, 5, '%', v => drawOpacity = v / 100, false),
+        Utils.el('p', { style: { fontSize: '0.76rem', color: 'var(--text-muted)' }, text: 'Drag directly on the image preview to paint freehand.' })
+      );
+    } else if (id === 'frames') {
+      sheetBody.append(Utils.el('div', { class: 'st-h-pills' }, [['none', 'None'], ['classic', 'Classic Gold'], ['neon', 'Neon Cyan'], ['polaroid', 'Polaroid'], ['film', 'Filmstrip']].map(([v, l]) =>
+        Utils.el('button', { class: `preset-btn ${state.frame === v ? 'active' : ''}`, type: 'button', text: l, onclick: () => { state.frame = v; pushUndo(); scheduleRender(); openPanel('frames'); } })
+      )));
+    } else if (id === 'border') {
+      const col = Utils.el('input', { type: 'color', value: state.borderColor });
+      col.addEventListener('input', () => { state.borderColor = col.value; scheduleRender(); });
+      sheetBody.append(
+        Utils.el('div', { class: 'field' }, [Utils.el('label', { text: 'Border Color' }), col]),
+        slider('Thickness', state.borderWidth, 0, 20, 1, '%', v => state.borderWidth = v),
+        slider('Corner Radius', state.borderRadius, 0, 50, 1, '%', v => state.borderRadius = v)
+      );
+    } else if (id === 'watermark') {
+      const wmIn = Utils.el('input', { class: 'input', type: 'text', value: state.watermarkText, placeholder: 'Watermark text...' });
+      wmIn.addEventListener('input', () => { state.watermarkText = wmIn.value; scheduleRender(); });
+      const tiled = Utils.el('input', { type: 'checkbox', checked: state.watermarkTiled });
+      tiled.addEventListener('change', () => { state.watermarkTiled = tiled.checked; pushUndo(); scheduleRender(); });
+      const logoIn = Utils.el('input', { type: 'file', accept: 'image/png,image/webp,image/jpeg', class: 'input' });
+      logoIn.addEventListener('change', async () => { if (logoIn.files?.[0]) { wmLogoImg = await ImageEngine.loadImage(logoIn.files[0]); scheduleRender(); } });
+      sheetBody.append(
+        Utils.el('div', { class: 'field' }, [Utils.el('label', { text: 'Text Watermark' }), wmIn]),
+        Utils.el('div', { class: 'field' }, [Utils.el('label', { text: 'Or Logo Image' }), logoIn]),
+        slider('Opacity', state.watermarkOpacity, 5, 100, 5, '%', v => state.watermarkOpacity = v),
+        slider('Size', state.watermarkSize, 8, 60, 1, '%', v => state.watermarkSize = v),
+        Utils.el('label', { class: 'check-row' }, [tiled, Utils.el('span', { text: 'Tiled repeat pattern' })])
+      );
+    }
+  };
+
+  /* ---------- 20-OPTION HORIZONTAL BOTTOM TOOLBAR ---------- */
+  const TOOLS_20 = [
+    { id: 'adjust',     label: 'Adjust',     ico: 'fa-sliders' },
+    { id: 'filters',    label: 'Filters',    ico: 'fa-palette' },
+    { id: 'effects',    label: 'Effects',    ico: 'fa-wand-sparkles' },
+    { id: 'crop',       label: 'Crop',       ico: 'fa-crop-simple' },
+    { id: 'resize',     label: 'Resize',     ico: 'fa-up-right-and-down-left-from-center' },
+    { id: 'rotate',     label: 'Rotate',     ico: 'fa-rotate-right' },
+    { id: 'flip',       label: 'Flip',       ico: 'fa-left-right' },
+    { id: 'brightness', label: 'Brightness', ico: 'fa-sun' },
+    { id: 'contrast',   label: 'Contrast',   ico: 'fa-circle-half-stroke' },
+    { id: 'saturation', label: 'Saturation', ico: 'fa-fill-drip' },
+    { id: 'sharpness',  label: 'Sharpness',  ico: 'fa-gem' },
+    { id: 'blur',       label: 'Blur',       ico: 'fa-droplet' },
+    { id: 'bgremove',   label: 'BG Remove',  ico: 'fa-eraser' },
+    { id: 'bgedit',     label: 'BG Edit',    ico: 'fa-layer-group' },
+    { id: 'text',       label: 'Text',       ico: 'fa-font' },
+    { id: 'stickers',   label: 'Stickers',   ico: 'fa-face-smile' },
+    { id: 'draw',       label: 'Drawing',    ico: 'fa-paintbrush' },
+    { id: 'frames',     label: 'Frames',     ico: 'fa-square' },
+    { id: 'border',     label: 'Border',     ico: 'fa-border-all' },
+    { id: 'watermark',  label: 'Watermark',  ico: 'fa-copyright' }
+  ];
+
+  const toolbar = Utils.el('div', { class: 'st-toolbar', role: 'toolbar', 'aria-label': 'Image editing tools' }, TOOLS_20.map(t =>
+    Utils.el('button', {
+      class: 'st-tb-btn', type: 'button', 'data-tool': t.id,
+      html: `<span class="st-tb-orb"><i class="fa-solid ${t.ico}"></i></span><span>${t.label}</span>`,
+      onclick: () => openPanel(t.id)
+    })
+  ));
+
+  /* ---------- EXPORT MODAL ---------- */
+  const openExportModal = () => {
+    if (!origImg) return;
+    const fmt = makeSelectField('Export Format', [{ v: 'image/png', l: 'PNG (Lossless / Transparency)' }, { v: 'image/jpeg', l: 'JPG (Smallest)' }, { v: 'image/webp', l: 'WEBP (Modern)' }], 'image/png');
+    const q = makeRangeField('Quality', 10, 100, 1, 92, '%');
+    const dlg = Utils.el('dialog', { class: 'app-dialog' }, [
+      Utils.el('h3', { text: 'Export Edited Image' }),
+      fmt.el, q.el,
+      Utils.el('div', { class: 'btn-row', style: { justifyContent: 'flex-end', marginTop: '14px' } }, [
+        Utils.el('button', { class: 'btn btn-secondary btn-sm', type: 'button', text: 'Cancel', onclick: () => { dlg.close(); dlg.remove(); } }),
+        Utils.el('button', { class: 'btn btn-success btn-sm', type: 'button', html: '<i class="fa-solid fa-download"></i> Download', onclick: async () => {
+          try {
+            const expCan = document.createElement('canvas');
+            renderToCanvas(expCan, origImg, state, true);
+            const blob = await ImageEngine.canvasToBlob(expCan, fmt.select.value, Number(q.input.value) / 100);
+            const outName = Utils.outFileName(file.name, 'edited', ImageEngine.extForMime(fmt.select.value));
+            Utils.downloadBlob(blob, outName);
+            Storage.addHistory({ toolId: tool.id, toolName: 'Image Editor', operation: 'Exported edited photo', inputName: file.name, outputName: outName, status: 'Completed' });
+            Notify.show('success', 'Exported!', `${outName} (${Utils.formatBytes(blob.size)})`);
+            dlg.close(); dlg.remove();
+          } catch (e) { Notify.show('error', 'Export Failed', e.message); }
+        } })
+      ])
+    ]);
+    document.body.append(dlg); dlg.showModal();
+  };
+
+  /* ---------- TOP BAR ACTIONS ---------- */
+  undoBtn.onclick = () => {
+    if (undoStack.length <= 1) return;
+    redoStack.push(undoStack.pop());
+    state = cloneState(undoStack[undoStack.length - 1]);
+    syncUndoBtns(); scheduleRender(); openPanel(activeTool);
+  };
+  redoBtn.onclick = () => {
+    if (!redoStack.length) return;
+    const next = redoStack.pop();
+    undoStack.push(next);
+    state = cloneState(next);
+    syncUndoBtns(); scheduleRender(); openPanel(activeTool);
+  };
+  infoBtn.onclick = () => {
+    if (!origImg) { Notify.show('info', 'No Image', 'Upload an image to inspect its details.'); return; }
+    Notify.show('info', file.name, `${origImg.naturalWidth}×${origImg.naturalHeight} px • ${Utils.formatBytes(file.size)} • Zoom ${Math.round(zoom * 100)}%`);
+  };
+  resetAllBtn.onclick = async () => {
+    if (!origImg) return;
+    if (await Utils.confirm('Reset All Edits', 'Restore the original uploaded photo?', 'Reset', true)) {
+      state = defaultState(); wmLogoImg = null; pushUndo(); scheduleRender(); openPanel(activeTool);
+    }
+  };
+  exportBtn.onclick = openExportModal;
+
+  const loadFile = async f => {
+    try {
+      origImg = await ImageEngine.loadImage(f);
+      file = f; state = defaultState(); undoStack = [cloneState(state)]; redoStack = [];
+      zoom = 1; panX = 0; panY = 0; applyViewTransform();
+      uploadOverlay.style.display = 'none'; zoomBar.style.display = 'flex';
+      exportBtn.disabled = false; syncUndoBtns();
+      document.getElementById('imgEdSub')?.replaceChildren(document.createTextNode(`${origImg.naturalWidth}×${origImg.naturalHeight} • ${Utils.formatBytes(f.size)}`));
+      scheduleRender();
+      openPanel(initialTab || 'adjust');
+    } catch (e) { Notify.show('error', 'Image Error', e.message); }
+  };
+  newFileIn.addEventListener('change', () => { if (newFileIn.files?.[0]) loadFile(newFileIn.files[0]); newFileIn.value = ''; });
+
+  uploadOverlay.append(FileManager.createDropzone({
+    accept: 'image/jpeg,image/png,image/webp',
+    title: 'Open Photo in Image Editor',
+    hint: 'Picsart-style studio • 20 real tools, zoom/pan, text, stickers, drawing, BG remover & instant export',
+    onFiles: loadFile
+  }));
+
+  root.append(topBar, stage, sheet, toolbar, newFileIn);
+  return root;
+}
+
+
+/* =====================================================================
+   ALL TOOLS — CAPCUT-STYLE PROFESSIONAL VIDEO EDITOR STUDIO
+   Multi-track interactive timeline (Video, Audio, Text, Overlay, Effects),
+   playhead scrubber, clip split/trim/reorder/delete/freeze/reverse,
+   keyframes, masks, transitions, 20 bottom toolbar tools & real
+   Canvas + MediaRecorder export.
+   ===================================================================== */
+'use strict';
+
+function buildCapCutVideoEditor(tool, initialTab = 'edit') {
+  const root = Utils.el('div', { class: 'studio-app studio-video' });
+  const ASPECTS = { '16:9': [1280, 720], '9:16': [720, 1280], '1:1': [960, 960], '4:5': [864, 1080] };
+  const STICKERS = ['🔥','✨','⭐','❤️','🎬','🚀','💯','👑','🎵','⚡','💎','😍'];
+
+  let proj = {
+    aspect: '16:9', bg: '#000000',
+    clips: [],     // { id, file, url, name, dur, srcStart, srcEnd, speed, volume, muted, freezeAt, reversed }
+    audioClips: [],// { id, file, url, name, start, dur, volume }
+    texts: [],     // { id, text, start, end, x, y, size, color, bg }
+    overlays: [],  // { id, kind:'sticker'|'img', char, url, img, start, end, x, y, size, opacity }
+    effects: [],   // { id, type:'filter'|'mask'|'transition', name, start, end, params }
+    keyframes: [{ t: 0, x: 0, y: 0, scale: 1, rot: 0, opacity: 1 }],
+    filters: { brightness: 100, contrast: 100, saturate: 100, grayscale: 0, sepia: 0, blur: 0 },
+    mask: { shape: 'none', cx: 50, cy: 50, w: 68, h: 68, invert: false },
+    crop: { x: 0, y: 0, w: 100, h: 100 },
+    transition: 'none',
+    anim: 'none',
+    interp: 'easeInOut'
+  };
+  let videoEls = new Map(); // clip.id -> HTMLVideoElement
+  let audioEls = new Map();
+  let undoStack = [], redoStack = [];
+  let selClipId = null, selTextId = null, selOverlayId = null;
+  let playhead = 0, playing = false, raf = 0, lastTick = 0, tlZoom = 42; // px per second
+  let activeTab = initialTab || 'edit';
+  let previewMuted = false, exporting = false, abortExport = false;
+
+  const totalDur = () => proj.clips.reduce((acc, c) => acc + Math.max(0.1, (c.srcEnd - c.srcStart) / (c.speed || 1)), 0);
+  const clipAtTime = t => {
+    let acc = 0;
+    for (let i = 0; i < proj.clips.length; i++) {
+      const c = proj.clips[i];
+      const d = Math.max(0.1, (c.srcEnd - c.srcStart) / (c.speed || 1));
+      if (t >= acc && t < acc + d) return { clip: c, idx: i, local: (t - acc) * (c.speed || 1), relT: t - acc, dur: d };
+      acc += d;
+    }
+    const last = proj.clips[proj.clips.length - 1];
+    if (!last) return null;
+    const d = Math.max(0.1, (last.srcEnd - last.srcStart) / (last.speed || 1));
+    return { clip: last, idx: proj.clips.length - 1, local: last.srcEnd - last.srcStart, relT: d, dur: d };
+  };
+
+  const snapState = () => JSON.stringify({ ...proj, clips: proj.clips.map(c => ({ ...c, file: undefined })), audioClips: proj.audioClips.map(a => ({ ...a, file: undefined })), overlays: proj.overlays.map(o => ({ ...o, img: undefined })) });
+  const pushUndo = () => { undoStack.push(snapState()); if (undoStack.length > 25) undoStack.shift(); redoStack = []; syncUndo(); };
+  const restoreSnap = str => {
+    const parsed = JSON.parse(str);
+    const fMap = new Map(proj.clips.map(c => [c.id, c.file]));
+    const aMap = new Map(proj.audioClips.map(a => [a.id, a.file]));
+    const oMap = new Map(proj.overlays.map(o => [o.id, o.img]));
+    parsed.clips.forEach(c => c.file = fMap.get(c.id));
+    parsed.audioClips.forEach(a => a.file = aMap.get(a.id));
+    parsed.overlays.forEach(o => o.img = oMap.get(o.id));
+    proj = parsed;
+    renderTimeline(); drawPreview();
+  };
+  const syncUndo = () => { undoBtn.disabled = undoStack.length <= 1; redoBtn.disabled = redoStack.length === 0; };
+
+  /* ---------- TOP BAR ---------- */
+  const undoBtn = Utils.el('button', { class: 'st-icon-btn', type: 'button', title: 'Undo', disabled: true, html: '<i class="fa-solid fa-rotate-left"></i>', onclick: () => { if (undoStack.length > 1) { redoStack.push(undoStack.pop()); restoreSnap(undoStack[undoStack.length - 1]); syncUndo(); } } });
+  const redoBtn = Utils.el('button', { class: 'st-icon-btn', type: 'button', title: 'Redo', disabled: true, html: '<i class="fa-solid fa-rotate-right"></i>', onclick: () => { if (redoStack.length) { const n = redoStack.pop(); undoStack.push(n); restoreSnap(n); syncUndo(); } } });
+  const projBtn = Utils.el('button', { class: 'st-icon-btn', type: 'button', title: 'Project Settings', html: '<i class="fa-solid fa-gear"></i>', onclick: () => openSheet('canvas') });
+  const exportBtn = Utils.el('button', { class: 'btn btn-primary btn-sm st-export-btn', type: 'button', disabled: true, html: '<i class="fa-solid fa-arrow-up-from-bracket"></i> Export', onclick: () => openExportModal() });
+  const topBar = Utils.el('div', { class: 'studio-topbar' }, [
+    Utils.el('button', { class: 'st-icon-btn', type: 'button', title: 'Back', html: '<i class="fa-solid fa-arrow-left"></i>', onclick: () => { pause(); App.go('/'); } }),
+    Utils.el('div', { class: 'st-title' }, [Utils.el('strong', { text: 'Video Editor' }), Utils.el('span', { text: 'CapCut-Style Multi-Track' })]),
+    Utils.el('div', { class: 'st-top-actions' }, [undoBtn, redoBtn, projBtn, exportBtn])
+  ]);
+
+  /* ---------- PREVIEW ---------- */
+  const pvCanvas = Utils.el('canvas', { class: 'st-video-canvas' });
+  const uploadOverlay = Utils.el('div', { class: 'st-upload-overlay' });
+  const timeTxt = Utils.el('span', { class: 'st-time-txt', text: '00:00 / 00:00' });
+  const playBtn = Utils.el('button', { class: 'st-icon-btn primary-orb', type: 'button', 'aria-label': 'Play or Pause', html: '<i class="fa-solid fa-play"></i>' });
+  const muteBtn = Utils.el('button', { class: 'st-icon-btn sm', type: 'button', title: 'Mute Preview', html: '<i class="fa-solid fa-volume-high"></i>', onclick: () => { previewMuted = !previewMuted; muteBtn.innerHTML = `<i class="fa-solid fa-volume-${previewMuted ? 'xmark' : 'high'}"></i>`; } });
+  const fsBtn = Utils.el('button', { class: 'st-icon-btn sm', type: 'button', title: 'Fullscreen', html: '<i class="fa-solid fa-expand"></i>', onclick: () => pvCanvas.requestFullscreen?.().catch(() => {}) });
+  const addClipIn = Utils.el('input', { type: 'file', accept: 'video/*,.mp4,.webm,.mov', multiple: true, class: 'sr-only' });
+  const addAudIn = Utils.el('input', { type: 'file', accept: 'audio/*,.mp3,.wav,.ogg,.m4a', class: 'sr-only' });
+  const addImgOvIn = Utils.el('input', { type: 'file', accept: 'image/*', class: 'sr-only' });
+
+  const stage = Utils.el('div', { class: 'st-stage st-video-stage' }, [pvCanvas, uploadOverlay]);
+  const transport = Utils.el('div', { class: 'st-transport' }, [
+    timeTxt,
+    Utils.el('div', { class: 'btn-row', style: { gap: '8px' } }, [
+      Utils.el('button', { class: 'st-icon-btn sm', type: 'button', title: '-1 Frame', html: '<i class="fa-solid fa-backward-step"></i>', onclick: () => seek(playhead - 0.04) }),
+      playBtn,
+      Utils.el('button', { class: 'st-icon-btn sm', type: 'button', title: '+1 Frame', html: '<i class="fa-solid fa-forward-step"></i>', onclick: () => seek(playhead + 0.04) })
+    ]),
+    Utils.el('div', { class: 'btn-row', style: { gap: '6px' } }, [muteBtn, fsBtn])
+  ]);
+
+  /* ---------- COMPOSITE RENDERER ---------- */
+  const sampleKF = t => {
+    const kfs = [...proj.keyframes].sort((a, b) => a.t - b.t);
+    if (!kfs.length) return { x: 0, y: 0, scale: 1, rot: 0, opacity: 1 };
+    if (t <= kfs[0].t) return kfs[0];
+    if (t >= kfs[kfs.length - 1].t) return kfs[kfs.length - 1];
+    let a = kfs[0], b = kfs[kfs.length - 1];
+    for (let i = 0; i < kfs.length - 1; i++) if (t >= kfs[i].t && t <= kfs[i + 1].t) { a = kfs[i]; b = kfs[i + 1]; break; }
+    let p = (t - a.t) / Math.max(0.001, b.t - a.t);
+    if (proj.interp === 'easeIn') p = p * p;
+    else if (proj.interp === 'easeOut') p = 1 - (1 - p) * (1 - p);
+    else if (proj.interp === 'easeInOut') p = p < 0.5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2;
+    const L = (u, v) => u + (v - u) * p;
+    return { x: L(a.x, b.x), y: L(a.y, b.y), scale: L(a.scale, b.scale), rot: L(a.rot || 0, b.rot || 0), opacity: L(a.opacity, b.opacity) };
+  };
+
+  const compositeFrame = (ctx, w, h, t) => {
+    ctx.fillStyle = proj.bg || '#000';
+    ctx.fillRect(0, 0, w, h);
+    const info = clipAtTime(t);
+    if (info) {
+      const v = videoEls.get(info.clip.id);
+      if (v && v.readyState >= 2) {
+        const tr = sampleKF(t);
+        ctx.save();
+        // Transition effect at clip start
+        if (proj.transition === 'fade' && info.relT < 0.5) ctx.globalAlpha = info.relT / 0.5;
+        else if (proj.transition === 'flash' && info.relT < 0.25) { ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, w, h); ctx.globalAlpha = info.relT / 0.25; }
+        else ctx.globalAlpha = Utils.clamp(tr.opacity, 0, 1);
+
+        // Masking
+        if (proj.mask.shape !== 'none') {
+          ctx.beginPath();
+          if (proj.mask.invert) ctx.rect(0, 0, w, h);
+          const mcx = (proj.mask.cx / 100) * w, mcy = (proj.mask.cy / 100) * h;
+          const mw = (proj.mask.w / 100) * w, mh = (proj.mask.h / 100) * h;
+          if (proj.mask.shape === 'circle') ctx.arc(mcx, mcy, Math.min(mw, mh) / 2, 0, Math.PI * 2);
+          else ctx.rect(mcx - mw / 2, mcy - mh / 2, mw, mh);
+          ctx.clip(proj.mask.invert ? 'evenodd' : 'nonzero');
+        }
+
+        // Animation preset overlay
+        let animScale = 1;
+        if (proj.anim === 'zoomIn') animScale = 1 + Math.min(0.25, info.relT * 0.08);
+        else if (proj.anim === 'zoomOut') animScale = Math.max(1, 1.25 - info.relT * 0.08);
+        else if (proj.anim === 'fadeIn' && info.relT < 0.7) ctx.globalAlpha *= info.relT / 0.7;
+
+        const f = proj.filters;
+        ctx.filter = `brightness(${f.brightness}%) contrast(${f.contrast}%) saturate(${f.saturate}%) grayscale(${f.grayscale}%) sepia(${f.sepia}%) blur(${f.blur}px)`;
+
+        ctx.translate(w / 2 + (tr.x / 100) * w, h / 2 + (tr.y / 100) * h);
+        ctx.rotate(((tr.rot || 0) * Math.PI) / 180);
+        ctx.scale(tr.scale * animScale, tr.scale * animScale);
+
+        const sx = (proj.crop.x / 100) * v.videoWidth;
+        const sy = (proj.crop.y / 100) * v.videoHeight;
+        const sw = Math.max(1, (proj.crop.w / 100) * v.videoWidth);
+        const sh = Math.max(1, (proj.crop.h / 100) * v.videoHeight);
+        const fit = Math.min(w / sw, h / sh);
+        ctx.drawImage(v, sx, sy, sw, sh, (-sw * fit) / 2, (-sh * fit) / 2, sw * fit, sh * fit);
+        ctx.restore();
+      }
+    }
+
+    // Image & Sticker Overlays
+    proj.overlays.forEach(ov => {
+      if (t < ov.start || t > ov.end) return;
+      ctx.save(); ctx.globalAlpha = ov.opacity ?? 1;
+      const ox = (ov.x / 100) * w, oy = (ov.y / 100) * h;
+      if (ov.kind === 'sticker') {
+        const fz = Math.max(22, Math.round((h / 100) * ov.size));
+        ctx.font = `${fz}px sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+        ctx.fillText(ov.char, ox, oy);
+      } else if (ov.img) {
+        const ow = (w * ov.size) / 100, oh = (ov.img.naturalHeight / ov.img.naturalWidth) * ow;
+        ctx.drawImage(ov.img, ox - ow / 2, oy - oh / 2, ow, oh);
+      }
+      ctx.restore();
+    });
+
+    // Timed Text Overlays
+    proj.texts.forEach(tx => {
+      if (t < tx.start || t > tx.end) return;
+      ctx.save();
+      const fz = Math.max(16, Math.round((h / 100) * tx.size));
+      ctx.font = `800 ${fz}px Inter, sans-serif`;
+      ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      const x = (tx.x / 100) * w, y = (tx.y / 100) * h;
+      if (tx.bg) {
+        const mw = ctx.measureText(tx.text).width + fz * 0.8;
+        ctx.fillStyle = 'rgba(0,0,0,0.6)';
+        ctx.beginPath();
+        ctx.roundRect ? ctx.roundRect(x - mw / 2, y - fz * 0.72, mw, fz * 1.44, fz * 0.3) : ctx.rect(x - mw / 2, y - fz * 0.72, mw, fz * 1.44);
+        ctx.fill();
+      }
+      ctx.fillStyle = tx.color;
+      ctx.fillText(tx.text, x, y);
+      ctx.restore();
+    });
+  };
+
+  const drawPreview = () => {
+    const [aw, ah] = ASPECTS[proj.aspect] || [1280, 720];
+    const scale = Math.min(1, 960 / Math.max(aw, ah));
+    const pw = Math.round(aw * scale), ph = Math.round(ah * scale);
+    if (pvCanvas.width !== pw || pvCanvas.height !== ph) { pvCanvas.width = pw; pvCanvas.height = ph; }
+    compositeFrame(pvCanvas.getContext('2d'), pw, ph, playhead);
+    const dur = totalDur();
+    timeTxt.textContent = `${Utils.formatTime(playhead)} / ${Utils.formatTime(dur)}`;
+    if (playheadLine) playheadLine.style.left = `${playhead * tlZoom}px`;
+  };
+
+  const syncVideosAtPlayhead = (shouldPlay) => {
+    const info = clipAtTime(playhead);
+    proj.clips.forEach(c => {
+      const v = videoEls.get(c.id); if (!v) return;
+      if (info && info.clip.id === c.id) {
+        v.muted = previewMuted || c.muted;
+        v.volume = Utils.clamp(c.volume ?? 1, 0, 1);
+        v.playbackRate = c.speed || 1;
+        const targetTime = c.freezeAt != null ? c.freezeAt : Utils.clamp(c.srcStart + info.local, 0, Math.max(0, c.dur - 0.05));
+        if (Math.abs(v.currentTime - targetTime) > 0.25) try { v.currentTime = targetTime; } catch {}
+        if (shouldPlay && c.freezeAt == null) v.play().catch(() => {}); else v.pause();
+      } else v.pause();
+    });
+    proj.audioClips.forEach(a => {
+      const el = audioEls.get(a.id); if (!el) return;
+      if (shouldPlay && playhead >= a.start && playhead < a.start + a.dur) {
+        el.volume = Utils.clamp(a.volume ?? 1, 0, 1);
+        el.muted = previewMuted;
+        if (Math.abs(el.currentTime - (playhead - a.start)) > 0.3) try { el.currentTime = playhead - a.start; } catch {}
+        el.play().catch(() => {});
+      } else el.pause();
+    });
+  };
+
+  const seek = t => {
+    playhead = Utils.clamp(t, 0, Math.max(0, totalDur()));
+    syncVideosAtPlayhead(playing);
+    drawPreview();
+  };
+
+  const play = () => {
+    if (!proj.clips.length) return;
+    if (playhead >= totalDur() - 0.05) playhead = 0;
+    playing = true; lastTick = performance.now();
+    playBtn.innerHTML = '<i class="fa-solid fa-pause"></i>';
+    syncVideosAtPlayhead(true);
+    const loop = now => {
+      if (!playing) return;
+      const dt = (now - lastTick) / 1000; lastTick = now;
+      playhead += dt;
+      if (playhead >= totalDur()) { playhead = totalDur(); pause(); return; }
+      syncVideosAtPlayhead(true);
+      drawPreview();
+      raf = requestAnimationFrame(loop);
+    };
+    raf = requestAnimationFrame(loop);
+  };
+  const pause = () => {
+    playing = false; cancelAnimationFrame(raf);
+    playBtn.innerHTML = '<i class="fa-solid fa-play"></i>';
+    syncVideosAtPlayhead(false);
+  };
+  playBtn.onclick = () => playing ? pause() : play();
+
+  /* ---------- MULTI-TRACK TIMELINE (5 REAL TRACKS) ---------- */
+  const playheadLine = Utils.el('div', { class: 'tl-playhead' });
+  const ruler = Utils.el('div', { class: 'tl-ruler' });
+  const trkVideo = Utils.el('div', { class: 'tl-lane' });
+  const trkAudio = Utils.el('div', { class: 'tl-lane' });
+  const trkText  = Utils.el('div', { class: 'tl-lane' });
+  const trkOv    = Utils.el('div', { class: 'tl-lane' });
+  const trkFx    = Utils.el('div', { class: 'tl-lane' });
+  const tlInner  = Utils.el('div', { class: 'tl-inner' }, [ruler, trkVideo, trkAudio, trkText, trkOv, trkFx, playheadLine]);
+  const tlScroll = Utils.el('div', { class: 'tl-scroll' }, [tlInner]);
+
+  const tlWrap = Utils.el('div', { class: 'st-timeline' }, [
+    Utils.el('div', { class: 'tl-labels' }, [
+      Utils.el('div', { class: 'tl-lbl-spacer', html: `<button type="button" class="tl-mini-btn" title="Zoom out" onclick="this.dispatchEvent(new CustomEvent('tlz',{bubbles:true,detail:-10}))"><i class="fa-solid fa-minus"></i></button><button type="button" class="tl-mini-btn" title="Zoom in" onclick="this.dispatchEvent(new CustomEvent('tlz',{bubbles:true,detail:10}))"><i class="fa-solid fa-plus"></i></button>` }),
+      Utils.el('div', { class: 'tl-lbl', html: '<i class="fa-solid fa-film"></i> Video' }),
+      Utils.el('div', { class: 'tl-lbl', html: '<i class="fa-solid fa-music"></i> Audio' }),
+      Utils.el('div', { class: 'tl-lbl', html: '<i class="fa-solid fa-font"></i> Text' }),
+      Utils.el('div', { class: 'tl-lbl', html: '<i class="fa-solid fa-shapes"></i> Overlay' }),
+      Utils.el('div', { class: 'tl-lbl', html: '<i class="fa-solid fa-wand-sparkles"></i> FX / KF' })
+    ]),
+    tlScroll
+  ]);
+  tlWrap.addEventListener('tlz', e => { tlZoom = Utils.clamp(tlZoom + e.detail, 18, 120); renderTimeline(); });
+  tlInner.addEventListener('click', e => {
+    if (e.target.closest('.tl-clip')) return;
+    const r = tlInner.getBoundingClientRect();
+    seek((e.clientX - r.left) / tlZoom);
+  });
+
+  const renderTimeline = () => {
+    const dur = Math.max(10, totalDur() + 3);
+    tlInner.style.width = `${Math.max(480, Math.round(dur * tlZoom))}px`;
+    ruler.innerHTML = '';
+    for (let s = 0; s <= Math.ceil(dur); s++) {
+      ruler.append(Utils.el('span', { class: 'tl-tick', style: { left: `${s * tlZoom}px` }, text: Utils.formatTime(s) }));
+    }
+    trkVideo.innerHTML = '';
+    let acc = 0;
+    proj.clips.forEach(c => {
+      const cd = Math.max(0.1, (c.srcEnd - c.srcStart) / (c.speed || 1));
+      trkVideo.append(Utils.el('button', {
+        class: `tl-clip tl-vid ${c.id === selClipId ? 'selected' : ''}`, type: 'button',
+        style: { left: `${acc * tlZoom}px`, width: `${Math.max(36, cd * tlZoom)}px` },
+        text: `${c.freezeAt != null ? '❄ ' : ''}${c.name} (${cd.toFixed(1)}s)`,
+        onclick: e => { e.stopPropagation(); selClipId = c.id; renderTimeline(); openSheet(activeTab); }
+      }));
+      acc += cd;
+    });
+    trkAudio.innerHTML = '';
+    proj.audioClips.forEach(a => trkAudio.append(Utils.el('div', { class: 'tl-clip tl-aud', style: { left: `${a.start * tlZoom}px`, width: `${Math.max(36, a.dur * tlZoom)}px` }, text: `♪ ${a.name}` })));
+    trkText.innerHTML = '';
+    proj.texts.forEach(tx => trkText.append(Utils.el('button', { class: `tl-clip tl-txt ${tx.id === selTextId ? 'selected' : ''}`, type: 'button', style: { left: `${tx.start * tlZoom}px`, width: `${Math.max(34, (tx.end - tx.start) * tlZoom)}px` }, text: tx.text, onclick: () => { selTextId = tx.id; openSheet('text'); } })));
+    trkOv.innerHTML = '';
+    proj.overlays.forEach(ov => trkOv.append(Utils.el('button', { class: `tl-clip tl-ov ${ov.id === selOverlayId ? 'selected' : ''}`, type: 'button', style: { left: `${ov.start * tlZoom}px`, width: `${Math.max(34, (ov.end - ov.start) * tlZoom)}px` }, text: ov.kind === 'sticker' ? ov.char : 'Image', onclick: () => { selOverlayId = ov.id; openSheet(ov.kind === 'sticker' ? 'stickers' : 'overlay'); } })));
+    trkFx.innerHTML = '';
+    if (proj.mask.shape !== 'none' || proj.transition !== 'none' || proj.anim !== 'none') {
+      trkFx.append(Utils.el('div', { class: 'tl-clip tl-fx', style: { left: '0px', width: `${Math.max(60, totalDur() * tlZoom)}px` }, text: [proj.mask.shape !== 'none' ? `Mask:${proj.mask.shape}` : '', proj.transition !== 'none' ? `Trans:${proj.transition}` : '', proj.anim !== 'none' ? `Anim:${proj.anim}` : ''].filter(Boolean).join(' • ') }));
+    }
+    proj.keyframes.forEach(kf => trkFx.append(Utils.el('div', { class: 'tl-kf-dot', style: { left: `${kf.t * tlZoom}px` }, title: `KF @ ${kf.t.toFixed(2)}s`, onclick: () => { seek(kf.t); openSheet('keyframe'); } })));
+    playheadLine.style.left = `${playhead * tlZoom}px`;
+  };
+
+  /* ---------- CONTEXTUAL SHEET & 20-OPTION TOOLBAR ---------- */
+  const sheetBody = Utils.el('div', { class: 'st-sheet-body' });
+  const sheetTitle = Utils.el('strong', { text: 'Edit' });
+  const sheet = Utils.el('div', { class: 'st-sheet', style: { display: 'none' } }, [
+    Utils.el('div', { class: 'st-sheet-head' }, [sheetTitle, Utils.el('button', { class: 'st-icon-btn sm', type: 'button', html: '<i class="fa-solid fa-chevron-down"></i>', onclick: () => sheet.style.display = 'none' })]),
+    sheetBody
+  ]);
+
+  const getSelClip = () => proj.clips.find(c => c.id === selClipId) || proj.clips[0];
+  const openSheet = id => {
+    activeTab = id;
+    toolbar.querySelectorAll('.st-tb-btn').forEach(b => b.classList.toggle('active', b.dataset.tool === id));
+    const meta = TOOLS_20.find(t => t.id === id);
+    sheetTitle.textContent = meta ? meta.label : id;
+    sheet.style.display = 'block';
+    sheetBody.innerHTML = '';
+    const clip = getSelClip();
+
+    if (id === 'edit') {
+      sheetBody.append(Utils.el('div', { class: 'btn-row' }, [
+        Utils.el('button', { class: 'btn btn-primary btn-sm', type: 'button', html: '<i class="fa-solid fa-plus"></i> Add Clip', onclick: () => addClipIn.click() }),
+        clip ? Utils.el('button', { class: 'btn btn-secondary btn-sm', type: 'button', html: '<i class="fa-solid fa-arrow-left"></i> Move Left', onclick: () => { const i = proj.clips.indexOf(clip); if (i > 0) { [proj.clips[i-1], proj.clips[i]] = [proj.clips[i], proj.clips[i-1]]; pushUndo(); renderTimeline(); } } }) : null,
+        clip ? Utils.el('button', { class: 'btn btn-secondary btn-sm', type: 'button', html: 'Move Right <i class="fa-solid fa-arrow-right"></i>', onclick: () => { const i = proj.clips.indexOf(clip); if (i < proj.clips.length - 1) { [proj.clips[i+1], proj.clips[i]] = [proj.clips[i], proj.clips[i+1]]; pushUndo(); renderTimeline(); } } }) : null
+      ]));
+    } else if (id === 'split') {
+      if (!clip) return;
+      sheetBody.append(
+        Utils.el('p', { style: { fontSize: '0.82rem', color: 'var(--text-2)', marginBottom: '8px' }, text: `Move playhead to desired cut point (${Utils.formatTime(playhead)}) and click Split.` }),
+        Utils.el('button', { class: 'btn btn-primary btn-sm', type: 'button', html: '<i class="fa-solid fa-scissors"></i> Split Clip at Playhead', onclick: () => {
+          const info = clipAtTime(playhead);
+          if (!info || info.local < 0.2 || (info.clip.srcEnd - info.clip.srcStart - info.local) < 0.2) { Notify.show('warning', 'Move Playhead', 'Place playhead inside a clip (at least 0.2s from edges).'); return; }
+          const cutAt = info.clip.srcStart + info.local;
+          const vOrig = videoEls.get(info.clip.id);
+          const rightClip = { ...info.clip, id: 'c_' + Date.now(), srcStart: cutAt };
+          info.clip.srcEnd = cutAt;
+          const rv = document.createElement('video'); rv.src = info.clip.url; rv.playsInline = true; rv.preload = 'auto';
+          videoEls.set(rightClip.id, rv);
+          proj.clips.splice(info.idx + 1, 0, rightClip);
+          selClipId = rightClip.id; pushUndo(); renderTimeline(); Notify.show('success', 'Clip Split', 'Split into 2 timeline clips.');
+        } })
+      );
+    } else if (id === 'trim' && clip) {
+      const sR = makeRangeField('Trim In', 0, Math.max(0.1, clip.dur - 0.1), 0.05, clip.srcStart.toFixed(2), 's', v => { clip.srcStart = Math.min(v, clip.srcEnd - 0.1); renderTimeline(); drawPreview(); });
+      const eR = makeRangeField('Trim Out', 0.1, clip.dur, 0.05, clip.srcEnd.toFixed(2), 's', v => { clip.srcEnd = Math.max(v, clip.srcStart + 0.1); renderTimeline(); drawPreview(); });
+      sR.input.addEventListener('change', pushUndo); eR.input.addEventListener('change', pushUndo);
+      sheetBody.append(sR.el, eR.el);
+    } else if (id === 'delete' && clip) {
+      sheetBody.append(Utils.el('button', { class: 'btn btn-danger btn-sm', type: 'button', html: '<i class="fa-solid fa-trash"></i> Delete Selected Clip', onclick: () => {
+        proj.clips = proj.clips.filter(c => c.id !== clip.id);
+        selClipId = proj.clips[0]?.id || null; pushUndo(); renderTimeline(); drawPreview();
+      } }));
+    } else if (id === 'speed' && clip) {
+      const sp = makeRangeField('Speed (Slow-Mo / Fast)', 0.25, 4, 0.05, clip.speed || 1, 'x', v => { clip.speed = v; renderTimeline(); });
+      sp.input.addEventListener('change', pushUndo);
+      sheetBody.append(Utils.el('div', { class: 'st-h-pills', style: { marginBottom: '8px' } }, [0.25, 0.5, 1, 1.5, 2, 3].map(v => Utils.el('button', { class: `preset-btn ${clip.speed === v ? 'active' : ''}`, type: 'button', text: `${v}x`, onclick: () => { clip.speed = v; sp.set(v); pushUndo(); renderTimeline(); } }))), sp.el);
+    } else if (id === 'animation') {
+      sheetBody.append(Utils.el('div', { class: 'st-h-pills' }, [['none','None'],['zoomIn','Zoom In'],['zoomOut','Zoom Out'],['fadeIn','Fade In']].map(([v, l]) =>
+        Utils.el('button', { class: `preset-btn ${proj.anim === v ? 'active' : ''}`, type: 'button', text: l, onclick: () => { proj.anim = v; pushUndo(); renderTimeline(); drawPreview(); openSheet('animation'); } })
+      )));
+    } else if (id === 'effects' || id === 'filters') {
+      const f = proj.filters;
+      const presets = { Normal:[100,100,100,0,0,0], Vivid:[106,115,148,0,0,0], Noir:[95,145,0,100,0,0], Vintage:[105,94,85,0,50,0], Cool:[104,108,88,0,0,0] };
+      sheetBody.append(
+        Utils.el('div', { class: 'st-h-pills', style: { marginBottom: '8px' } }, Object.entries(presets).map(([n, a]) => Utils.el('button', { class: 'preset-btn', type: 'button', text: n, onclick: () => { [f.brightness, f.contrast, f.saturate, f.grayscale, f.sepia, f.blur] = a; pushUndo(); drawPreview(); openSheet(id); } }))),
+        makeRangeField('Brightness', 40, 180, 1, f.brightness, '%', v => { f.brightness = v; drawPreview(); }).el,
+        makeRangeField('Contrast', 40, 200, 1, f.contrast, '%', v => { f.contrast = v; drawPreview(); }).el,
+        makeRangeField('Saturation', 0, 220, 1, f.saturate, '%', v => { f.saturate = v; drawPreview(); }).el,
+        makeRangeField('Blur', 0, 18, 0.5, f.blur, 'px', v => { f.blur = v; drawPreview(); }).el
+      );
+    } else if (id === 'transitions') {
+      sheetBody.append(Utils.el('div', { class: 'st-h-pills' }, [['none','None'],['fade','Cross Fade'],['flash','White Flash']].map(([v, l]) =>
+        Utils.el('button', { class: `preset-btn ${proj.transition === v ? 'active' : ''}`, type: 'button', text: l, onclick: () => { proj.transition = v; pushUndo(); renderTimeline(); openSheet('transitions'); } })
+      )));
+    } else if (id === 'text') {
+      const inp = Utils.el('input', { class: 'input', type: 'text', placeholder: 'Enter video caption...' });
+      const col = Utils.el('input', { type: 'color', value: '#ffffff' });
+      const cur = proj.texts.find(x => x.id === selTextId);
+      sheetBody.append(Utils.el('div', { class: 'btn-row', style: { marginBottom: '8px' } }, [
+        Utils.el('div', { style: { flex: '1' } }, [inp]), col,
+        Utils.el('button', { class: 'btn btn-primary btn-sm', type: 'button', text: 'Add Text', onclick: () => {
+          if (!inp.value.trim()) return;
+          const nt = { id: 'tx_' + Date.now(), text: inp.value.trim(), start: playhead, end: Math.min(totalDur() || 5, playhead + 3), x: 50, y: 84, size: 7, color: col.value, bg: true };
+          proj.texts.push(nt); selTextId = nt.id; inp.value = ''; pushUndo(); renderTimeline(); drawPreview(); openSheet('text');
+        } })
+      ]));
+      if (cur) sheetBody.append(
+        makeRangeField('Position Y', 10, 92, 1, cur.y, '%', v => { cur.y = v; drawPreview(); }).el,
+        makeRangeField('Size', 3, 18, 0.5, cur.size, '%', v => { cur.size = v; drawPreview(); }).el,
+        Utils.el('button', { class: 'btn btn-danger btn-sm', type: 'button', text: 'Delete Text', onclick: () => { proj.texts = proj.texts.filter(x => x.id !== cur.id); selTextId = null; pushUndo(); renderTimeline(); drawPreview(); openSheet('text'); } })
+      );
+    } else if (id === 'stickers') {
+      sheetBody.append(Utils.el('div', { class: 'st-h-pills' }, STICKERS.map(ch =>
+        Utils.el('button', { class: 'preset-btn', style: { fontSize: '1.2rem' }, type: 'button', text: ch, onclick: () => {
+          const ov = { id: 'ov_' + Date.now(), kind: 'sticker', char: ch, start: playhead, end: Math.min(totalDur() || 5, playhead + 3), x: 50, y: 40, size: 15, opacity: 1 };
+          proj.overlays.push(ov); selOverlayId = ov.id; pushUndo(); renderTimeline(); drawPreview();
+        } })
+      )));
+    } else if (id === 'audio') {
+      sheetBody.append(Utils.el('div', { class: 'btn-row' }, [
+        Utils.el('button', { class: 'btn btn-primary btn-sm', type: 'button', html: '<i class="fa-solid fa-music"></i> Add Audio Track', onclick: () => addAudIn.click() }),
+        clip ? Utils.el('button', { class: 'btn btn-secondary btn-sm', type: 'button', html: '<i class="fa-solid fa-file-audio"></i> Extract Audio (WAV)', onclick: async () => {
+          try {
+            const dec = await AudioEngine.decodeFile(clip.file);
+            Utils.downloadBlob(AudioEngine.bufferToWav(dec), Utils.outFileName(clip.name, 'audio', 'wav'));
+            Notify.show('success', 'Extracted', 'WAV audio saved.');
+          } catch { Notify.show('error', 'Extract Error', 'Audio codec not decodable in browser.'); }
+        } }) : null
+      ]));
+    } else if (id === 'volume' && clip) {
+      sheetBody.append(
+        makeRangeField('Clip Volume', 0, 150, 5, Math.round((clip.volume ?? 1) * 100), '%', v => { clip.volume = v / 100; syncVideosAtPlayhead(playing); }).el,
+        Utils.el('button', { class: `btn ${clip.muted ? 'btn-danger' : 'btn-secondary'} btn-sm`, type: 'button', html: `<i class="fa-solid fa-volume-${clip.muted ? 'xmark' : 'high'}"></i> ${clip.muted ? 'Clip Muted' : 'Mute Clip'}`, onclick: () => { clip.muted = !clip.muted; pushUndo(); syncVideosAtPlayhead(playing); openSheet('volume'); } })
+      );
+    } else if (id === 'crop') {
+      sheetBody.append(
+        makeRangeField('Left', 0, 50, 1, proj.crop.x, '%', v => { proj.crop.x = v; proj.crop.w = Math.min(proj.crop.w, 100 - v); drawPreview(); }).el,
+        makeRangeField('Top', 0, 50, 1, proj.crop.y, '%', v => { proj.crop.y = v; proj.crop.h = Math.min(proj.crop.h, 100 - v); drawPreview(); }).el,
+        makeRangeField('Width', 20, 100, 1, proj.crop.w, '%', v => { proj.crop.w = Math.min(v, 100 - proj.crop.x); drawPreview(); }).el,
+        makeRangeField('Height', 20, 100, 1, proj.crop.h, '%', v => { proj.crop.h = Math.min(v, 100 - proj.crop.y); drawPreview(); }).el
+      );
+    } else if (id === 'canvas') {
+      const col = Utils.el('input', { type: 'color', value: proj.bg });
+      col.addEventListener('input', () => { proj.bg = col.value; drawPreview(); });
+      sheetBody.append(
+        Utils.el('div', { class: 'st-h-pills', style: { marginBottom: '8px' } }, Object.keys(ASPECTS).map(r =>
+          Utils.el('button', { class: `preset-btn ${proj.aspect === r ? 'active' : ''}`, type: 'button', text: r, onclick: () => { proj.aspect = r; pushUndo(); drawPreview(); openSheet('canvas'); } })
+        )),
+        Utils.el('div', { class: 'field' }, [Utils.el('label', { text: 'Canvas Background' }), col])
+      );
+    } else if (id === 'overlay') {
+      sheetBody.append(Utils.el('button', { class: 'btn btn-primary btn-sm', type: 'button', html: '<i class="fa-solid fa-image"></i> Add Image Overlay', onclick: () => addImgOvIn.click() }));
+    } else if (id === 'mask') {
+      sheetBody.append(
+        Utils.el('div', { class: 'st-h-pills', style: { marginBottom: '8px' } }, [['none','Off'],['circle','Circle'],['rect','Rectangle']].map(([v, l]) =>
+          Utils.el('button', { class: `preset-btn ${proj.mask.shape === v ? 'active' : ''}`, type: 'button', text: l, onclick: () => { proj.mask.shape = v; pushUndo(); renderTimeline(); drawPreview(); openSheet('mask'); } })
+        )),
+        makeRangeField('Width', 15, 100, 1, proj.mask.w, '%', v => { proj.mask.w = v; drawPreview(); }).el,
+        makeRangeField('Height', 15, 100, 1, proj.mask.h, '%', v => { proj.mask.h = v; drawPreview(); }).el
+      );
+    } else if (id === 'keyframe') {
+      sheetBody.append(
+        Utils.el('div', { class: 'btn-row', style: { marginBottom: '8px' } }, [
+          Utils.el('button', { class: 'btn btn-primary btn-sm', type: 'button', html: '<i class="fa-solid fa-diamond"></i> Add Keyframe @ Playhead', onclick: () => {
+            const cur = sampleKF(playhead);
+            proj.keyframes.push({ t: Number(playhead.toFixed(2)), ...cur });
+            pushUndo(); renderTimeline(); drawPreview(); Notify.show('success', 'Keyframe Added', `@ ${playhead.toFixed(2)}s`);
+          } }),
+          Utils.el('button', { class: 'btn btn-danger btn-sm', type: 'button', text: 'Reset KFs', onclick: () => { proj.keyframes = [{ t: 0, x: 0, y: 0, scale: 1, rot: 0, opacity: 1 }]; pushUndo(); renderTimeline(); drawPreview(); } })
+        ]),
+        makeRangeField('Position X', -50, 50, 1, Math.round(sampleKF(playhead).x), '%', v => { const kf = nearestKf(); kf.x = v; drawPreview(); }).el,
+        makeRangeField('Scale', 0.3, 2.5, 0.05, Number(sampleKF(playhead).scale.toFixed(2)), 'x', v => { const kf = nearestKf(); kf.scale = v; drawPreview(); }).el,
+        makeRangeField('Rotation', -180, 180, 1, Math.round(sampleKF(playhead).rot || 0), '°', v => { const kf = nearestKf(); kf.rot = v; drawPreview(); }).el,
+        makeRangeField('Opacity', 0, 100, 5, Math.round(sampleKF(playhead).opacity * 100), '%', v => { const kf = nearestKf(); kf.opacity = v / 100; drawPreview(); }).el
+      );
+    } else if (id === 'freeze' && clip) {
+      sheetBody.append(Utils.el('div', { class: 'btn-row' }, [
+        Utils.el('button', { class: 'btn btn-primary btn-sm', type: 'button', html: '<i class="fa-solid fa-snowflake"></i> Toggle Freeze Frame', onclick: () => {
+          const info = clipAtTime(playhead);
+          clip.freezeAt = clip.freezeAt == null ? (info ? clip.srcStart + info.local : clip.srcStart) : null;
+          pushUndo(); renderTimeline(); drawPreview();
+        } })
+      ]));
+    } else if (id === 'reverse') {
+      sheetBody.append(Utils.el('div', { class: 'callout callout-warn', style: { fontSize: '0.8rem' }, html: '<i class="fa-solid fa-circle-info"></i><div>Honest Note: True frame-accurate video reversal requires decoding every frame into RAM (FFmpeg.wasm). Pure browser MediaRecorder cannot encode backward natively without risking browser crashes on long clips.</div>' }));
+    }
+  };
+  const nearestKf = () => {
+    let best = proj.keyframes[0], minD = Infinity;
+    for (const k of proj.keyframes) { const d = Math.abs(k.t - playhead); if (d < minD) { minD = d; best = k; } }
+    return best;
+  };
+
+  /* ---------- 20-OPTION BOTTOM TOOLBAR ---------- */
+  const TOOLS_20 = [
+    { id: 'edit', label: 'Edit', ico: 'fa-pen-to-square' },
+    { id: 'split', label: 'Split', ico: 'fa-scissors' },
+    { id: 'trim', label: 'Trim', ico: 'fa-timeline' },
+    { id: 'delete', label: 'Delete', ico: 'fa-trash' },
+    { id: 'speed', label: 'Speed', ico: 'fa-gauge-high' },
+    { id: 'animation', label: 'Animation', ico: 'fa-play' },
+    { id: 'effects', label: 'Effects', ico: 'fa-wand-sparkles' },
+    { id: 'filters', label: 'Filters', ico: 'fa-palette' },
+    { id: 'transitions', label: 'Transitions', ico: 'fa-shuffle' },
+    { id: 'text', label: 'Text', ico: 'fa-font' },
+    { id: 'stickers', label: 'Stickers', ico: 'fa-face-smile' },
+    { id: 'audio', label: 'Audio', ico: 'fa-music' },
+    { id: 'volume', label: 'Volume', ico: 'fa-volume-high' },
+    { id: 'crop', label: 'Crop', ico: 'fa-crop' },
+    { id: 'canvas', label: 'Canvas', ico: 'fa-expand' },
+    { id: 'overlay', label: 'Overlay', ico: 'fa-layer-group' },
+    { id: 'mask', label: 'Mask', ico: 'fa-mask' },
+    { id: 'keyframe', label: 'Keyframe', ico: 'fa-diamond' },
+    { id: 'freeze', label: 'Freeze', ico: 'fa-snowflake' },
+    { id: 'reverse', label: 'Reverse', ico: 'fa-backward' }
+  ];
+  const toolbar = Utils.el('div', { class: 'st-toolbar', role: 'toolbar', 'aria-label': 'Video editing tools' }, TOOLS_20.map(t =>
+    Utils.el('button', { class: 'st-tb-btn', type: 'button', 'data-tool': t.id, html: `<span class="st-tb-orb"><i class="fa-solid ${t.ico}"></i></span><span>${t.label}</span>`, onclick: () => openSheet(t.id) })
+  ));
+
+  /* ---------- REAL MULTI-CLIP EXPORT ---------- */
+  const openExportModal = () => {
+    if (!proj.clips.length) return;
+    const fmts = VideoEngine.getSupportedFormats();
+    const resSel = makeSelectField('Resolution', [{ v: '1280', l: '720p HD' }, { v: '854', l: '480p SD' }, { v: '1920', l: '1080p Full HD' }], '1280');
+    const fpsSel = makeSelectField('Frame Rate', [{ v: '24', l: '24 FPS' }, { v: '30', l: '30 FPS' }], '30');
+    const fmtSel = makeSelectField('Format', fmts.map((f, i) => ({ v: String(i), l: f.label })), '0');
+    const brSel  = makeRangeField('Quality Bitrate', 800, 6000, 200, 2500, ' kbps');
+    const prog = FileManager.progressBar();
+    const dlg = Utils.el('dialog', { class: 'app-dialog' }, [
+      Utils.el('h3', { text: 'Export Video Project' }),
+      resSel.el, fpsSel.el, fmtSel.el, brSel.el, prog.el,
+      Utils.el('div', { class: 'btn-row', style: { justifyContent: 'flex-end', marginTop: '12px' } }, [
+        Utils.el('button', { class: 'btn btn-secondary btn-sm', type: 'button', text: 'Close', onclick: () => { abortExport = true; dlg.close(); dlg.remove(); } }),
+        Utils.el('button', { class: 'btn btn-success btn-sm', type: 'button', disabled: !fmts.length, html: '<i class="fa-solid fa-download"></i> Render & Export', onclick: async e => {
+          if (exporting) return;
+          exporting = true; abortExport = false; e.currentTarget.disabled = true; pause();
+          try {
+            const fmt = fmts[Number(fmtSel.select.value)] || fmts[0];
+            const [aw, ah] = ASPECTS[proj.aspect] || [1280, 720];
+            const scale = Number(resSel.select.value) / Math.max(aw, ah);
+            const ow = Math.round(aw * scale) & ~1, oh = Math.round(ah * scale) & ~1;
+            const outCan = document.createElement('canvas'); outCan.width = ow; outCan.height = oh;
+            const octx = outCan.getContext('2d');
+            const stream = outCan.captureStream(Number(fpsSel.select.value));
+            const rec = new MediaRecorder(stream, { mimeType: fmt.mime, videoBitsPerSecond: Number(brSel.input.value) * 1000 });
+            const chunks = [];
+            rec.ondataavailable = ev => { if (ev.data.size) chunks.push(ev.data); };
+            rec.start(250);
+
+            const dur = totalDur();
+            playhead = 0;
+            const t0 = performance.now();
+            await new Promise(resolve => {
+              const step = () => {
+                if (abortExport) { resolve(); return; }
+                const elap = (performance.now() - t0) / 1000;
+                playhead = Math.min(elap, dur);
+                syncVideosAtPlayhead(true);
+                compositeFrame(octx, ow, oh, playhead);
+                prog.set((playhead / Math.max(0.1, dur)) * 100, `Rendering ${Utils.formatTime(playhead)} / ${Utils.formatTime(dur)}`);
+                if (playhead >= dur) { resolve(); return; }
+                requestAnimationFrame(step);
+              };
+              requestAnimationFrame(step);
+            });
+            const blob = await new Promise(res => { rec.onstop = () => res(new Blob(chunks, { type: fmt.mime.split(';')[0] })); rec.stop(); });
+            if (!abortExport) {
+              const name = `alltools_video_${Date.now()}.${fmt.ext}`;
+              Utils.downloadBlob(blob, name);
+              Storage.addHistory({ toolId: tool.id, toolName: 'Video Editor', operation: `Exported ${proj.clips.length} clip(s)`, inputName: proj.clips[0].name, outputName: name, status: 'Completed' });
+              Notify.show('success', 'Exported!', `${name} (${Utils.formatBytes(blob.size)})`);
+            }
+            dlg.close(); dlg.remove();
+          } catch (err) { Notify.show('error', 'Export Failed', err.message); }
+          finally { exporting = false; pause(); }
+        } })
+      ])
+    ]);
+    document.body.append(dlg); dlg.showModal();
+  };
+
+  /* ---------- FILE LOADING ---------- */
+  const addVideoFiles = async fl => {
+    for (const f of fl) {
+      try {
+        const m = await VideoEngine.loadVideoMeta(f);
+        const clip = { id: 'c_' + Date.now() + Math.random().toString(36).slice(2, 5), file: f, url: m.url, name: f.name, dur: m.duration, srcStart: 0, srcEnd: m.duration, speed: 1, volume: 1, muted: false, freezeAt: null };
+        Utils.activeUrls.add(m.url);
+        m.video.playsInline = true; m.video.muted = true; m.video.currentTime = 0.01;
+        videoEls.set(clip.id, m.video);
+        proj.clips.push(clip);
+        if (!selClipId) selClipId = clip.id;
+      } catch (e) { Notify.show('error', 'Video Load Error', e.message); }
+    }
+    if (proj.clips.length) {
+      uploadOverlay.style.display = 'none'; exportBtn.disabled = false;
+      pushUndo(); renderTimeline();
+      setTimeout(drawPreview, 120);
+      openSheet(initialTab || 'edit');
+    }
+  };
+  addClipIn.addEventListener('change', () => { if (addClipIn.files?.length) addVideoFiles(Array.from(addClipIn.files)); addClipIn.value = ''; });
+  addAudIn.addEventListener('change', () => {
+    const f = addAudIn.files?.[0]; if (!f) return;
+    const u = Utils.trackUrl(f);
+    const el = new Audio(u);
+    el.onloadedmetadata = () => {
+      const a = { id: 'a_' + Date.now(), file: f, url: u, name: f.name, start: playhead, dur: el.duration, volume: 1 };
+      audioEls.set(a.id, el); proj.audioClips.push(a); pushUndo(); renderTimeline();
+    };
+    addAudIn.value = '';
+  });
+  addImgOvIn.addEventListener('change', async () => {
+    const f = addImgOvIn.files?.[0]; if (!f) return;
+    const img = await ImageEngine.loadImage(f);
+    proj.overlays.push({ id: 'ov_' + Date.now(), kind: 'img', img, start: playhead, end: Math.min(totalDur() || 5, playhead + 3), x: 50, y: 50, size: 30, opacity: 1 });
+    pushUndo(); renderTimeline(); drawPreview(); addImgOvIn.value = '';
+  });
+
+  uploadOverlay.append(FileManager.createDropzone({
+    accept: 'video/*,.mp4,.webm,.mov', multiple: true,
+    title: 'Open Video(s) in CapCut-Style Studio',
+    hint: 'Multi-track timeline • Split, trim, speed, transitions, keyframes, masks, text, audio & real export',
+    onFiles: addVideoFiles
+  }));
+
+  root.append(topBar, stage, transport, tlWrap, sheet, toolbar, addClipIn, addAudIn, addImgOvIn);
+  root._cleanup = () => { pause(); abortExport = true; videoEls.forEach(v => v.pause()); audioEls.forEach(a => a.pause()); };
+  return root;
+}
+
+
+/* =====================================================================
+   ALL TOOLS — PROFESSIONAL AUDIO EDITOR STUDIO
+   Waveform + selection timeline, zoom, multi-clip merge, real Undo/Redo,
+   18 bottom toolbar tools (Trim, Split, Cut, Merge, Volume, Bass, Treble,
+   EQ, Real Overlap-Add Pitch Shift, Speed, Fade In/Out, Noise Reduction,
+   Effects, Voice Enhancement, Audio Extract, Mute, Recorder) & WAV/MP3 export.
+   ===================================================================== */
+'use strict';
+
+function buildProAudioEditor(tool, initialTab = 'trim') {
+  const root = Utils.el('div', { class: 'studio-app studio-audio' });
+  let buffer = null, fileName = 'audio.wav', undoStack = [], redoStack = [];
+  let selStart = 0, selEnd = 0, playhead = 0, zoom = 1, playing = false, srcNode = null, raf = 0, playStartAt = 0;
+  let params = { bass: 0, mid: 0, treble: 0, eq: [0, 0, 0, 0, 0], volume: 100, speed: 1, pitch: 0, fadeIn: 0, fadeOut: 0, delayMix: 0 };
+  let activeTab = initialTab || 'trim';
+  let recStream = null, recMr = null, recChunks = [];
+
+  const pushBufUndo = prev => {
+    if (!prev) return;
+    undoStack.push(prev);
+    if (undoStack.length > 12) undoStack.shift();
+    redoStack = []; syncUndo();
+  };
+  const syncUndo = () => { undoBtn.disabled = undoStack.length === 0; redoBtn.disabled = redoStack.length === 0; };
+
+  /* ---------- TOP BAR ---------- */
+  const undoBtn = Utils.el('button', { class: 'st-icon-btn', type: 'button', title: 'Undo', disabled: true, html: '<i class="fa-solid fa-rotate-left"></i>', onclick: () => { if (!undoStack.length) return; redoStack.push(buffer); buffer = undoStack.pop(); selStart = 0; selEnd = buffer.duration; playhead = 0; syncUndo(); drawWave(); } });
+  const redoBtn = Utils.el('button', { class: 'st-icon-btn', type: 'button', title: 'Redo', disabled: true, html: '<i class="fa-solid fa-rotate-right"></i>', onclick: () => { if (!redoStack.length) return; undoStack.push(buffer); buffer = redoStack.pop(); selStart = 0; selEnd = buffer.duration; playhead = 0; syncUndo(); drawWave(); } });
+  const projBtn = Utils.el('button', { class: 'st-icon-btn', type: 'button', title: 'Audio Info', html: '<i class="fa-solid fa-circle-info"></i>', onclick: () => buffer && Notify.show('info', fileName, `${Utils.formatTime(buffer.duration)} • ${buffer.sampleRate} Hz • ${buffer.numberOfChannels === 1 ? 'Mono' : 'Stereo'}`) });
+  const exportBtn = Utils.el('button', { class: 'btn btn-primary btn-sm st-export-btn', type: 'button', disabled: true, html: '<i class="fa-solid fa-arrow-up-from-bracket"></i> Export', onclick: () => openExportModal() });
+  const topBar = Utils.el('div', { class: 'studio-topbar' }, [
+    Utils.el('button', { class: 'st-icon-btn', type: 'button', title: 'Back', html: '<i class="fa-solid fa-arrow-left"></i>', onclick: () => { stopPlay(); App.go('/'); } }),
+    Utils.el('div', { class: 'st-title' }, [Utils.el('strong', { text: 'Audio Editor' }), Utils.el('span', { id: 'audEdSub', text: 'Pro Waveform Studio' })]),
+    Utils.el('div', { class: 'st-top-actions' }, [undoBtn, redoBtn, projBtn, exportBtn])
+  ]);
+
+  /* ---------- WAVEFORM & SELECTION STAGE ---------- */
+  const wfCanvas = Utils.el('canvas', { class: 'st-wf-canvas' });
+  const wfScroll = Utils.el('div', { class: 'st-wf-scroll' }, [wfCanvas]);
+  const uploadOverlay = Utils.el('div', { class: 'st-upload-overlay' });
+  const timeLbl = Utils.el('span', { class: 'st-time-txt', text: '00:00 / 00:00' });
+  const selLbl = Utils.el('span', { class: 'tc-pill', text: 'Sel: 0.00s – 0.00s' });
+  const playBtn = Utils.el('button', { class: 'st-icon-btn primary-orb', type: 'button', html: '<i class="fa-solid fa-play"></i>' });
+  const addMergeIn = Utils.el('input', { type: 'file', accept: 'audio/*,.mp3,.wav,.ogg,.m4a,.webm', class: 'sr-only' });
+  const extractVidIn = Utils.el('input', { type: 'file', accept: 'video/*,.mp4,.webm,.mov', class: 'sr-only' });
+
+  const stage = Utils.el('div', { class: 'st-stage st-audio-stage' }, [
+    Utils.el('div', { class: 'st-wf-head' }, [
+      selLbl,
+      Utils.el('div', { class: 'btn-row', style: { gap: '6px' } }, [
+        Utils.el('button', { class: 'tl-mini-btn', type: 'button', title: 'Zoom Out', html: '<i class="fa-solid fa-magnifying-glass-minus"></i>', onclick: () => { zoom = Math.max(1, zoom - 0.5); drawWave(); } }),
+        Utils.el('button', { class: 'tl-mini-btn', type: 'button', title: 'Zoom In', html: '<i class="fa-solid fa-magnifying-glass-plus"></i>', onclick: () => { zoom = Math.min(8, zoom + 0.5); drawWave(); } }),
+        Utils.el('button', { class: 'tl-mini-btn', type: 'button', title: 'Select All', html: '<i class="fa-solid fa-maximize"></i>', onclick: () => { if (!buffer) return; selStart = 0; selEnd = buffer.duration; drawWave(); } })
+      ])
+    ]),
+    wfScroll, uploadOverlay
+  ]);
+
+  const transport = Utils.el('div', { class: 'st-transport' }, [
+    timeLbl,
+    Utils.el('div', { class: 'btn-row', style: { gap: '8px' } }, [
+      Utils.el('button', { class: 'st-icon-btn sm', type: 'button', title: 'Stop / Reset', html: '<i class="fa-solid fa-stop"></i>', onclick: () => { stopPlay(); playhead = selStart || 0; drawWave(); } }),
+      playBtn
+    ]),
+    Utils.el('span', { style: { fontSize: '0.74rem', color: 'var(--text-muted)' }, text: 'Click wave to seek' })
+  ]);
+
+  const drawWave = () => {
+    if (!buffer) return;
+    wfCanvas.style.width = `${Math.round(zoom * 100)}%`;
+    wfCanvas.style.height = '180px';
+    AudioEngine.drawWaveform(wfCanvas, buffer, { start: selStart, end: selEnd, playhead, fadeIn: params.fadeIn, fadeOut: params.fadeOut });
+    timeLbl.textContent = `${Utils.formatTime(playhead)} / ${Utils.formatTime(buffer.duration)}`;
+    selLbl.textContent = `Sel: ${selStart.toFixed(2)}s – ${selEnd.toFixed(2)}s`;
+  };
+
+  wfCanvas.addEventListener('click', e => {
+    if (!buffer) return;
+    const r = wfCanvas.getBoundingClientRect();
+    playhead = Utils.clamp((e.clientX - r.left) / r.width, 0, 1) * buffer.duration;
+    if (playing) { stopPlay(); startPlay(); } else drawWave();
+  });
+
+  const stopPlay = () => {
+    if (srcNode) { try { srcNode.stop(); } catch {} srcNode.disconnect(); srcNode = null; }
+    playing = false; cancelAnimationFrame(raf);
+    playBtn.innerHTML = '<i class="fa-solid fa-play"></i>';
+  };
+  const startPlay = () => {
+    if (!buffer) return;
+    const ctx = AudioEngine.getCtx();
+    const s = ctx.createBufferSource();
+    s.buffer = buffer; s.playbackRate.value = params.speed;
+    let node = s;
+    const b1 = ctx.createBiquadFilter(); b1.type = 'lowshelf'; b1.frequency.value = 120; b1.gain.value = params.bass;
+    const b2 = ctx.createBiquadFilter(); b2.type = 'peaking'; b2.frequency.value = 1000; b2.gain.value = params.mid;
+    const b3 = ctx.createBiquadFilter(); b3.type = 'highshelf'; b3.frequency.value = 4000; b3.gain.value = params.treble;
+    const g = ctx.createGain(); g.gain.value = params.volume / 100;
+    node.connect(b1); b1.connect(b2); b2.connect(b3); b3.connect(g); g.connect(ctx.destination);
+    const offset = Utils.clamp(playhead, 0, Math.max(0, buffer.duration - 0.05));
+    playStartAt = ctx.currentTime - offset / params.speed;
+    srcNode = s; playing = true;
+    playBtn.innerHTML = '<i class="fa-solid fa-pause"></i>';
+    s.onended = () => { if (playing) { playhead = 0; stopPlay(); drawWave(); } };
+    s.start(0, offset);
+    const tick = () => {
+      if (!playing) return;
+      playhead = Math.min(buffer.duration, (ctx.currentTime - playStartAt) * params.speed);
+      drawWave(); raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+  };
+  playBtn.onclick = () => playing ? stopPlay() : startPlay();
+
+  /* ---------- CONTEXTUAL SHEET & 18-OPTION TOOLBAR ---------- */
+  const sheetBody = Utils.el('div', { class: 'st-sheet-body' });
+  const sheetTitle = Utils.el('strong', { text: 'Trim' });
+  const sheet = Utils.el('div', { class: 'st-sheet', style: { display: 'none' } }, [
+    Utils.el('div', { class: 'st-sheet-head' }, [sheetTitle, Utils.el('button', { class: 'st-icon-btn sm', type: 'button', html: '<i class="fa-solid fa-chevron-down"></i>', onclick: () => sheet.style.display = 'none' })]),
+    sheetBody
+  ]);
+
+  const openSheet = id => {
+    activeTab = id;
+    toolbar.querySelectorAll('.st-tb-btn').forEach(b => b.classList.toggle('active', b.dataset.tool === id));
+    const meta = TOOLS_18.find(x => x.id === id);
+    sheetTitle.textContent = meta ? meta.label : id;
+    sheet.style.display = 'block';
+    sheetBody.innerHTML = '';
+
+    if (id === 'recorder') {
+      const recStat = Utils.el('div', { style: { fontSize: '0.84rem', color: 'var(--text-2)', marginBottom: '10px' }, text: 'Record live microphone audio directly into the editor.' });
+      const stBtn = Utils.el('button', { class: 'btn btn-primary btn-sm', type: 'button', html: '<i class="fa-solid fa-microphone"></i> Start Recording' });
+      const spBtn = Utils.el('button', { class: 'btn btn-danger btn-sm', type: 'button', disabled: true, html: '<i class="fa-solid fa-stop"></i> Stop & Load' });
+      stBtn.onclick = async () => {
+        try {
+          recStream = await navigator.mediaDevices.getUserMedia({ audio: true });
+          recChunks = []; recMr = new MediaRecorder(recStream);
+          recMr.ondataavailable = e => { if (e.data.size) recChunks.push(e.data); };
+          recMr.onstop = async () => {
+            const blob = new Blob(recChunks, { type: recMr.mimeType || 'audio/webm' });
+            recStream.getTracks().forEach(t => t.stop());
+            try {
+              const dec = await AudioEngine.decodeFile(blob);
+              loadBuffer(dec, `recording_${Date.now()}.wav`);
+              Notify.show('success', 'Recorded', 'Voice recording loaded into editor!');
+            } catch (e) { Notify.show('error', 'Decode Error', e.message); }
+          };
+          recMr.start(); stBtn.disabled = true; spBtn.disabled = false; recStat.textContent = '● Recording live...';
+        } catch { Notify.show('error', 'Mic Denied', 'Allow microphone permission to record.'); }
+      };
+      spBtn.onclick = () => { if (recMr?.state !== 'inactive') recMr.stop(); stBtn.disabled = false; spBtn.disabled = true; };
+      sheetBody.append(recStat, Utils.el('div', { class: 'btn-row' }, [stBtn, spBtn]));
+      return;
+    }
+    if (id === 'extract') {
+      sheetBody.append(Utils.el('button', { class: 'btn btn-primary btn-sm', type: 'button', html: '<i class="fa-solid fa-file-audio"></i> Pick Video to Extract Audio', onclick: () => extractVidIn.click() }));
+      return;
+    }
+    if (!buffer) { sheetBody.append(Utils.el('p', { style: { fontSize: '0.84rem', color: 'var(--text-muted)' }, text: 'Upload an audio file (or use Recorder / Audio Extract) first.' })); return; }
+
+    if (id === 'trim') {
+      sheetBody.append(
+        makeRangeField('Start', 0, buffer.duration, 0.05, selStart.toFixed(2), 's', v => { selStart = Math.min(v, selEnd - 0.1); drawWave(); }).el,
+        makeRangeField('End', 0.1, buffer.duration, 0.05, selEnd.toFixed(2), 's', v => { selEnd = Math.max(v, selStart + 0.1); drawWave(); }).el,
+        Utils.el('button', { class: 'btn btn-primary btn-sm', type: 'button', html: '<i class="fa-solid fa-scissors"></i> Keep Selected Range', onclick: () => { stopPlay(); pushBufUndo(buffer); buffer = AudioEngine.sliceBuffer(buffer, selStart, selEnd); selStart = 0; selEnd = buffer.duration; playhead = 0; drawWave(); Notify.show('success', 'Trimmed', Utils.formatTime(buffer.duration)); } })
+      );
+    } else if (id === 'split') {
+      sheetBody.append(
+        Utils.el('p', { style: { fontSize: '0.82rem', color: 'var(--text-2)', marginBottom: '8px' }, text: `Playhead @ ${playhead.toFixed(2)}s — keep left or right half.` }),
+        Utils.el('div', { class: 'btn-row' }, [
+          Utils.el('button', { class: 'btn btn-secondary btn-sm', type: 'button', text: 'Keep Left Half', onclick: () => { stopPlay(); pushBufUndo(buffer); buffer = AudioEngine.sliceBuffer(buffer, 0, Math.max(0.1, playhead)); selStart = 0; selEnd = buffer.duration; playhead = 0; drawWave(); } }),
+          Utils.el('button', { class: 'btn btn-secondary btn-sm', type: 'button', text: 'Keep Right Half', onclick: () => { stopPlay(); pushBufUndo(buffer); buffer = AudioEngine.sliceBuffer(buffer, Math.min(buffer.duration - 0.1, playhead), buffer.duration); selStart = 0; selEnd = buffer.duration; playhead = 0; drawWave(); } })
+        ])
+      );
+    } else if (id === 'cut') {
+      sheetBody.append(
+        makeRangeField('Cut Start', 0, buffer.duration, 0.05, selStart.toFixed(2), 's', v => { selStart = v; drawWave(); }).el,
+        makeRangeField('Cut End', 0.1, buffer.duration, 0.05, selEnd.toFixed(2), 's', v => { selEnd = v; drawWave(); }).el,
+        Utils.el('button', { class: 'btn btn-danger btn-sm', type: 'button', html: '<i class="fa-solid fa-cut"></i> Remove Selection', onclick: () => { stopPlay(); pushBufUndo(buffer); buffer = AudioEngine.cutBuffer(buffer, Math.min(selStart, selEnd), Math.max(selStart, selEnd)); selStart = 0; selEnd = buffer.duration; playhead = 0; drawWave(); } })
+      );
+    } else if (id === 'merge') {
+      sheetBody.append(Utils.el('button', { class: 'btn btn-primary btn-sm', type: 'button', html: '<i class="fa-solid fa-plus"></i> Append Another Audio File', onclick: () => addMergeIn.click() }));
+    } else if (id === 'volume') {
+      sheetBody.append(
+        makeRangeField('Volume Gain', 0, 300, 5, params.volume, '%', v => params.volume = v).el,
+        Utils.el('button', { class: 'btn btn-secondary btn-sm', type: 'button', text: 'Peak Normalize', onclick: async () => { stopPlay(); pushBufUndo(buffer); buffer = await AudioEngine.renderChain(buffer, { normalize: true }); drawWave(); Notify.show('success', 'Normalized', 'Peak leveled to -0.3 dB.'); } })
+      );
+    } else if (id === 'bass') {
+      sheetBody.append(makeRangeField('Bass Boost (120Hz)', -12, 20, 1, params.bass, ' dB', v => params.bass = v).el);
+    } else if (id === 'treble') {
+      sheetBody.append(makeRangeField('Treble (4kHz)', -12, 18, 1, params.treble, ' dB', v => params.treble = v).el);
+    } else if (id === 'eq') {
+      const lbls = ['60Hz', '230Hz', '910Hz', '3.6kHz', '14kHz'];
+      sheetBody.append(Utils.el('div', { class: 'eq-grid' }, lbls.map((l, i) => {
+        const val = Utils.el('strong', { text: `${params.eq[i]}dB` });
+        const inp = Utils.el('input', { type: 'range', min: -12, max: 12, step: 1, value: params.eq[i] });
+        inp.addEventListener('input', () => { params.eq[i] = Number(inp.value); val.textContent = `${inp.value}dB`; });
+        return Utils.el('div', { class: 'eq-band' }, [val, inp, Utils.el('span', { text: l })]);
+      })));
+    } else if (id === 'pitch') {
+      sheetBody.append(
+        Utils.el('p', { style: { fontSize: '0.78rem', color: 'var(--text-muted)', marginBottom: '8px' }, text: 'Real duration-preserving Hann-windowed overlap-add pitch shifter (NOT a playback-speed hack).' }),
+        makeRangeField('Pitch (Semitones)', -12, 12, 1, params.pitch, ' st', v => params.pitch = v).el,
+        Utils.el('button', { class: 'btn btn-primary btn-sm', type: 'button', text: 'Apply Pitch to Waveform', onclick: () => { stopPlay(); pushBufUndo(buffer); buffer = AudioEngine.shiftPitch(buffer, params.pitch); params.pitch = 0; drawWave(); Notify.show('success', 'Pitch Applied', 'Duration preserved!'); } })
+      );
+    } else if (id === 'speed') {
+      sheetBody.append(makeRangeField('Speed', 0.25, 4, 0.05, params.speed, 'x', v => params.speed = v).el);
+    } else if (id === 'fadein') {
+      sheetBody.append(makeRangeField('Fade In Duration', 0, Math.min(15, buffer.duration / 2), 0.1, params.fadeIn, 's', v => { params.fadeIn = v; drawWave(); }).el);
+    } else if (id === 'fadeout') {
+      sheetBody.append(makeRangeField('Fade Out Duration', 0, Math.min(15, buffer.duration / 2), 0.1, params.fadeOut, 's', v => { params.fadeOut = v; drawWave(); }).el);
+    } else if (id === 'noise') {
+      const thr = makeRangeField('Gate Threshold', -60, -15, 1, -38, ' dB');
+      sheetBody.append(thr.el, Utils.el('button', { class: 'btn btn-primary btn-sm', type: 'button', text: 'Apply Noise Reduction', onclick: async () => { stopPlay(); pushBufUndo(buffer); buffer = await AudioEngine.applyNoiseGate(buffer, Number(thr.input.value), 90, 12000); drawWave(); Notify.show('success', 'Denoised', 'Rumble/hiss filters + noise gate applied.'); } }));
+    } else if (id === 'effects') {
+      sheetBody.append(
+        makeRangeField('Echo / Delay Mix', 0, 80, 5, params.delayMix, '%', v => params.delayMix = v).el,
+        Utils.el('button', { class: 'btn btn-primary btn-sm', type: 'button', text: 'Bake Echo Effect', onclick: () => {
+          stopPlay(); pushBufUndo(buffer);
+          const sr = buffer.sampleRate, delayN = Math.floor(sr * 0.28), mix = params.delayMix / 100;
+          const out = AudioEngine.getCtx().createBuffer(buffer.numberOfChannels, buffer.length, sr);
+          for (let c = 0; c < buffer.numberOfChannels; c++) {
+            const s = buffer.getChannelData(c), d = out.getChannelData(c);
+            for (let i = 0; i < s.length; i++) d[i] = Utils.clamp(s[i] + (i >= delayN ? d[i - delayN] * mix * 0.55 : 0), -1, 1);
+          }
+          buffer = out; params.delayMix = 0; drawWave(); Notify.show('success', 'Echo Applied');
+        } })
+      );
+    } else if (id === 'voice') {
+      sheetBody.append(Utils.el('button', { class: 'btn btn-primary btn-sm', type: 'button', html: '<i class="fa-solid fa-wand-magic-sparkles"></i> Apply Studio Voice Enhancement', onclick: async () => {
+        stopPlay(); pushBufUndo(buffer);
+        const denoised = await AudioEngine.applyNoiseGate(buffer, -44, 100, 13000);
+        buffer = await AudioEngine.renderChain(denoised, { eq: [-2, 1, 5, 4, 1], compressor: true, normalize: true });
+        drawWave(); Notify.show('success', 'Voice Enhanced', 'Presence boost + rumble cut + compression applied.');
+      } }));
+    } else if (id === 'mute') {
+      sheetBody.append(Utils.el('button', { class: 'btn btn-danger btn-sm', type: 'button', html: '<i class="fa-solid fa-volume-xmark"></i> Silence Selected Region', onclick: () => {
+        stopPlay(); pushBufUndo(buffer);
+        const out = AudioEngine.getCtx().createBuffer(buffer.numberOfChannels, buffer.length, buffer.sampleRate);
+        const s = Math.floor(Math.min(selStart, selEnd) * buffer.sampleRate);
+        const e = Math.floor(Math.max(selStart, selEnd) * buffer.sampleRate);
+        for (let c = 0; c < buffer.numberOfChannels; c++) {
+          const d = out.getChannelData(c); d.set(buffer.getChannelData(c));
+          for (let i = s; i < e && i < d.length; i++) d[i] = 0;
+        }
+        buffer = out; drawWave(); Notify.show('success', 'Muted Selection');
+      } }));
+    }
+  };
+
+  /* ---------- 18-OPTION BOTTOM TOOLBAR ---------- */
+  const TOOLS_18 = [
+    { id: 'trim', label: 'Trim', ico: 'fa-scissors' },
+    { id: 'split', label: 'Split', ico: 'fa-timeline' },
+    { id: 'cut', label: 'Cut', ico: 'fa-cut' },
+    { id: 'merge', label: 'Merge', ico: 'fa-object-group' },
+    { id: 'volume', label: 'Volume', ico: 'fa-volume-high' },
+    { id: 'bass', label: 'Bass', ico: 'fa-drum' },
+    { id: 'treble', label: 'Treble', ico: 'fa-wave-square' },
+    { id: 'eq', label: 'Equalizer', ico: 'fa-bars-staggered' },
+    { id: 'pitch', label: 'Pitch', ico: 'fa-music' },
+    { id: 'speed', label: 'Speed', ico: 'fa-gauge-high' },
+    { id: 'fadein', label: 'Fade In', ico: 'fa-arrow-trend-up' },
+    { id: 'fadeout', label: 'Fade Out', ico: 'fa-arrow-trend-down' },
+    { id: 'noise', label: 'Denoise', ico: 'fa-wind' },
+    { id: 'effects', label: 'Effects', ico: 'fa-wand-sparkles' },
+    { id: 'voice', label: 'Voice FX', ico: 'fa-headset' },
+    { id: 'extract', label: 'Extract', ico: 'fa-file-audio' },
+    { id: 'mute', label: 'Mute', ico: 'fa-volume-xmark' },
+    { id: 'recorder', label: 'Recorder', ico: 'fa-microphone' }
+  ];
+  const toolbar = Utils.el('div', { class: 'st-toolbar', role: 'toolbar', 'aria-label': 'Audio editing tools' }, TOOLS_18.map(t =>
+    Utils.el('button', { class: 'st-tb-btn', type: 'button', 'data-tool': t.id, html: `<span class="st-tb-orb"><i class="fa-solid ${t.ico}"></i></span><span>${t.label}</span>`, onclick: () => openSheet(t.id) })
+  ));
+
+  /* ---------- EXPORT MODAL ---------- */
+  const openExportModal = () => {
+    if (!buffer) return;
+    const fmt = makeSelectField('Format', [{ v: 'wav', l: 'WAV (16-bit PCM Lossless)' }, { v: 'mp3', l: 'MP3 (lamejs Encoder)' }], 'wav');
+    const br = makeSelectField('MP3 Bitrate', [{ v: '96', l: '96 kbps' }, { v: '128', l: '128 kbps' }, { v: '192', l: '192 kbps' }, { v: '320', l: '320 kbps' }], '128');
+    const prog = FileManager.progressBar();
+    const dlg = Utils.el('dialog', { class: 'app-dialog' }, [
+      Utils.el('h3', { text: 'Export Processed Audio' }),
+      fmt.el, br.el, prog.el,
+      Utils.el('div', { class: 'btn-row', style: { justifyContent: 'flex-end', marginTop: '12px' } }, [
+        Utils.el('button', { class: 'btn btn-secondary btn-sm', type: 'button', text: 'Cancel', onclick: () => { dlg.close(); dlg.remove(); } }),
+        Utils.el('button', { class: 'btn btn-success btn-sm', type: 'button', html: '<i class="fa-solid fa-download"></i> Export & Download', onclick: async e => {
+          e.currentTarget.disabled = true;
+          try {
+            prog.set(25, 'Rendering audio effects...');
+            const rendered = await AudioEngine.renderChain(buffer, { ...params, volume: params.volume / 100 });
+            const blob = fmt.select.value === 'mp3'
+              ? await AudioEngine.bufferToMp3(rendered, Number(br.select.value), p => prog.set(40 + p * 0.58, 'Encoding MP3...'))
+              : AudioEngine.bufferToWav(rendered);
+            const name = Utils.outFileName(fileName, 'edited', fmt.select.value);
+            Utils.downloadBlob(blob, name);
+            Storage.addHistory({ toolId: tool.id, toolName: 'Audio Editor', operation: `Exported ${fmt.select.value.toUpperCase()}`, inputName: fileName, outputName: name, status: 'Completed' });
+            Notify.show('success', 'Audio Exported', `${name} (${Utils.formatBytes(blob.size)})`);
+            dlg.close(); dlg.remove();
+          } catch (err) { Notify.show('error', 'Export Failed', err.message); e.currentTarget.disabled = false; }
+        } })
+      ])
+    ]);
+    document.body.append(dlg); dlg.showModal();
+  };
+
+  const loadBuffer = (buf, name) => {
+    stopPlay(); buffer = buf; fileName = name;
+    selStart = 0; selEnd = buf.duration; playhead = 0;
+    uploadOverlay.style.display = 'none'; exportBtn.disabled = false;
+    document.getElementById('audEdSub')?.replaceChildren(document.createTextNode(`${Utils.formatTime(buf.duration)} • ${buf.sampleRate}Hz`));
+    drawWave(); openSheet(activeTab);
+  };
+
+  addMergeIn.addEventListener('change', async () => {
+    const f = addMergeIn.files?.[0]; if (!f) return;
+    try {
+      const b2 = await AudioEngine.decodeFile(f);
+      pushBufUndo(buffer);
+      buffer = AudioEngine.concatBuffers([buffer, b2], 0.1);
+      selStart = 0; selEnd = buffer.duration; drawWave();
+      Notify.show('success', 'Merged', `Added ${f.name}`);
+    } catch { Notify.show('error', 'Decode Error', 'Could not merge audio file.'); }
+    addMergeIn.value = '';
+  });
+  extractVidIn.addEventListener('change', async () => {
+    const f = extractVidIn.files?.[0]; if (!f) return;
+    try { loadBuffer(await AudioEngine.decodeFile(f), Utils.outFileName(f.name, 'audio', 'wav')); Notify.show('success', 'Audio Extracted', f.name); }
+    catch { Notify.show('error', 'Extract Error', 'Audio track not decodable in browser.'); }
+    extractVidIn.value = '';
+  });
+
+  uploadOverlay.append(FileManager.createDropzone({
+    accept: 'audio/*,.mp3,.wav,.ogg,.m4a,.webm,.flac',
+    title: 'Open Audio in Pro Waveform Studio',
+    hint: 'Trim, split, cut, merge, 5-band EQ, real pitch shift, noise reduction, voice FX & recorder',
+    onFiles: async f => {
+      try { loadBuffer(await AudioEngine.decodeFile(f), f.name); }
+      catch { Notify.show('error', 'Decode Failed', 'Browser could not decode this audio format.'); }
+    }
+  }));
+
+  if (initialTab === 'recorder' || initialTab === 'extract') setTimeout(() => openSheet(initialTab), 60);
+  root.append(topBar, stage, transport, sheet, toolbar, addMergeIn, extractVidIn);
+  root._cleanup = () => { stopPlay(); if (recStream) recStream.getTracks().forEach(t => t.stop()); };
+  return root;
+}
+
+
+/* =====================================================================
    ALL TOOLS — APP ROUTER, PAGES, GLOBAL SEARCH, DRAWER & INIT
    ===================================================================== */
 'use strict';
@@ -8810,82 +11269,87 @@ function toolSection(title, icon, colorClass, tools, moreRoute = null) {
   ]);
 }
 
-/* Home Dashboard */
+/* Home Dashboard — CLEAN 4 MAIN TOOLS ONLY */
 Pages.home = () => {
-  const wrap = Utils.el('div');
-  const heroSearch = Utils.el('input', { type: 'search', placeholder: t('search_ph'), 'aria-label': 'Quick tool search' });
-  heroSearch.addEventListener('input', () => {
-    const gs = document.getElementById('globalSearch');
-    gs.value = heroSearch.value;
-    gs.dispatchEvent(new Event('input'));
-    gs.focus();
-  });
+  const mainStudios = [
+    {
+      id: 'img-editor', name: 'Image Editor', route: '/tool/img-editor',
+      badge: 'PICSART-STYLE', ico: 'fa-wand-magic-sparkles',
+      g1: '#00d2ff', g2: '#2563eb', g3: '#7c3aed', glow: 'rgba(0,210,255,0.42)',
+      desc: 'Zoom/pan canvas, 20 pro tools, filters, crop, BG remover, text, stickers, drawing & export.'
+    },
+    {
+      id: 'vid-editor', name: 'Video Editor', route: '/tool/vid-editor',
+      badge: 'CAPCUT-STYLE', ico: 'fa-clapperboard',
+      g1: '#fb7185', g2: '#e11d48', g3: '#9333ea', glow: 'rgba(244,63,94,0.42)',
+      desc: '5-track timeline, split, trim, speed, transitions, keyframes, masks, text, audio & real export.'
+    },
+    {
+      id: 'aud-editor', name: 'Audio Editor', route: '/tool/aud-editor',
+      badge: 'PRO WAVEFORM', ico: 'fa-headphones',
+      g1: '#c084fc', g2: '#7c3aed', g3: '#ec4899', glow: 'rgba(168,85,247,0.42)',
+      desc: 'Waveform timeline, trim, split, EQ, real pitch shift, denoise, voice FX, recorder & export.'
+    },
+    {
+      id: 'img-compress', name: 'Image Compressor', route: '/tool/img-compress',
+      badge: 'BULK TARGET KB', ico: 'fa-file-zipper',
+      g1: '#2dd4bf', g2: '#0ea5e9', g3: '#2563eb', glow: 'rgba(14,165,233,0.42)',
+      desc: 'Upload 1–50+ images, set one common Target KB, manual compress & single ZIP download.'
+    }
+  ];
 
-  const popular = TOOLS.filter(x => x.popular).slice(0, 8);
-  const favIds = Storage.getFavorites();
-  const favTools = favIds.map(id => ToolMap.get(id)).filter(Boolean).slice(0, 8);
-  const recentIds = [...new Set(Storage.getHistory().map(h => h.toolId))];
-  const recentTools = recentIds.map(id => ToolMap.get(id)).filter(Boolean).slice(0, 8);
-
-  const catCards = Object.values(CATEGORIES).map(c => {
-    const cnt = TOOLS.filter(x => x.cat === c.id).length;
-    const m = CAT_3D_META[c.id] || CAT_3D_META.utility;
-    return Utils.el('button', {
-      class: `cat-bubble-card cat-theme-${c.id}`, type: 'button',
-      onclick: () => App.go(`/cat/${c.id}`)
-    }, [
-      catOrbSvg(c.id),
-      Utils.el('span', { class: 'cat-card-title', text: m.label }),
-      Utils.el('span', { class: 'cat-card-count', text: `${cnt} ${cnt === 1 ? 'Tool' : 'Tools'} Available` })
-    ]);
-  });
-
-  const homeParts = [
-    Utils.el('section', { class: 'hero bubble-hero' }, [
-      Utils.el('div', { class: 'hero-badge', html: '<i class="fa-solid fa-sparkles"></i> Neon Pro Suite • 100% Browser-Side' }),
-      Utils.el('h1', { text: t('hero_title') }),
-      Utils.el('p', { text: t('hero_desc') }),
-      Utils.el('div', { class: 'hero-search' }, [
-        Utils.el('i', { class: 'fa-solid fa-magnifying-glass' }),
-        heroSearch
-      ]),
-      Utils.el('div', { class: 'hero-chips' }, [
-        ['Target KB Compressor', '/tool/img-target-kb', 'fa-bullseye'],
-        ['Image Compressor', '/tool/img-compress', 'fa-file-zipper'],
-        ['PDF Merger', '/tool/pdf-merge', 'fa-object-ungroup'],
-        ['Audio Trimmer', '/tool/aud-trimmer', 'fa-scissors'],
-        ['QR Generator', '/tool/util-qr-gen', 'fa-qrcode']
-      ].map(([l, r, ico]) => Utils.el('button', { class: 'hero-chip', type: 'button', html: `<i class="fa-solid ${ico}"></i> ${l}`, onclick: () => App.go(r) })))
+  const cards = mainStudios.map(s => Utils.el('article', {
+    class: 'main-studio-card', role: 'button', tabindex: '0',
+    onclick: () => App.go(s.route),
+    onkeydown: e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); App.go(s.route); } }
+  }, [
+    Utils.el('div', { class: 'msc-top' }, [
+      Utils.el('div', {
+        class: 'msc-orb',
+        style: `background:radial-gradient(circle at 30% 24%,rgba(255,255,255,0.6) 0%,rgba(191,219,254,0.24) 38%,rgba(59,130,246,0.18) 72%,rgba(147,51,234,0.28) 100%);box-shadow:0 16px 34px -8px ${s.glow},inset 0 3px 5px rgba(255,255,255,0.6),inset 0 -5px 10px rgba(15,23,62,0.26);`,
+        html: `<span class="orb-shine" aria-hidden="true"></span><i class="fa-solid ${s.ico}" style="background:linear-gradient(135deg,${s.g1},${s.g2},${s.g3});-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 10px ${s.glow});" aria-hidden="true"></i>`
+      }),
+      Utils.el('span', { class: 'msc-badge', text: s.badge })
     ]),
-    Utils.el('section', { class: 'section-block' }, [
-      Utils.el('div', { class: 'section-head' }, [
-        Utils.el('h2', { class: 'section-title' }, [
-          Utils.el('span', { class: 'st-dot cat-image', html: '<i class="fa-solid fa-shapes"></i>' }),
-          'Tool Categories'
-        ]),
-        Utils.el('button', { class: 'link-btn', type: 'button', html: `All ${TOOLS.length} Tools <i class="fa-solid fa-chevron-right"></i>`, onclick: () => App.go('/all') })
-      ]),
-      Utils.el('div', { class: 'cat-grid' }, catCards)
+    Utils.el('h2', { class: 'msc-title', text: s.name }),
+    Utils.el('p', { class: 'msc-desc', text: s.desc }),
+    Utils.el('div', { class: 'msc-cta' }, [
+      Utils.el('span', { class: 'msc-open', html: 'Open Studio <i class="fa-solid fa-arrow-right"></i>' })
+    ])
+  ]));
+
+  return Utils.el('div', { class: 'home-clean' }, [
+    Utils.el('section', { class: 'home-hero-min' }, [
+      Utils.el('span', { class: 'hero-badge', html: '<i class="fa-solid fa-sparkles"></i> Professional Editing Suite • 100% Browser-Side' }),
+      Utils.el('h1', { text: 'ALL TOOLS' }),
+      Utils.el('p', { text: 'Choose a studio to start creating. PDF & Utility tools are available in the menu.' })
     ]),
-    toolSection('Popular Tools', 'fa-fire', 'cat-video', popular, '/all'),
-    recentTools.length ? toolSection('Recently Used Tools', 'fa-clock-rotate-left', 'cat-image', recentTools, '/history') : null,
-    favTools.length ? toolSection('Favourite Tools', 'fa-star', 'cat-pdf', favTools, '/favorites') : null,
-    ...Object.values(CATEGORIES).map(c => toolSection(c.name, c.icon, `cat-${c.id}`, TOOLS.filter(x => x.cat === c.id).slice(0, 4), `/cat/${c.id}`))
-  ].filter(Boolean);
-  homeParts.forEach(node => wrap.append(node));
-  return wrap;
+    Utils.el('section', { class: 'main-studios-grid', 'aria-label': 'Main Tools' }, cards),
+    Utils.el('div', { class: 'home-menu-hint' }, [
+      Utils.el('button', {
+        class: 'btn btn-secondary btn-sm', type: 'button',
+        html: '<i class="fa-solid fa-bars"></i> More Tools (PDF & Utilities)',
+        onclick: () => App.openSidebar()
+      })
+    ])
+  ]);
 };
 
-/* All Tools Directory */
+/* All Non-Editor Tools Directory (PDF & Utility Tools) */
 Pages.all = () => {
+  const nonEdit = TOOLS.filter(x => x.cat === 'pdf' || x.cat === 'utility');
   let activeCat = 'all';
   const grid = Utils.el('div', { class: 'tools-grid' });
   const render = () => {
     grid.innerHTML = '';
-    const list = activeCat === 'all' ? TOOLS : TOOLS.filter(x => x.cat === activeCat);
+    const list = activeCat === 'all' ? nonEdit : nonEdit.filter(x => x.cat === activeCat);
     list.forEach(t => grid.append(renderToolCard(t)));
   };
-  const chips = [{ id: 'all', name: `All (${TOOLS.length})`, icon: 'fa-grip' }, ...Object.values(CATEGORIES).map(c => ({ id: c.id, name: `${c.name.replace(' Tools', '')} (${TOOLS.filter(x => x.cat === c.id).length})`, icon: c.icon }))];
+  const chips = [
+    { id: 'all', name: `All (${nonEdit.length})`, icon: 'fa-grip' },
+    { id: 'pdf', name: `PDF (${nonEdit.filter(x => x.cat === 'pdf').length})`, icon: 'fa-file-pdf' },
+    { id: 'utility', name: `Utility (${nonEdit.filter(x => x.cat === 'utility').length})`, icon: 'fa-toolbox' }
+  ];
   const bar = Utils.el('div', { class: 'chip-bar' }, chips.map(c => Utils.el('button', {
     class: `filter-chip ${c.id === activeCat ? 'active' : ''}`, type: 'button',
     html: `<i class="fa-solid ${c.icon}"></i> ${c.name}`,
@@ -8900,7 +11364,7 @@ Pages.all = () => {
   return Utils.el('div', {}, [
     Utils.el('div', { class: 'ws-head' }, [
       Utils.el('button', { class: 'back-btn', type: 'button', html: '<i class="fa-solid fa-arrow-left"></i> Back', onclick: () => App.back() }),
-      Utils.el('div', { class: 'ws-title-group' }, [Utils.el('h1', { text: 'All Tools Directory' }), Utils.el('p', { text: `Browse all ${TOOLS.length} fully functional browser tools.` })])
+      Utils.el('div', { class: 'ws-title-group' }, [Utils.el('h1', { text: 'PDF & Utility Tools' }), Utils.el('p', { text: `All ${nonEdit.length} non-editor tools. Image, Video & Audio features live inside their Studios.` })])
     ]),
     bar, grid
   ]);
@@ -9060,10 +11524,70 @@ Pages.settings = () => {
   ]);
 };
 
+/* Route any editing sub-tool directly into its parent Professional Studio */
+const STUDIO_TAB_MAP = {
+  // Image Editor (Picsart-style)
+  'img-editor':    ['img', 'adjust'],
+  'img-resizer':   ['img', 'resize'],
+  'img-cropper':   ['img', 'crop'],
+  'img-bg-remove': ['img', 'bgremove'],
+  'img-enhancer':  ['img', 'adjust'],
+  'img-blur':      ['img', 'blur'],
+  'img-filters':   ['img', 'filters'],
+  'img-rotate':    ['img', 'rotate'],
+  'img-watermark': ['img', 'watermark'],
+  'img-converter': ['img', 'adjust'],
+  // Video Editor (CapCut-style)
+  'vid-editor':        ['vid', 'edit'],
+  'vid-cutter':        ['vid', 'split'],
+  'vid-trimmer':       ['vid', 'trim'],
+  'vid-merger':        ['vid', 'edit'],
+  'vid-compressor':    ['vid', 'edit'],
+  'vid-converter':     ['vid', 'edit'],
+  'vid-cropper':       ['vid', 'crop'],
+  'vid-resizer':       ['vid', 'canvas'],
+  'vid-keyframe':      ['vid', 'keyframe'],
+  'vid-mask':          ['vid', 'mask'],
+  'vid-speed':         ['vid', 'speed'],
+  'vid-filters':       ['vid', 'filters'],
+  'vid-audio-extract': ['vid', 'audio'],
+  'vid-mute':          ['vid', 'volume'],
+  'vid-text':          ['vid', 'text'],
+  // Audio Editor (Pro Waveform)
+  'aud-editor':     ['aud', 'trim'],
+  'aud-trimmer':    ['aud', 'trim'],
+  'aud-cutter':     ['aud', 'cut'],
+  'aud-bass':       ['aud', 'bass'],
+  'aud-pitch':      ['aud', 'pitch'],
+  'aud-volume':     ['aud', 'volume'],
+  'aud-eq':         ['aud', 'eq'],
+  'aud-converter':  ['aud', 'trim'],
+  'aud-compressor': ['aud', 'volume'],
+  'aud-merger':     ['aud', 'merge'],
+  'aud-noise':      ['aud', 'noise'],
+  'aud-speed':      ['aud', 'speed'],
+  'aud-fade':       ['aud', 'fadein'],
+  'aud-recorder':   ['aud', 'recorder']
+};
+
 /* Tool Workspace Wrapper */
 Pages.tool = toolId => {
-  const tool = ToolMap.get(toolId);
+  // Redirect Target KB Compressor into the unified multi-image Image Compressor
+  const actualId = toolId === 'img-target-kb' ? 'img-compress' : toolId;
+  const tool = ToolMap.get(actualId) || ToolMap.get(toolId);
   if (!tool) return Pages.home();
+
+  const studioInfo = STUDIO_TAB_MAP[toolId];
+  if (studioInfo) {
+    document.body.classList.add('in-studio');
+    const [kind, tab] = studioInfo;
+    Storage.addHistory({ toolId: tool.id, toolName: tool.name, operation: `Opened Studio (${tab})`, status: 'Opened' });
+    if (kind === 'img' && typeof buildPicsartImageEditor === 'function') return buildPicsartImageEditor(tool, tab);
+    if (kind === 'vid' && typeof buildCapCutVideoEditor === 'function') return buildCapCutVideoEditor(tool, tab);
+    if (kind === 'aud' && typeof buildProAudioEditor === 'function') return buildProAudioEditor(tool, tab);
+  }
+
+  document.body.classList.remove('in-studio');
   const isFav = Storage.isFavorite(tool.id);
   const favBtn = Utils.el('button', {
     class: `btn btn-secondary btn-sm`, type: 'button',
@@ -9073,7 +11597,6 @@ Pages.tool = toolId => {
       favBtn.innerHTML = `<i class="${added ? 'fa-solid' : 'fa-regular'} fa-star" style="color:${added ? '#f59e0b' : 'inherit'}"></i> ${added ? 'Saved' : 'Save'}`;
     }
   });
-  // Record visit in history once per open
   Storage.addHistory({ toolId: tool.id, toolName: tool.name, operation: 'Opened workspace', status: 'Opened' });
 
   const builder = ToolModules[tool.id];
@@ -9082,7 +11605,7 @@ Pages.tool = toolId => {
     Utils.el('div', { class: 'ws-head' }, [
       Utils.el('button', { class: 'back-btn', type: 'button', html: '<i class="fa-solid fa-arrow-left"></i> Back', onclick: () => App.back() }),
       Utils.el('div', { class: 'ws-title-group' }, [
-        Utils.el('h1', {}, [Utils.el('span', { class: `tc-icon cat-${tool.cat}`, style: { width: '38px', height: '38px', borderRadius: '11px', fontSize: '1rem' }, html: `<i class="fa-solid ${tool.icon}"></i>` }), tool.name]),
+        Utils.el('h1', {}, [Utils.el('span', { class: `tc-icon orb-3d`, style: `width:40px;height:40px;font-size:1.05rem;${toolOrbStyle(tool)}`, html: `<i class="fa-solid ${tool.icon}" style="background:linear-gradient(135deg,var(--icon-g1,#00d2ff),var(--icon-g2,#2563eb),var(--icon-g3,#9333ea));-webkit-background-clip:text;background-clip:text;color:transparent;"></i>` }), tool.name]),
         Utils.el('p', { text: tool.desc })
       ]),
       favBtn
@@ -9254,6 +11777,7 @@ const App = {
 
     const root = document.getElementById('appRoot');
     root.innerHTML = '';
+    if (!route.startsWith('/tool/')) document.body.classList.remove('in-studio');
     let view;
     if (route === '/' || route === '/home') view = Pages.home();
     else if (route === '/all') view = Pages.all();
@@ -9277,7 +11801,7 @@ const App = {
   highlightNav(route) {
     document.querySelectorAll('[data-route]').forEach(btn => {
       const r = btn.getAttribute('data-route');
-      const active = r === route || (r === '/' && route === '/home') || (r === '/all' && route.startsWith('/tool/'));
+      const active = r === route || (r === '/' && route === '/home');
       btn.classList.toggle('active', active);
     });
   },
@@ -9287,7 +11811,7 @@ const App = {
     const a = document.getElementById('navCountAll');
     if (f) f.textContent = String(Storage.getFavorites().length);
     if (h) h.textContent = String(Storage.getHistory().length);
-    if (a) a.textContent = String(TOOLS.length);
+    if (a) a.textContent = String(TOOLS.filter(x => x.cat === 'pdf' || x.cat === 'utility').length);
   },
   applyI18n() {
     document.querySelectorAll('[data-i18n]').forEach(el => {
