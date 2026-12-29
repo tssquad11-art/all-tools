@@ -121,13 +121,24 @@ body {
   color: var(--text);
   line-height: 1.55;
   overflow-x: hidden;
+  position: relative;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-color: var(--bg);
   background-image:
     radial-gradient(ellipse 900px 420px at 12% -5%, rgba(59, 130, 246, 0.13), transparent 60%),
     radial-gradient(ellipse 700px 360px at 90% 4%, rgba(56, 189, 248, 0.08), transparent 55%);
-  background-attachment: fixed;
+  transform: translateZ(0);
+  will-change: transform;
 }
 
-:root[data-theme="light"] body {
+:root[data-theme="light"] body::before {
   background-image:
     radial-gradient(ellipse 900px 420px at 10% -5%, rgba(37, 99, 235, 0.08), transparent 60%),
     radial-gradient(ellipse 700px 360px at 92% 4%, rgba(14, 165, 233, 0.07), transparent 55%);
@@ -1001,7 +1012,7 @@ img, video, canvas {
   font-size: 0.85rem;
   font-weight: 600;
   color: var(--text-2);
-  transition: all 0.16s;
+  transition: transform 0.16s, opacity 0.16s, background-color 0.16s, border-color 0.16s, color 0.16s, box-shadow 0.16s;
 }
 
 .filter-chip:hover {
@@ -1151,7 +1162,7 @@ img, video, canvas {
   font-weight: 600;
   font-size: 0.9rem;
   border: 1px solid transparent;
-  transition: all 0.16s var(--ease);
+  transition: transform 0.16s var(--ease), opacity 0.16s var(--ease), background-color 0.16s var(--ease), border-color 0.16s var(--ease), color 0.16s var(--ease), box-shadow 0.16s var(--ease);
   white-space: nowrap;
 }
 
@@ -1331,7 +1342,7 @@ input[type="color"] {
   font-size: 0.8rem;
   font-weight: 600;
   color: var(--text-2);
-  transition: all 0.14s;
+  transition: transform 0.14s, opacity 0.14s, background-color 0.14s, border-color 0.14s, color 0.14s, box-shadow 0.14s;
 }
 
 .preset-btn:hover {
@@ -2171,16 +2182,15 @@ dialog.app-dialog p {
   --shadow-md: 0 12px 28px rgba(30, 41, 90, 0.1);
 }
 
-body {
+body::before {
   background:
     radial-gradient(ellipse 820px 520px at 10% -8%, rgba(34, 211, 238, 0.18), transparent 62%),
     radial-gradient(ellipse 760px 520px at 92% 4%, rgba(168, 85, 247, 0.22), transparent 60%),
     radial-gradient(ellipse 680px 440px at 50% 98%, rgba(236, 72, 153, 0.14), transparent 60%),
     linear-gradient(160deg, #050816 0%, #090e26 42%, #130b2d 100%);
-  background-attachment: fixed;
 }
 
-:root[data-theme="light"] body {
+:root[data-theme="light"] body::before {
   background:
     radial-gradient(ellipse 820px 520px at 8% -6%, rgba(14, 165, 233, 0.14), transparent 60%),
     radial-gradient(ellipse 740px 480px at 92% 8%, rgba(168, 85, 247, 0.13), transparent 58%),
@@ -2346,7 +2356,6 @@ body {
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.42);
   transform: rotate(-22deg);
-  filter: blur(1px);
   pointer-events: none;
 }
 
@@ -2616,23 +2625,21 @@ body {
   --chart-glow: 0 10px 24px rgba(37, 99, 235, 0.34), 0 0 18px rgba(139, 92, 246, 0.24);
 }
 
-:root[data-theme="light"] body {
+:root[data-theme="light"] body::before {
   background:
     radial-gradient(circle at 8% 6%, rgba(125, 211, 252, 0.42), transparent 36%),
     radial-gradient(circle at 92% 10%, rgba(196, 181, 253, 0.34), transparent 34%),
     radial-gradient(circle at 52% 96%, rgba(147, 197, 253, 0.36), transparent 42%),
     linear-gradient(165deg, #f8fbff 0%, #eaf3ff 52%, #f1edff 100%);
-  background-attachment: fixed;
 }
 
 /* Dark Futuristic Neon Glass Theme matching Design Chart */
-:root[data-theme="dark"] body {
+:root[data-theme="dark"] body::before {
   background:
     radial-gradient(circle at 12% 8%, rgba(56, 189, 248, 0.2), transparent 34%),
     radial-gradient(circle at 90% 12%, rgba(147, 51, 234, 0.25), transparent 36%),
     radial-gradient(circle at 48% 96%, rgba(37, 99, 235, 0.18), transparent 40%),
     linear-gradient(165deg, #060b21 0%, #09102e 48%, #130b32 100%);
-  background-attachment: fixed;
 }
 
 /* ---------- BUTTONS (Chart Primary / Secondary / Neon / Success / Danger) ---------- */
@@ -2831,7 +2838,7 @@ body {
   place-items: center;
   flex-shrink: 0;
   cursor: pointer;
-  transition: all 0.16s var(--ease);
+  transition: transform 0.16s var(--ease), opacity 0.16s var(--ease), background-color 0.16s var(--ease), border-color 0.16s var(--ease), color 0.16s var(--ease), box-shadow 0.16s var(--ease);
   box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.25);
 }
 
@@ -3029,7 +3036,7 @@ input[type="range"]::-moz-range-thumb {
   font-size: 0.82rem;
   font-weight: 700;
   color: var(--text-2);
-  transition: all 0.18s var(--ease);
+  transition: transform 0.18s var(--ease), opacity 0.18s var(--ease), background-color 0.18s var(--ease), border-color 0.18s var(--ease), color 0.18s var(--ease), box-shadow 0.18s var(--ease);
 }
 
 .seg-btn.active {
@@ -3154,7 +3161,7 @@ input[type="range"]::-moz-range-thumb {
   display: inline-grid;
   place-items: center;
   font-size: 0.8rem;
-  transition: all 0.16s;
+  transition: transform 0.16s, opacity 0.16s, background-color 0.16s, border-color 0.16s, color 0.16s, box-shadow 0.16s;
 }
 
 .gallery-nav-btn:hover {
@@ -3305,7 +3312,6 @@ input[type="range"]::-moz-range-thumb {
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.45);
   transform: rotate(-22deg);
-  filter: blur(1px);
 }
 
 .msc-badge {
@@ -3481,7 +3487,7 @@ body.in-studio .page-view {
   color: var(--text);
   font-size: 0.9rem;
   flex-shrink: 0;
-  transition: all 0.16s;
+  transition: transform 0.16s, opacity 0.16s, background-color 0.16s, border-color 0.16s, color 0.16s, box-shadow 0.16s;
 }
 
 .st-icon-btn.sm {
@@ -3895,7 +3901,7 @@ body.in-studio .page-view {
   font-weight: 700;
   color: var(--text-2);
   white-space: nowrap;
-  transition: all 0.16s var(--ease);
+  transition: transform 0.16s var(--ease), opacity 0.16s var(--ease), background-color 0.16s var(--ease), border-color 0.16s var(--ease), color 0.16s var(--ease), box-shadow 0.16s var(--ease);
 }
 
 .st-tb-orb {
@@ -3908,7 +3914,7 @@ body.in-studio .page-view {
   background: radial-gradient(circle at 30% 24%, rgba(255, 255, 255, 0.25), rgba(37, 99, 235, 0.16) 65%, rgba(147, 51, 234, 0.2));
   border: 1px solid rgba(96, 165, 250, 0.34);
   color: var(--primary-2);
-  transition: all 0.18s var(--ease);
+  transition: transform 0.18s var(--ease), opacity 0.18s var(--ease), background-color 0.18s var(--ease), border-color 0.18s var(--ease), color 0.18s var(--ease), box-shadow 0.18s var(--ease);
 }
 
 .st-tb-btn:hover .st-tb-orb,
@@ -4236,6 +4242,170 @@ body,
     padding: 6px 11px !important;
     font-size: 0.72rem !important;
     gap: 5px !important;
+  }
+}
+
+/* =====================================================================
+   PERFORMANCE & 60FPS MOBILE SCROLL OPTIMIZATION LAYER
+   Eliminates Android scroll jank, stacked backdrop-filter fill-rate
+   bottlenecks, and offscreen layout/paint cost while keeping the exact
+   same Dark Pro & Light White Glass Bubble visual theme.
+   ===================================================================== */
+
+/* Instant touch response on all interactive controls (no 300ms/double-tap delay) */
+button, a, summary, label, input, select, .tool-card, .cat-card, .main-studio-card, .hero-chip, .preset-btn, .filter-chip, .seg-btn, .bnav-btn, .nav-item, .st-tb-btn {
+  touch-action: manipulation;
+}
+
+/* Promote sticky header, bottom nav, and studio chrome to isolated GPU layers */
+.app-header,
+.bottom-nav,
+.studio-topbar,
+.st-toolbar {
+  transform: translateZ(0);
+  contain: layout style;
+  backdrop-filter: blur(8px) !important;
+  -webkit-backdrop-filter: blur(8px) !important;
+}
+
+/* Rich opaque-enough frosted glass on scrolling cards WITHOUT expensive per-frame backdrop-filter */
+.panel,
+.cat-card,
+.tool-card,
+.main-studio-card,
+.home-hero-rich,
+.hero-chip,
+.back-btn,
+.input,
+.select,
+.textarea,
+.preset-btn,
+.filter-chip,
+.hero-pill,
+.cat-count,
+.st-zoom-bar {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+/* Compensate subtle surface richness so Dark & Light glass look identical without live blur */
+:root[data-theme="dark"] .panel,
+:root[data-theme="dark"] .cat-card,
+:root[data-theme="dark"] .tool-card,
+:root[data-theme="dark"] .main-studio-card,
+:root[data-theme="dark"] .home-hero-rich {
+  background-color: rgba(14, 21, 52, 0.88);
+}
+
+:root[data-theme="light"] .panel,
+:root[data-theme="light"] .cat-card,
+:root[data-theme="light"] .tool-card,
+:root[data-theme="light"] .main-studio-card,
+:root[data-theme="light"] .home-hero-rich {
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+:root[data-theme="dark"] .app-header,
+:root[data-theme="dark"] .bottom-nav,
+:root[data-theme="dark"] .studio-topbar,
+:root[data-theme="dark"] .st-toolbar {
+  background-color: rgba(9, 15, 42, 0.86);
+}
+
+:root[data-theme="light"] .app-header,
+:root[data-theme="light"] .bottom-nav,
+:root[data-theme="light"] .studio-topbar,
+:root[data-theme="light"] .st-toolbar {
+  background-color: rgba(248, 251, 255, 0.9);
+}
+
+/* Slightly reduce sidebar backdrop blur for smooth Android drawer slide */
+.sidebar {
+  backdrop-filter: blur(8px) !important;
+  -webkit-backdrop-filter: blur(8px) !important;
+  will-change: transform;
+}
+
+/* Smooth GPU-accelerated horizontal carousels (gallery & studio toolbar) */
+.gallery-scroll,
+.st-toolbar,
+.st-tl-scroll,
+.st-wf-scroll {
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
+}
+
+.gallery-card {
+  contain: layout style paint;
+}
+
+.gallery-card img {
+  content-visibility: auto;
+  will-change: auto;
+}
+
+/* Skip offscreen rendering/painting during vertical scrolling */
+.tool-grid,
+.cat-grid,
+.app-footer {
+  content-visibility: auto;
+  contain-intrinsic-size: 0 320px;
+}
+
+.section-block {
+  contain: layout style;
+}
+
+/* Lightweight route view animation (no forced reflow needed) */
+#appRoot {
+  contain: layout style;
+}
+
+/* Keep animations ultra-light on low-end mobile GPUs */
+@media (max-width: 768px) {
+  .app-header,
+  .bottom-nav,
+  .sidebar,
+  .studio-topbar,
+  .st-toolbar {
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+  :root[data-theme="dark"] .app-header,
+  :root[data-theme="dark"] .bottom-nav,
+  :root[data-theme="dark"] .sidebar,
+  :root[data-theme="dark"] .studio-topbar,
+  :root[data-theme="dark"] .st-toolbar {
+    background-color: rgba(8, 14, 38, 0.96) !important;
+  }
+  :root[data-theme="light"] .app-header,
+  :root[data-theme="light"] .bottom-nav,
+  :root[data-theme="light"] .sidebar,
+  :root[data-theme="light"] .studio-topbar,
+  :root[data-theme="light"] .st-toolbar {
+    background-color: rgba(248, 251, 255, 0.97) !important;
+  }
+  .panel,
+  .cat-card,
+  .tool-card,
+  .main-studio-card,
+  .home-hero-rich {
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+  }
+  :root[data-theme="light"] .panel,
+  :root[data-theme="light"] .cat-card,
+  :root[data-theme="light"] .tool-card,
+  :root[data-theme="light"] .main-studio-card,
+  :root[data-theme="light"] .home-hero-rich {
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.92);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }
 
@@ -5130,9 +5300,238 @@ const ToolMap = new Map(TOOLS.map(item => [item.id, item]));
 'use strict';
 
 const ImageEngine = {
+  _worker: null,
+  _workerFailed: false,
+  _workerSeq: 0,
+  _workerJobs: new Map(),
+
+  releaseCanvas(canvas) {
+    if (!canvas) return;
+    canvas.width = 0;
+    canvas.height = 0;
+  },
+
+  canUseWorker() {
+    return !this._workerFailed &&
+      typeof Worker !== 'undefined' &&
+      typeof OffscreenCanvas !== 'undefined' &&
+      typeof createImageBitmap !== 'undefined' &&
+      typeof OffscreenCanvas.prototype.convertToBlob === 'function';
+  },
+
+  _getWorker() {
+    if (!this.canUseWorker()) return null;
+    if (this._worker) return this._worker;
+    try {
+      const workerCode = `
+        'use strict';
+        const cancelled = new Set();
+        const extOf = m => m === 'image/png' ? 'png' : m === 'image/webp' ? 'webp' : 'jpg';
+        const free = c => { if (c) { c.width = 0; c.height = 0; } };
+
+        async function runTargetKB(msg) {
+          const { id, file, targetBytes, mime, allowResize, allowFormatSwitch } = msg;
+          const bmp = await createImageBitmap(file);
+          const origW = bmp.width, origH = bmp.height;
+          const origBytes = file.size;
+          const tryFormats = allowFormatSwitch
+            ? [mime || 'image/jpeg', 'image/webp', 'image/jpeg'].filter((v, i, a) => a.indexOf(v) === i)
+            : [mime === 'image/png' ? 'image/jpeg' : (mime || 'image/jpeg')];
+
+          let bestBlob = null, bestDims = { w: origW, h: origH }, bestFmt = tryFormats[0];
+          let canvas = null;
+          let lastProgAt = 0;
+          const emitProg = (pct, label, force) => {
+            const now = performance.now();
+            if (force || now - lastProgAt > 80) {
+              lastProgAt = now;
+              self.postMessage({ id, type: 'progress', pct, label });
+            }
+          };
+          const trackBest = (b, w, h, fmt) => {
+            if (!bestBlob ||
+                (b.size <= targetBytes && (bestBlob.size > targetBytes || b.size > bestBlob.size)) ||
+                (bestBlob.size > targetBytes && b.size < bestBlob.size)) {
+              bestBlob = b; bestDims = { w, h }; bestFmt = fmt;
+            }
+          };
+
+          try {
+            // Fast path: if original file already fits target and format matches, encode once at high quality
+            if (origBytes <= targetBytes && tryFormats[0] === (file.type || 'image/jpeg')) {
+              canvas = new OffscreenCanvas(origW, origH);
+              const ctx = canvas.getContext('2d');
+              if (tryFormats[0] === 'image/jpeg') { ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, origW, origH); }
+              ctx.drawImage(bmp, 0, 0, origW, origH);
+              const quick = await canvas.convertToBlob({ type: tryFormats[0], quality: 0.92 });
+              if (quick.size <= targetBytes) {
+                emitProg(100, 'Target achieved!', true);
+                return { blob: quick, width: origW, height: origH, mime: tryFormats[0], achieved: true, targetBytes, origBytes };
+              }
+              trackBest(quick, origW, origH, tryFormats[0]);
+            }
+
+            const totalFmts = tryFormats.length;
+            for (let fi = 0; fi < totalFmts; fi++) {
+              const fmt = tryFormats[fi];
+              let scale = 1.0;
+              let iterScale = 0;
+              while (iterScale < 12) {
+                if (cancelled.has(id)) return { cancelled: true };
+                iterScale++;
+                const w = Math.max(64, Math.round(origW * scale));
+                const h = Math.max(64, Math.round(origH * scale));
+                emitProg(((fi + Math.min(0.95, 1 - scale * 0.7)) / totalFmts) * 95,
+                  'Optimizing ' + Math.round(scale * 100) + '% (' + extOf(fmt).toUpperCase() + ')...');
+
+                if (!canvas) canvas = new OffscreenCanvas(w, h);
+                else { canvas.width = w; canvas.height = h; }
+                const ctx = canvas.getContext('2d');
+                ctx.imageSmoothingEnabled = true;
+                ctx.imageSmoothingQuality = 'high';
+                if (fmt === 'image/jpeg') { ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, w, h); }
+                ctx.drawImage(bmp, 0, 0, w, h);
+
+                // Early min-quality probe: skip entire binary search if q=0.05 still exceeds target!
+                const bMin = await canvas.convertToBlob({ type: fmt, quality: 0.05 });
+                trackBest(bMin, w, h, fmt);
+                if (cancelled.has(id)) return { cancelled: true };
+
+                if (bMin.size <= targetBytes) {
+                  // Try high quality once first (fast exit for easily compressed images)
+                  let localBest = bMin;
+                  const bHi = await canvas.convertToBlob({ type: fmt, quality: 0.92 });
+                  trackBest(bHi, w, h, fmt);
+                  if (cancelled.has(id)) return { cancelled: true };
+                  if (bHi.size <= targetBytes) {
+                    localBest = bHi;
+                  } else {
+                    // 7-step binary search (~0.007 precision, visually indistinguishable & faster)
+                    let lo = 0.05, hi = 0.92;
+                    for (let iter = 0; iter < 7; iter++) {
+                      if (cancelled.has(id)) return { cancelled: true };
+                      const mid = (lo + hi) * 0.5;
+                      const b = await canvas.convertToBlob({ type: fmt, quality: mid });
+                      trackBest(b, w, h, fmt);
+                      if (b.size <= targetBytes) { localBest = b; lo = mid; }
+                      else { hi = mid; }
+                      if (b.size <= targetBytes && b.size >= targetBytes * 0.94) break;
+                    }
+                  }
+                  emitProg(100, 'Target achieved!', true);
+                  return { blob: localBest, width: w, height: h, mime: fmt, achieved: true, targetBytes, origBytes };
+                }
+
+                if (!allowResize || scale <= 0.12) break;
+                // Smart scale jump using square-root area heuristic
+                const ratio = targetBytes / Math.max(1, bMin.size);
+                const jumped = ratio < 0.7 ? scale * Math.sqrt(ratio) * 1.18 : scale * 0.85;
+                const nextScale = Math.max(0.12, Math.min(scale * 0.86, jumped));
+                if (w === 64 && h === 64) break;
+                scale = nextScale;
+              }
+            }
+            emitProg(100, 'Finished best possible compression', true);
+            return {
+              blob: bestBlob, width: bestDims.w, height: bestDims.h, mime: bestFmt,
+              achieved: bestBlob ? bestBlob.size <= targetBytes : false, targetBytes, origBytes
+            };
+          } finally {
+            bmp.close();
+            free(canvas);
+          }
+        }
+
+        async function runQuality(msg) {
+          const { id, file, mime, quality } = msg;
+          const bmp = await createImageBitmap(file);
+          let canvas = null;
+          try {
+            if (cancelled.has(id)) return { cancelled: true };
+            canvas = new OffscreenCanvas(bmp.width, bmp.height);
+            const ctx = canvas.getContext('2d');
+            if (mime === 'image/jpeg') { ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, bmp.width, bmp.height); }
+            ctx.drawImage(bmp, 0, 0);
+            const blob = await canvas.convertToBlob({ type: mime, quality });
+            return { blob, width: bmp.width, height: bmp.height, mime };
+          } finally {
+            bmp.close();
+            free(canvas);
+          }
+        }
+
+        self.onmessage = async e => {
+          const msg = e.data || {};
+          if (msg.type === 'cancel') { cancelled.add(msg.id); return; }
+          try {
+            const res = msg.type === 'targetKB' ? await runTargetKB(msg) : await runQuality(msg);
+            cancelled.delete(msg.id);
+            self.postMessage({ id: msg.id, type: 'done', res });
+          } catch (err) {
+            cancelled.delete(msg.id);
+            self.postMessage({ id: msg.id, type: 'error', message: err && err.message || 'Worker encode failed' });
+          }
+        };
+      `;
+      const blobUrl = URL.createObjectURL(new Blob([workerCode], { type: 'application/javascript' }));
+      const w = new Worker(blobUrl);
+      setTimeout(() => URL.revokeObjectURL(blobUrl), 2000);
+      w.onmessage = e => {
+        const d = e.data || {};
+        const job = this._workerJobs.get(d.id);
+        if (!job) return;
+        if (d.type === 'progress') {
+          if (job.onProgress) job.onProgress(d.pct, d.label);
+        } else if (d.type === 'done') {
+          clearInterval(job.pollTimer);
+          this._workerJobs.delete(d.id);
+          job.resolve(d.res);
+        } else if (d.type === 'error') {
+          clearInterval(job.pollTimer);
+          this._workerJobs.delete(d.id);
+          job.reject(new Error(d.message));
+        }
+      };
+      w.onerror = () => {
+        this._workerFailed = true;
+        for (const [, job] of this._workerJobs) {
+          clearInterval(job.pollTimer);
+          job.reject(new Error('Worker unavailable'));
+        }
+        this._workerJobs.clear();
+        try { w.terminate(); } catch {}
+        this._worker = null;
+      };
+      this._worker = w;
+      return w;
+    } catch {
+      this._workerFailed = true;
+      return null;
+    }
+  },
+
+  _runInWorker(payload, opts = {}) {
+    const w = this._getWorker();
+    if (!w) return Promise.reject(new Error('No worker'));
+    const id = ++this._workerSeq;
+    const shouldCancel = opts.shouldCancel || (() => false);
+    return new Promise((resolve, reject) => {
+      let sentCancel = false;
+      const pollTimer = setInterval(() => {
+        if (!sentCancel && shouldCancel()) {
+          sentCancel = true;
+          try { w.postMessage({ type: 'cancel', id }); } catch {}
+        }
+      }, 60);
+      this._workerJobs.set(id, { resolve, reject, onProgress: opts.onProgress, pollTimer });
+      w.postMessage({ id, ...payload });
+    });
+  },
+
   loadImage(fileOrUrl) {
     return new Promise((resolve, reject) => {
       const img = new Image();
+      img.decoding = 'async';
       const isFile = fileOrUrl instanceof Blob;
       const src = isFile ? URL.createObjectURL(fileOrUrl) : fileOrUrl;
       img.onload = () => {
@@ -5146,14 +5545,57 @@ const ImageEngine = {
       img.src = src;
     });
   },
+
+  // Fast metadata + lightweight 240px thumbnail (prevents holding 50x 48MB RGBA bitmaps in Android RAM!)
+  async getImageMeta(file, maxThumb = 240) {
+    let w = 0, h = 0, thumbBlob = null, canvas = null;
+    try {
+      if (typeof createImageBitmap === 'function') {
+        const bmp = await createImageBitmap(file);
+        try {
+          w = bmp.width; h = bmp.height;
+          if (!w || !h) throw new Error('Invalid image dimensions.');
+          const scale = Math.min(1, maxThumb / Math.max(w, h));
+          const tw = Math.max(1, Math.round(w * scale));
+          const th = Math.max(1, Math.round(h * scale));
+          canvas = document.createElement('canvas');
+          canvas.width = tw; canvas.height = th;
+          const ctx = canvas.getContext('2d');
+          ctx.drawImage(bmp, 0, 0, tw, th);
+          thumbBlob = await this.canvasToBlob(canvas, 'image/jpeg', 0.78);
+        } finally {
+          bmp.close();
+          this.releaseCanvas(canvas);
+        }
+      } else {
+        const img = await this.loadImage(file);
+        w = img.naturalWidth; h = img.naturalHeight;
+        if (!w || !h) throw new Error('Invalid image dimensions.');
+        const scale = Math.min(1, maxThumb / Math.max(w, h));
+        const tw = Math.max(1, Math.round(w * scale));
+        const th = Math.max(1, Math.round(h * scale));
+        canvas = document.createElement('canvas');
+        canvas.width = tw; canvas.height = th;
+        const ctx = canvas.getContext('2d');
+        ctx.drawImage(img, 0, 0, tw, th);
+        thumbBlob = await this.canvasToBlob(canvas, 'image/jpeg', 0.78);
+        this.releaseCanvas(canvas);
+      }
+    } catch (err) {
+      this.releaseCanvas(canvas);
+      throw err;
+    }
+    return { w, h, thumbUrl: Utils.trackUrl(thumbBlob) };
+  },
+
   canvasToBlob(canvas, mime, quality) {
     return new Promise((resolve, reject) => {
       canvas.toBlob(b => b ? resolve(b) : reject(new Error('Browser failed to encode image.')), mime, quality);
     });
   },
   async render(img, opts = {}) {
-    const w = Math.max(1, Math.round(opts.width || img.naturalWidth));
-    const h = Math.max(1, Math.round(opts.height || img.naturalHeight));
+    const w = Math.max(1, Math.round(opts.width || img.naturalWidth || img.width));
+    const h = Math.max(1, Math.round(opts.height || img.naturalHeight || img.height));
     const canvas = document.createElement('canvas');
     canvas.width = w;
     canvas.height = h;
@@ -5171,74 +5613,138 @@ const ImageEngine = {
     if (mime === 'image/webp') return 'webp';
     return 'jpg';
   },
-  // Real binary-search Target KB compressor with dimension downscale fallback
+
+  // Non-blocking worker-backed Quality % compression from File
+  async compressFileQuality(file, mime, quality, opts = {}) {
+    if (this.canUseWorker()) {
+      try {
+        return await this._runInWorker({ type: 'quality', file, mime, quality }, opts);
+      } catch { /* fall through to main thread */ }
+    }
+    const img = await this.loadImage(file);
+    let canvas = null;
+    try {
+      canvas = await this.render(img, { fillBg: mime === 'image/jpeg' ? '#ffffff' : null });
+      const blob = await this.canvasToBlob(canvas, mime, quality);
+      return { blob, width: img.naturalWidth, height: img.naturalHeight, mime };
+    } finally {
+      this.releaseCanvas(canvas);
+    }
+  },
+
+  // Non-blocking worker-backed Target KB compression directly from File
+  async compressFileToTargetKB(file, targetKB, opts = {}) {
+    const targetBytes = Math.max(1024, Math.round(targetKB * 1024));
+    if (this.canUseWorker()) {
+      try {
+        return await this._runInWorker({
+          type: 'targetKB', file, targetBytes,
+          mime: opts.mime || 'image/jpeg',
+          allowResize: opts.allowResize !== false,
+          allowFormatSwitch: Boolean(opts.allowFormatSwitch)
+        }, opts);
+      } catch { /* fall through to main thread */ }
+    }
+    const img = await this.loadImage(file);
+    return await this.compressToTargetKB(img, file.size, targetKB, opts);
+  },
+
+  // Real binary-search Target KB compressor with early min-quality skip, smart scale jump, cooperative cancel & cleanup
   async compressToTargetKB(img, origBytes, targetKB, opts = {}) {
     const targetBytes = Math.max(1024, Math.round(targetKB * 1024));
     const tryFormats = opts.allowFormatSwitch
       ? [opts.mime || 'image/jpeg', 'image/webp', 'image/jpeg'].filter((v, i, a) => a.indexOf(v) === i)
       : [opts.mime === 'image/png' ? 'image/jpeg' : (opts.mime || 'image/jpeg')];
     const progress = opts.onProgress || (() => {});
+    const shouldCancel = opts.shouldCancel || (() => false);
+    const origW = img.naturalWidth || img.width;
+    const origH = img.naturalHeight || img.height;
 
     let bestBlob = null;
-    let bestDims = { w: img.naturalWidth, h: img.naturalHeight };
+    let bestDims = { w: origW, h: origH };
     let bestFmt = tryFormats[0];
+    let canvas = null;
+    let lastProgAt = 0;
+    const emitProg = (pct, label, force) => {
+      const now = performance.now();
+      if (force || now - lastProgAt > 80) { lastProgAt = now; progress(pct, label); }
+    };
+    const trackBest = (b, w, h, fmt) => {
+      if (!bestBlob ||
+          (b.size <= targetBytes && (bestBlob.size > targetBytes || b.size > bestBlob.size)) ||
+          (bestBlob.size > targetBytes && b.size < bestBlob.size)) {
+        bestBlob = b; bestDims = { w, h }; bestFmt = fmt;
+      }
+    };
 
-    const scales = opts.allowResize !== false
-      ? [1, 0.9, 0.8, 0.7, 0.6, 0.5, 0.4, 0.32, 0.25, 0.18, 0.12]
-      : [1];
+    try {
+      for (let fi = 0; fi < tryFormats.length; fi++) {
+        const fmt = tryFormats[fi];
+        let scale = 1.0;
+        let iterScale = 0;
+        while (iterScale < 12) {
+          if (shouldCancel()) return { cancelled: true };
+          iterScale++;
+          const w = Math.max(64, Math.round(origW * scale));
+          const h = Math.max(64, Math.round(origH * scale));
+          emitProg(((fi + Math.min(0.95, 1 - scale * 0.7)) / tryFormats.length) * 95,
+            `Optimizing ${Math.round(scale * 100)}% (${this.extForMime(fmt).toUpperCase()})...`);
 
-    const totalSteps = tryFormats.length * scales.length;
-    let step = 0;
+          if (!canvas) canvas = document.createElement('canvas');
+          canvas.width = w; canvas.height = h;
+          const ctx = canvas.getContext('2d');
+          ctx.imageSmoothingEnabled = true;
+          ctx.imageSmoothingQuality = 'high';
+          if (fmt === 'image/jpeg') { ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, w, h); }
+          ctx.drawImage(img, 0, 0, w, h);
 
-    for (const fmt of tryFormats) {
-      for (const scale of scales) {
-        step++;
-        progress((step / totalSteps) * 95, `Optimizing ${Math.round(scale * 100)}% (${this.extForMime(fmt).toUpperCase()})...`);
-        const w = Math.max(64, Math.round(img.naturalWidth * scale));
-        const h = Math.max(64, Math.round(img.naturalHeight * scale));
-        const canvas = document.createElement('canvas');
-        canvas.width = w;
-        canvas.height = h;
-        const ctx = canvas.getContext('2d');
-        if (fmt === 'image/jpeg') {
-          ctx.fillStyle = '#ffffff';
-          ctx.fillRect(0, 0, w, h);
-        }
-        ctx.drawImage(img, 0, 0, w, h);
+          // Early min-quality probe: skip binary search when q=0.05 still exceeds target
+          const bMin = await this.canvasToBlob(canvas, fmt, 0.05);
+          trackBest(bMin, w, h, fmt);
+          if (shouldCancel()) return { cancelled: true };
 
-        // Binary search quality [0.05, 0.96]
-        let lo = 0.05, hi = 0.96;
-        let localBest = null;
-        for (let iter = 0; iter < 9; iter++) {
-          const mid = (lo + hi) / 2;
-          const b = await this.canvasToBlob(canvas, fmt, mid);
-          if (b.size <= targetBytes) {
-            localBest = b;
-            lo = mid;
-          } else {
-            hi = mid;
+          if (bMin.size <= targetBytes) {
+            let localBest = bMin;
+            const bHi = await this.canvasToBlob(canvas, fmt, 0.92);
+            trackBest(bHi, w, h, fmt);
+            if (shouldCancel()) return { cancelled: true };
+            if (bHi.size <= targetBytes) {
+              localBest = bHi;
+            } else {
+              let lo = 0.05, hi = 0.92;
+              for (let iter = 0; iter < 7; iter++) {
+                if (shouldCancel()) return { cancelled: true };
+                const mid = (lo + hi) * 0.5;
+                const b = await this.canvasToBlob(canvas, fmt, mid);
+                trackBest(b, w, h, fmt);
+                if (b.size <= targetBytes) { localBest = b; lo = mid; }
+                else { hi = mid; }
+                if (b.size <= targetBytes && b.size >= targetBytes * 0.94) break;
+              }
+            }
+            emitProg(100, 'Target achieved!', true);
+            return { blob: localBest, width: w, height: h, mime: fmt, achieved: true, targetBytes, origBytes };
           }
-          if (!bestBlob || (b.size <= targetBytes && (bestBlob.size > targetBytes || b.size > bestBlob.size)) || (bestBlob.size > targetBytes && b.size < bestBlob.size)) {
-            bestBlob = b;
-            bestDims = { w, h };
-            bestFmt = fmt;
-          }
-        }
-        if (localBest) {
-          progress(100, 'Target achieved!');
-          return {
-            blob: localBest, width: w, height: h, mime: fmt,
-            achieved: true, targetBytes, origBytes
-          };
+
+          if (opts.allowResize === false || scale <= 0.12) break;
+          const ratio = targetBytes / Math.max(1, bMin.size);
+          const jumped = ratio < 0.7 ? scale * Math.sqrt(ratio) * 1.18 : scale * 0.85;
+          const nextScale = Math.max(0.12, Math.min(scale * 0.86, jumped));
+          if (w === 64 && h === 64) break;
+          scale = nextScale;
+          // Yield to UI thread so scroll & Cancel stay responsive
+          await new Promise(r => setTimeout(r, 0));
         }
       }
+      emitProg(100, 'Finished best possible compression', true);
+      return {
+        blob: bestBlob, width: bestDims.w, height: bestDims.h, mime: bestFmt,
+        achieved: bestBlob ? bestBlob.size <= targetBytes : false,
+        targetBytes, origBytes
+      };
+    } finally {
+      this.releaseCanvas(canvas);
     }
-    progress(100, 'Finished best possible compression');
-    return {
-      blob: bestBlob, width: bestDims.w, height: bestDims.h, mime: bestFmt,
-      achieved: bestBlob ? bestBlob.size <= targetBytes : false,
-      targetBytes, origBytes
-    };
   },
   sharpenImageData(ctx, w, h, amount = 0.5) {
     const src = ctx.getImageData(0, 0, w, h);
@@ -5270,6 +5776,7 @@ const ImageEngine = {
 
 const AudioEngine = {
   ctx: null,
+  _wfCache: new WeakMap(),
   getCtx() {
     if (!this.ctx || this.ctx.state === 'closed') {
       const AC = window.AudioContext || window.webkitAudioContext;
@@ -5288,53 +5795,70 @@ const AudioEngine = {
     const rect = canvas.getBoundingClientRect();
     const w = Math.max(200, Math.round(rect.width || canvas.clientWidth || 600));
     const h = Math.round(rect.height || 110);
-    canvas.width = w * dpr;
-    canvas.height = h * dpr;
+    const targetW = w * dpr, targetH = h * dpr;
+    if (canvas.width !== targetW || canvas.height !== targetH) {
+      canvas.width = targetW;
+      canvas.height = targetH;
+    }
     const ctx = canvas.getContext('2d');
-    ctx.scale(dpr, dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, w, h);
 
     if (!buffer) return;
-    const data = buffer.getChannelData(0);
-    const step = Math.ceil(data.length / w);
-    const amp = h / 2 - 6;
-
     const isDark = document.documentElement.getAttribute('data-theme') !== 'light';
-    const baseColor = isDark ? 'rgba(96, 165, 250, 0.35)' : 'rgba(37, 99, 235, 0.28)';
-    const selColor = isDark ? '#60a5fa' : '#2563eb';
-    const startX = opts.start != null ? (opts.start / buffer.duration) * w : 0;
-    const endX = opts.end != null ? (opts.end / buffer.duration) * w : w;
+    const key = `${w}|${h}|${dpr}|${isDark}|${opts.start ?? ''}|${opts.end ?? ''}|${opts.fadeIn ?? 0}|${opts.fadeOut ?? 0}|${Boolean(opts.invertSel)}`;
+    let entry = this._wfCache.get(canvas);
+    if (!entry || entry.buffer !== buffer || entry.key !== key) {
+      const off = entry?.off || document.createElement('canvas');
+      off.width = targetW; off.height = targetH;
+      const octx = off.getContext('2d');
+      octx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      octx.clearRect(0, 0, w, h);
 
-    if (opts.start != null && opts.end != null) {
-      ctx.fillStyle = opts.invertSel ? 'rgba(239,68,68,0.16)' : 'rgba(59,130,246,0.14)';
-      ctx.fillRect(startX, 0, Math.max(2, endX - startX), h);
-    }
+      const data = buffer.getChannelData(0);
+      const step = Math.ceil(data.length / w);
+      const amp = h / 2 - 6;
+      const baseColor = isDark ? 'rgba(96, 165, 250, 0.35)' : 'rgba(37, 99, 235, 0.28)';
+      const selColor = isDark ? '#60a5fa' : '#2563eb';
+      const startX = opts.start != null ? (opts.start / buffer.duration) * w : 0;
+      const endX = opts.end != null ? (opts.end / buffer.duration) * w : w;
 
-    for (let i = 0; i < w; i += 2) {
-      let min = 1, max = -1;
-      const offset = i * step;
-      for (let j = 0; j < step && offset + j < data.length; j += Math.max(1, Math.floor(step / 32))) {
-        const s = data[offset + j];
-        if (s < min) min = s;
-        if (s > max) max = s;
+      if (opts.start != null && opts.end != null) {
+        octx.fillStyle = opts.invertSel ? 'rgba(239,68,68,0.16)' : 'rgba(59,130,246,0.14)';
+        octx.fillRect(startX, 0, Math.max(2, endX - startX), h);
       }
-      const inRange = i >= startX && i <= endX;
-      ctx.fillStyle = opts.invertSel ? (inRange ? '#ef4444' : selColor) : (inRange ? selColor : baseColor);
-      const y = (1 + min) * amp + 6;
-      const bh = Math.max(2, (max - min) * amp);
-      ctx.fillRect(i, y, 1.6, bh);
+
+      const stride = Math.max(1, Math.floor(step / 32));
+      for (let i = 0; i < w; i += 2) {
+        let min = 1, max = -1;
+        const offset = i * step;
+        for (let j = 0; j < step && offset + j < data.length; j += stride) {
+          const s = data[offset + j];
+          if (s < min) min = s;
+          if (s > max) max = s;
+        }
+        const inRange = i >= startX && i <= endX;
+        octx.fillStyle = opts.invertSel ? (inRange ? '#ef4444' : selColor) : (inRange ? selColor : baseColor);
+        const y = (1 + min) * amp + 6;
+        const bh = Math.max(2, (max - min) * amp);
+        octx.fillRect(i, y, 1.6, bh);
+      }
+
+      if (opts.fadeIn > 0) {
+        const fx = Math.min(w, (opts.fadeIn / buffer.duration) * w);
+        octx.strokeStyle = '#10b981'; octx.lineWidth = 2;
+        octx.beginPath(); octx.moveTo(0, h - 4); octx.lineTo(fx, 8); octx.stroke();
+      }
+      if (opts.fadeOut > 0) {
+        const fx = Math.max(0, w - (opts.fadeOut / buffer.duration) * w);
+        octx.strokeStyle = '#f59e0b'; octx.lineWidth = 2;
+        octx.beginPath(); octx.moveTo(fx, 8); octx.lineTo(w, h - 4); octx.stroke();
+      }
+      entry = { buffer, key, off };
+      this._wfCache.set(canvas, entry);
     }
 
-    if (opts.fadeIn > 0) {
-      const fx = Math.min(w, (opts.fadeIn / buffer.duration) * w);
-      ctx.strokeStyle = '#10b981'; ctx.lineWidth = 2;
-      ctx.beginPath(); ctx.moveTo(0, h - 4); ctx.lineTo(fx, 8); ctx.stroke();
-    }
-    if (opts.fadeOut > 0) {
-      const fx = Math.max(0, w - (opts.fadeOut / buffer.duration) * w);
-      ctx.strokeStyle = '#f59e0b'; ctx.lineWidth = 2;
-      ctx.beginPath(); ctx.moveTo(fx, 8); ctx.lineTo(w, h - 4); ctx.stroke();
-    }
+    ctx.drawImage(entry.off, 0, 0, w, h);
     if (opts.playhead != null && buffer.duration > 0) {
       const px = (opts.playhead / buffer.duration) * w;
       ctx.strokeStyle = '#38bdf8'; ctx.lineWidth = 2;
@@ -5953,7 +6477,11 @@ ToolModules['img-compress'] = tool => {
     class: 'btn btn-danger btn-sm', type: 'button',
     style: { display: 'none', marginTop: '8px' },
     html: '<i class="fa-solid fa-xmark"></i> Cancel Processing',
-    onclick: () => { cancelFlag = true; }
+    onclick: () => {
+      cancelFlag = true;
+      cancelBtn.disabled = true;
+      cancelBtn.innerHTML = '<span class="spinner"></span> Cancelling...';
+    }
   });
   const summaryEl = Utils.el('div');
   const metrics = Utils.el('div', { class: 'metrics-grid' });
@@ -6041,6 +6569,7 @@ ToolModules['img-compress'] = tool => {
     galleryCountLbl.textContent = `${items.length} ${items.length === 1 ? 'Image' : 'Images'}`;
     scrollControls.style.display = items.length > 1 ? 'flex' : 'none';
 
+    const frag = document.createDocumentFragment();
     items.forEach(it => {
       const rmBtn = Utils.el('button', {
         class: 'gallery-remove', type: 'button',
@@ -6056,8 +6585,8 @@ ToolModules['img-compress'] = tool => {
           showReadyStatus();
         }
       });
-      galleryScroll.append(Utils.el('div', { class: 'gallery-card' }, [
-        Utils.el('img', { src: it.url, alt: it.file.name, loading: 'lazy' }),
+      frag.append(Utils.el('div', { class: 'gallery-card' }, [
+        Utils.el('img', { src: it.url, alt: it.file.name, loading: 'lazy', decoding: 'async' }),
         rmBtn,
         Utils.el('div', { class: 'gc-name', title: it.file.name, text: it.file.name }),
         Utils.el('div', { class: 'gc-meta' }, [
@@ -6066,6 +6595,7 @@ ToolModules['img-compress'] = tool => {
         ])
       ]));
     });
+    galleryScroll.append(frag);
   };
 
   const showReadyStatus = () => {
@@ -6088,17 +6618,26 @@ ToolModules['img-compress'] = tool => {
   const addFiles = async fileList => {
     if (isCompressing) return;
     let added = 0;
-    for (const f of fileList) {
-      if (!f || !f.size) continue;
+    const list = Array.from(fileList || []).filter(f => f && f.size);
+    if (!list.length) return;
+    const showLoadProg = list.length > 3;
+    if (showLoadProg) prog.set(0, `Loading thumbnails 0 / ${list.length}...`);
+    for (let idx = 0; idx < list.length; idx++) {
+      const f = list[idx];
       try {
-        const img = await ImageEngine.loadImage(f);
-        const url = Utils.trackUrl(f);
-        items.push({ id: `${Date.now()}_${Math.random().toString(36).slice(2, 7)}`, file: f, img, w: img.naturalWidth, h: img.naturalHeight, url });
+        // Generate lightweight 240px thumbnail and release full-res bitmap immediately
+        const meta = await ImageEngine.getImageMeta(f, 240);
+        items.push({ id: `${Date.now()}_${Math.random().toString(36).slice(2, 7)}`, file: f, w: meta.w, h: meta.h, url: meta.thumbUrl });
         added++;
+        if (showLoadProg && (idx % 2 === 1 || idx === list.length - 1)) {
+          prog.set(((idx + 1) / list.length) * 100, `Loading thumbnails ${idx + 1} / ${list.length}...`);
+          await new Promise(r => setTimeout(r, 0));
+        }
       } catch (e) {
         Notify.show('error', `Invalid Image: ${f.name}`, e.message);
       }
     }
+    if (showLoadProg) prog.hide();
     if (!items.length) return;
     if (added > 0) clearResults();
     uploadPanel.style.display = 'none';
@@ -6134,6 +6673,8 @@ ToolModules['img-compress'] = tool => {
     resetBtn.disabled = true;
     dlAllBtn.disabled = true;
     dlAllBtn.style.display = 'none';
+    cancelBtn.disabled = false;
+    cancelBtn.innerHTML = '<i class="fa-solid fa-xmark"></i> Cancel Processing';
     cancelBtn.style.display = 'inline-flex';
     compressBtn.innerHTML = '<span class="spinner"></span> COMPRESSING...';
     statusEl.innerHTML = '';
@@ -6151,21 +6692,30 @@ ToolModules['img-compress'] = tool => {
       if (cancelFlag) break;
       const it = items[i];
       const rem = totalCount - i;
-      prog.set((i / totalCount) * 100, `Processing ${i + 1} / ${totalCount} (${rem} remaining): ${it.file.name}`);
+      const basePct = (i / totalCount) * 100;
+      const spanPct = 100 / totalCount;
+      prog.set(basePct, `Processing ${i + 1} / ${totalCount} (${rem} remaining): ${it.file.name}`);
       try {
         let blob, outMime = mime;
         if (mode === 'target') {
-          const res = await ImageEngine.compressToTargetKB(it.img, it.file.size, targetKB, {
+          const res = await ImageEngine.compressFileToTargetKB(it.file, targetKB, {
             mime,
             allowResize: allowResize.checked,
-            allowFormatSwitch: allowFmtSwitch.checked
+            allowFormatSwitch: allowFmtSwitch.checked,
+            shouldCancel: () => cancelFlag,
+            onProgress: (p, txt) => {
+              if (!cancelFlag) prog.set(basePct + (p / 100) * spanPct, `(${i + 1}/${totalCount}) ${it.file.name} — ${txt}`);
+            }
           });
+          if (res.cancelled || cancelFlag) break;
           if (!res.blob) throw new Error('Encoder returned empty output');
           blob = res.blob;
           outMime = res.mime;
         } else {
-          const canvas = await ImageEngine.render(it.img, { fillBg: mime === 'image/jpeg' ? '#ffffff' : null });
-          blob = await ImageEngine.canvasToBlob(canvas, mime, q);
+          const res = await ImageEngine.compressFileQuality(it.file, mime, q, { shouldCancel: () => cancelFlag });
+          if (res.cancelled || cancelFlag) break;
+          blob = res.blob;
+          outMime = res.mime;
         }
         const ext = ImageEngine.extForMime(outMime);
         const zipName = uniqueZipName(usedNames, it.file.name, ext);
@@ -6173,9 +6723,10 @@ ToolModules['img-compress'] = tool => {
         totalOrig += it.file.size;
         totalOut += blob.size;
       } catch (e) {
+        if (cancelFlag) break;
         failedItems.push({ name: it.file.name, reason: e.message || 'Compression failed' });
       }
-      // Yield to UI thread so browser never hangs on 20–50+ images
+      // Yield briefly to keep UI, scroll, and Cancel instant
       await new Promise(r => setTimeout(r, 0));
     }
 
@@ -6420,12 +6971,13 @@ ToolModules['img-target-kb'] = tool => {
     statusBox.innerHTML = '';
 
     try {
-      const res = await ImageEngine.compressToTargetKB(img, file.size, targetKB, {
+      const res = await ImageEngine.compressFileToTargetKB(file, targetKB, {
         mime: fmtSel.select.value,
         allowResize: allowResize.checked,
         allowFormatSwitch: allowFmtSwitch.checked,
         onProgress: (p, txt) => prog.set(p, txt)
       });
+      if (res.cancelled) return;
       if (!res.blob) throw new Error('Could not generate compressed image.');
       lastBlob = res.blob; lastMime = res.mime;
       clearUrls();
@@ -8678,18 +9230,25 @@ ToolModules['pdf-compress'] = tool => {
         const out = await PDFDocument.create();
         const q = Number(qual.input.value) / 100;
         const sc = Number(dpi.input.value);
-        for (let p = 1; p <= src.numPages; p++) {
-          prog.set((p / src.numPages) * 90, `Compressing page ${p} / ${src.numPages}...`);
-          const page = await src.getPage(p);
-          const vp = page.getViewport({ scale: sc });
-          const canvas = document.createElement('canvas'); canvas.width = vp.width; canvas.height = vp.height;
-          await page.render({ canvasContext: canvas.getContext('2d'), viewport: vp }).promise;
-          const jblob = await ImageEngine.canvasToBlob(canvas, 'image/jpeg', q);
-          const jbytes = new Uint8Array(await jblob.arrayBuffer());
-          const img = await out.embedJpg(jbytes);
-          const origVp = page.getViewport({ scale: 1 });
-          const np = out.addPage([origVp.width, origVp.height]);
-          np.drawImage(img, { x: 0, y: 0, width: origVp.width, height: origVp.height });
+        const canvas = document.createElement('canvas');
+        try {
+          for (let p = 1; p <= src.numPages; p++) {
+            prog.set((p / src.numPages) * 90, `Compressing page ${p} / ${src.numPages}...`);
+            const page = await src.getPage(p);
+            const vp = page.getViewport({ scale: sc });
+            canvas.width = vp.width; canvas.height = vp.height;
+            await page.render({ canvasContext: canvas.getContext('2d'), viewport: vp }).promise;
+            const jblob = await ImageEngine.canvasToBlob(canvas, 'image/jpeg', q);
+            const jbytes = new Uint8Array(await jblob.arrayBuffer());
+            const img = await out.embedJpg(jbytes);
+            const origVp = page.getViewport({ scale: 1 });
+            const np = out.addPage([origVp.width, origVp.height]);
+            np.drawImage(img, { x: 0, y: 0, width: origVp.width, height: origVp.height });
+            page.cleanup?.();
+            await new Promise(r => setTimeout(r, 0));
+          }
+        } finally {
+          ImageEngine.releaseCanvas(canvas);
         }
         blob = new Blob([await out.save({ useObjectStreams: true })], { type: 'application/pdf' });
       }
@@ -8749,21 +9308,28 @@ ToolModules['pdf-to-img'] = tool => {
     try {
       const pdfjsLib = await Loader.pdfJs();
       const doc = await pdfjsLib.getDocument({ data: bytes.slice(0) }).promise;
-      for (let p = 1; p <= doc.numPages; p++) {
-        prog.set((p / doc.numPages) * 95, `Rendering page ${p} / ${doc.numPages}...`);
-        const page = await doc.getPage(p);
-        const vp = page.getViewport({ scale: Number(scale.input.value) });
-        const canvas = document.createElement('canvas'); canvas.width = vp.width; canvas.height = vp.height;
-        await page.render({ canvasContext: canvas.getContext('2d'), viewport: vp }).promise;
-        const blob = await ImageEngine.canvasToBlob(canvas, mime, 0.92);
-        const name = `${Utils.baseName(file.name)}_page_${p}.${ext}`;
-        const u = Utils.trackUrl(blob); urls.push(u);
-        rendered.push({ blob, name });
-        grid.append(Utils.el('div', { class: 'pdf-thumb' }, [
-          Utils.el('img', { src: u, alt: `Page ${p}` }),
-          Utils.el('div', { class: 'pt-label', text: `Page ${p}` }),
-          Utils.el('button', { class: 'btn btn-primary btn-sm btn-block', type: 'button', style: { marginTop: '6px' }, html: '<i class="fa-solid fa-download"></i> Save', onclick: () => Utils.downloadBlob(blob, name) })
-        ]));
+      const canvas = document.createElement('canvas');
+      try {
+        for (let p = 1; p <= doc.numPages; p++) {
+          prog.set((p / doc.numPages) * 95, `Rendering page ${p} / ${doc.numPages}...`);
+          const page = await doc.getPage(p);
+          const vp = page.getViewport({ scale: Number(scale.input.value) });
+          canvas.width = vp.width; canvas.height = vp.height;
+          await page.render({ canvasContext: canvas.getContext('2d'), viewport: vp }).promise;
+          const blob = await ImageEngine.canvasToBlob(canvas, mime, 0.92);
+          const name = `${Utils.baseName(file.name)}_page_${p}.${ext}`;
+          const u = Utils.trackUrl(blob); urls.push(u);
+          rendered.push({ blob, name });
+          grid.append(Utils.el('div', { class: 'pdf-thumb' }, [
+            Utils.el('img', { src: u, alt: `Page ${p}`, loading: 'lazy', decoding: 'async' }),
+            Utils.el('div', { class: 'pt-label', text: `Page ${p}` }),
+            Utils.el('button', { class: 'btn btn-primary btn-sm btn-block', type: 'button', style: { marginTop: '6px' }, html: '<i class="fa-solid fa-download"></i> Save', onclick: () => Utils.downloadBlob(blob, name) })
+          ]));
+          page.cleanup?.();
+          await new Promise(r => setTimeout(r, 0));
+        }
+      } finally {
+        ImageEngine.releaseCanvas(canvas);
       }
       prog.set(100, `Rendered ${rendered.length} page(s)`);
       zipBtn.style.display = rendered.length > 1 ? 'inline-flex' : 'none';
@@ -9945,7 +10511,7 @@ function buildPicsartImageEditor(tool, initialTab = 'adjust') {
     let tw = st.resizeW > 0 ? st.resizeW : cw;
     let th = st.resizeH > 0 ? st.resizeH : ch;
     if (!forExport) {
-      const maxPrev = 1280;
+      const maxPrev = window.innerWidth <= 768 ? 960 : 1280;
       const sc = Math.min(1, maxPrev / Math.max(tw, th));
       tw = Math.max(1, Math.round(tw * sc));
       th = Math.max(1, Math.round(th * sc));
@@ -9975,6 +10541,7 @@ function buildPicsartImageEditor(tool, initialTab = 'adjust') {
       }
       sctx.clearRect(0, 0, tw, th);
       sctx.drawImage(bCan, 0, 0);
+      ImageEngine.releaseCanvas(bCan);
     }
 
     // Pixelate effect
@@ -9988,6 +10555,7 @@ function buildPicsartImageEditor(tool, initialTab = 'adjust') {
       sctx.clearRect(0, 0, tw, th);
       sctx.drawImage(pCan, 0, 0, pw, ph, 0, 0, tw, th);
       sctx.imageSmoothingEnabled = true;
+      ImageEngine.releaseCanvas(pCan);
     }
 
     // Real sharpen convolution
@@ -10471,8 +11039,9 @@ function buildPicsartImageEditor(tool, initialTab = 'adjust') {
       Utils.el('div', { class: 'btn-row', style: { justifyContent: 'flex-end', marginTop: '14px' } }, [
         Utils.el('button', { class: 'btn btn-secondary btn-sm', type: 'button', text: 'Cancel', onclick: () => { dlg.close(); dlg.remove(); } }),
         Utils.el('button', { class: 'btn btn-success btn-sm', type: 'button', html: '<i class="fa-solid fa-download"></i> Download', onclick: async () => {
+          let expCan = null;
           try {
-            const expCan = document.createElement('canvas');
+            expCan = document.createElement('canvas');
             renderToCanvas(expCan, origImg, state, true);
             const blob = await ImageEngine.canvasToBlob(expCan, fmt.select.value, Number(q.input.value) / 100);
             const outName = Utils.outFileName(file.name, 'edited', ImageEngine.extForMime(fmt.select.value));
@@ -10481,6 +11050,7 @@ function buildPicsartImageEditor(tool, initialTab = 'adjust') {
             Notify.show('success', 'Exported!', `${outName} (${Utils.formatBytes(blob.size)})`);
             dlg.close(); dlg.remove();
           } catch (e) { Notify.show('error', 'Export Failed', e.message); }
+          finally { ImageEngine.releaseCanvas(expCan); }
         } })
       ])
     ]);
@@ -10535,6 +11105,11 @@ function buildPicsartImageEditor(tool, initialTab = 'adjust') {
   }));
 
   root.append(topBar, stage, sheet, toolbar, newFileIn);
+  root._cleanup = () => {
+    origImg = null; wmLogoImg = null; file = null;
+    undoStack = []; redoStack = [];
+    ImageEngine.releaseCanvas(canvas);
+  };
   return root;
 }
 
@@ -11174,7 +11749,14 @@ function buildCapCutVideoEditor(tool, initialTab = 'edit') {
   }));
 
   root.append(topBar, stage, transport, tlWrap, sheet, toolbar, addClipIn, addAudIn, addImgOvIn);
-  root._cleanup = () => { pause(); abortExport = true; videoEls.forEach(v => v.pause()); audioEls.forEach(a => a.pause()); };
+  root._cleanup = () => {
+    pause(); abortExport = true;
+    videoEls.forEach(v => { try { v.pause(); v.removeAttribute('src'); v.load(); } catch {} });
+    audioEls.forEach(a => { try { a.pause(); a.removeAttribute('src'); a.load(); } catch {} });
+    proj.clips.forEach(c => Utils.revokeUrl(c.url));
+    proj.audioClips.forEach(a => Utils.revokeUrl(a.url));
+    videoEls.clear(); audioEls.clear();
+  };
   return root;
 }
 
@@ -11284,10 +11866,17 @@ function buildProAudioEditor(tool, initialTab = 'trim') {
     playBtn.innerHTML = '<i class="fa-solid fa-pause"></i>';
     s.onended = () => { if (playing) { playhead = 0; stopPlay(); drawWave(); } };
     s.start(0, offset);
+    let lastTextAt = 0;
     const tick = () => {
       if (!playing) return;
       playhead = Math.min(buffer.duration, (ctx.currentTime - playStartAt) * params.speed);
-      drawWave(); raf = requestAnimationFrame(tick);
+      AudioEngine.drawWaveform(wfCanvas, buffer, { start: selStart, end: selEnd, playhead, fadeIn: params.fadeIn, fadeOut: params.fadeOut });
+      const now = performance.now();
+      if (now - lastTextAt >= 100) {
+        lastTextAt = now;
+        timeLbl.textContent = `${Utils.formatTime(playhead)} / ${Utils.formatTime(buffer.duration)}`;
+      }
+      raf = requestAnimationFrame(tick);
     };
     raf = requestAnimationFrame(tick);
   };
@@ -12208,8 +12797,9 @@ const App = {
     root.append(view);
     window.scrollTo({ top: 0, behavior: 'instant' in window ? 'instant' : 'auto' });
     this.highlightNav(route);
-    // Retrigger subtle transition
-    root.style.animation = 'none'; void root.offsetWidth; root.style.animation = '';
+    // Avoid synchronous layout reflow (offsetWidth) on route change
+    root.style.animation = 'none';
+    requestAnimationFrame(() => { root.style.animation = ''; });
   },
   highlightNav(route) {
     document.querySelectorAll('[data-route]').forEach(btn => {
